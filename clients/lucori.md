@@ -17,4 +17,4 @@ Read from the client's file, 20 Nov 2026. These are the brand's own constraints 
 ## From the rejected rounds (20-21 Nov 2026)
 
 - **LU-08** · The honey italic accent appears on both V1 and V2 (it was missing on V1 in the rejected set).
-- **LU-09** · Cream ground without the template: no cream card with a photo strip. Either a full-bleed photo with type in the quiet zone, or a confident solid ground with one staged element (design-bible.md V-05).
+- **LU-09** · Cream ground without the template: no cream card with a photo strip. Either a full-bleed photo with type in the quiet zone, or a confident cream ground carrying a soft tonal gradient into a lighter cream (design-bible.md V-05, V-11) with one staged element.

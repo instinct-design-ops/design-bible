@@ -85,13 +85,13 @@ A frame that fails any rule in this section does not ship to Shresht.
 - **V-02** · 23 Nov 2026, from Shresht. One visual per ad. All four canvases of one ad (V1 1x1, V1 9x16, V2 1x1, V2 9x16) use the same visual and layout; V2 changes only the copy. Build V1, clone it for V2, swap headline, body and CTA, and re-fit the type. Variation happens between ads, never inside one ad.
 - **V-03** · 23 Nov 2026. Meta's ad retrieval favours distinct concepts, and copy-only variants of one visual count as one concept. Batch variety comes from concept, visual and layout device, ad to ad.
 - **V-04** · 20 Nov 2026. One signature graphic device per ad: something that makes the ad recognisably designed, not a default stack.
-- **V-05** · 20 Nov 2026. No template-default compositions (such as a cream card with a photo strip). Either a full-bleed photo with type in the quiet zone, or a confident solid ground with one staged element. Elements break frame boundaries for real depth.
+- **V-05** · 29 Nov 2026. No template-default compositions (such as a cream card with a photo strip). Either a full-bleed photo with type in the quiet zone, or a confident colour ground (a tonal gradient, V-11) with one staged element. Elements break frame boundaries for real depth.
 - **V-06** · 25 Nov 2026, from Shresht. The scene says the headline: "the visual needs to really mean the text". A generic product-on-sweep under a specific line is lazy work.
 - **V-07** · 23 and 24 Nov 2026. Suggest, never use without Shresht's yes: native or unpolished looks (including designed copies of non-ad formats), busy high-density layouts, hammering a winner with a shared look, and nostalgia remixes. Restraint and design-heavy craft stay the default. Ask through Studio Desk.
 - **V-08** · 20 and 24 Nov 2026. Imagery standard: no AI slop. Make scenes look built, not generated. Never fake-real AI people; for apparel and wearables, ask for client photos first.
 - **V-09** · 24 Nov 2026, from Shresht ("use it", on the signalservice.co Sellbird promo reel). Standing approved style direction for static ads, static only: retro-UI sticker cards. Use it where it fits the client's brand (V-01).
   - Cream ground with a faint dot grid, faint enough that readability never dips.
-  - Cards in flat colour fills with hard black offset shadows: solid, shifted, no blur, every shadow in the same direction.
+  - Cards in colour fills with hard black offset shadows: solid, shifted, no blur, every shadow in the same direction. Grounds and card fills still carry the tonal gradient of V-11 (base colour into its own lighter shade); only the shadow stays flat.
   - One or two sticker labels per frame, set on a slight tilt, never a pile. Sticker and caption-pill words come from the brief's copy only (Q-07: no invented labels).
   - Palette: orange, black and white as the base, blue, green and purple as small accents.
   - A retro-UI tab bar with the current step highlighted can work as a progress device.
@@ -104,6 +104,8 @@ A frame that fails any rule in this section does not ship to Shresht.
   - The accent colour is used sparingly and repeated: wordmark, rim light, CTA pill.
   - The look isn't a signature device on its own: each ad still adds one (V-04), and 9:16 scales the product up to use its height. The device never covers the type (L-30): a shape behind the product that the product breaks out of works with this look.
   - Reference set: reference/style-directions.md.
+- **V-11** · 29 Nov 2026, from Shresht ("always try to use a gradient of that color so it creates a really good design element for the ad"). No flat solid fills: every colour ground, and every colour shape, card or panel behind the product or the copy, is a tonal gradient of its own colour, running from the base colour into a lighter shade of that same colour ("pick the lighter shade of the same color which is already there. It looks even more premium and elegant"). Keep the same hue: no second colour, no rainbow, nothing that dips readability under the type (Q-08). The gradient is soft and directional (linear, radial glow or a mesh of the same hue), and it gives the ad an identity among flat-colour ads in the feed. Applies to every ad, Claude's and Antigravity's. Hard offset shadows (V-09), photo grounds and client-mandated flat brand fills are the exceptions; ask before overriding a client's flat fill.
+- **V-12** · 29 Nov 2026, from Shresht ("Make our ads so that the other designers or other agencies copy our ads"). Lead, don't follow. Layouts go beyond text-left, text-right or text-centred stacks: try split grounds, type wrapped around or framed by the product, scale contrast, angled planes, product sequences, cropped macro details, frames inside the frame. Every batch brings at least one element or layout move not used in an earlier batch, named in the design-read receipt (W-02). Product shots are a highlight of the ad: crafted, well-lit hero shots with a point of view (angle, light, motion, props that say the headline), never a flat catalogue cut-out dropped on a ground.
 
 ## L · Layout
 
@@ -118,6 +120,7 @@ A frame that fails any rule in this section does not ship to Shresht.
 - **L-04** · 23 Nov 2026. Every heavy element needs a counterweight on the opposite side of the frame, never more elements stacked on the same side.
 - **L-05** · 23 Nov 2026. Balance is not symmetry. Check: flip the frame horizontally; if the flipped version feels like it tips over, the original was unbalanced.
 - **L-06** · 23 Nov 2026. Squint test: read the frame as 2-3 weight masses. If one corner pulls everything, redistribute before shipping.
+- **L-32** · 29 Nov 2026, from Shresht (Halcyon serum ad: centred copy, bottle pushed to the right, "the center and the left side of the ad is empty"). The visual and the text share one balance. Centred copy gets a visual on the same centre axis, or a counterweight that fills the other side; copy to one side gets the visual on the other. Never leave a half or a quadrant empty while the other side is full. Fix by re-cropping, zooming out, scaling or repositioning the product (from the original render, G-05), or by adding a design element that earns its place (a shape, a prop, a second product view). Every element, visual, text and device, ends balanced.
 
 ### Logo placement
 
@@ -158,6 +161,7 @@ A frame that fails any rule in this section does not ship to Shresht.
 - **L-29** · 21 and 23 Nov 2026. Headlines on red, dark or black grounds go all white. Flat red shapes get texture or pattern, never a bare flat fill.
 - **L-30** · 28 Nov 2026, from Shresht ("The text is not readable enough... You don't want to overlay text. That's a design, but this won't work for an ad", on the Solace test, where the case lid covered about 40% of the headline's letters). Nothing overlays the headline or any copy in an ad: no product, prop or shape crossing the letters, however intentional. Readability comes first. For depth, put a shape behind the product and let the product break out of it (his suggestion: a shape behind the lid for a 3D look), and keep the type clear above it.
 - **L-31** · 29 Nov 2026, from Shresht ("make sure the subline below the heading is bigger so its readable even if the ad is scaled down"). The subline (body under the headline) is sized for the scaled-down view, not the full-size frame: at least 40 px on a 1080-wide frame (scale with the width), and still readable when the ad shows about 360 px wide on a website grid or feed. The CTA label is never smaller than it. Check it on a 360 px-wide preview before the frame passes.
+- **L-33** · 29 Nov 2026, from Shresht ("the CTAs have really heavy fonts used right now... use a bit regular-weight fonts, or you can also try lighter-weight fonts"). CTA labels are set in Regular or Medium weight (Light where it still reads at thumbnail size), never Bold, ExtraBold or Black, unless the whole ad concept is built on heavy type. The button keeps its contrast (button vs ground 3:1, label vs button 4.5:1) and its size (L-31); the weight drops, not the presence.
 
 ## C · Copy
 

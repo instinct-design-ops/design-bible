@@ -4,6 +4,16 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## V-05, V-09 card fills and LU-09: flat solid grounds (replaced 29 Nov 2026)
+
+Replaced by V-11 (from Shresht, 29 Nov 2026: every colour ground and shape is a tonal gradient of its own colour, into a lighter shade of it). The live versions are V-05 and V-09 in design-bible.md and LU-09 in clients/lucori.md.
+
+> **V-05** · 20 Nov 2026. No template-default compositions (such as a cream card with a photo strip). Either a full-bleed photo with type in the quiet zone, or a confident solid ground with one staged element. Elements break frame boundaries for real depth.
+
+> (V-09 bullet) Cards in flat colour fills with hard black offset shadows: solid, shifted, no blur, every shadow in the same direction.
+
+> (LU-09) Cream ground without the template: no cream card with a photo strip. Either a full-bleed photo with type in the quiet zone, or a confident solid ground with one staged element (design-bible.md V-05).
+
 ## Compaction: rule date lines, B-08 cover take, H-08 and README public copy (28 Nov 2026)
 
 The Bible was compacted on 28 Nov 2026. No rule changed meaning. W-09, W-13, W-14, B-04 to B-08 now keep their full text in ops/studio-desk.md, own-brand/behance.md and own-brand/linkedin.md, word for word, with a short version in design-bible.md. The wording below is what the compaction replaced.
