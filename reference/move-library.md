@@ -1,0 +1,37 @@
+# Layout move library
+
+Every layout move or signature device we use, with the ad it was used on and Shresht's verdict. It turns "bring something new" (Bible V-12) into a list we can check: each batch uses at least one move marked **untried**, alongside moves marked **winner** where they fit the brief. Started 29 Nov 2026 (Shresht said yes to Claude's proposal).
+
+**How to use it**
+- Before concepting, read the Untried list and the Used table. Name the moves you pick in the design-read receipt (W-02) or the ad's plan.
+- After building, add a row for each move used (date, ad, where it lives). Leave the verdict as "awaiting review".
+- When Shresht reviews, write his verdict in his words where possible: **winner**, **works with fixes** (say which), or **retired** (say why; a retired move is not used again without his yes).
+- Moves are about composition and devices, not style directions (those are in style-directions.md and V-09/V-10) or trend moves (trend-intel.md feeds new candidates into Untried).
+
+## Used
+
+| Move | First used | Ad(s) | Verdict |
+|---|---|---|---|
+| Angled slash shape behind the product, product breaking out of it | 29 Nov 2026 | Ember & Oak (ad library 01) | Works with fixes: the shape and ground were flat fills; make both same-hue gradients (V-11). |
+| Two-tone ground split (backdrop wall over a floor) with the product staged on a prop slab | 29 Nov 2026 | Halcyon (02) | Works with fixes: concept "really good", but centred copy over an off-centre bottle left the centre and left empty (L-32). |
+| Tilted speed stripe behind the product, echoing its motion | 29 Nov 2026 | Stride Lab (03) | Awaiting review |
+| Full-bleed horizon band anchoring the product | 29 Nov 2026 | Wick & Hollow (04) | Awaiting review |
+| Retro-UI browser window as the frame, product breaking out of its top edge, tilted sticker | 29 Nov 2026 | Fizzwell (05) | Works with fixes: flat fills in the window and sticker; heavy CTA label (L-33, L-34). |
+| Product breaking out of a bordered panel | 29 Nov 2026 | Grainhouse (06) | Works with fixes: flat panel fill; heavy CTA label. |
+| Light cone as the device, splitting warm and cool light | 29 Nov 2026 | Lumen Arc (07) | Awaiting review |
+| Hero product on a dark panel with its parts or variants in a side column | 29 Nov 2026 | Glacier (08) | Works with fixes: the shapes were good for contrast; make them same-hue gradients. The equal side cards read as a template grid. |
+
+## Untried
+
+Candidates for the next batches. Move a line into Used when it's built.
+
+- Type framed by the product: the headline sits inside the negative space the product's form makes (the curve of a handle, the gap between two objects).
+- Scale contrast: one huge macro crop of the product's texture or detail beside the whole product small.
+- Product sequence: the same product in 3 states (closed, open, in use) as one rhythm across the frame.
+- Frame inside the frame: a window, mirror or cut-out showing a second view of the scene.
+- Angled planes: the ground tilts into two or three gradient planes, the product standing where they meet.
+- Ingredient or part explosion: the product's parts or ingredients floating in an ordered arc around it, with real shadows.
+- Shadow as the device: a long cast shadow that becomes a shape or points to the CTA.
+- Split by material: half the frame is the product's surface (wood, glass, fabric) and the copy sits on the other half's colour gradient.
+- Cropped hero: the product bleeds off two edges at huge scale, and the copy sits in the remaining corner.
+- Top-down flat-lay with the copy set as part of the arrangement grid.
