@@ -157,6 +157,7 @@ A frame that fails any rule in this section does not ship to Shresht.
 - **L-28** · 24 Nov 2026. Hook weight beats hook size: set hooks in bold to black weights; light weights are for supporting lines.
 - **L-29** · 21 and 23 Nov 2026. Headlines on red, dark or black grounds go all white. Flat red shapes get texture or pattern, never a bare flat fill.
 - **L-30** · 28 Nov 2026, from Shresht ("The text is not readable enough... You don't want to overlay text. That's a design, but this won't work for an ad", on the Solace test, where the case lid covered about 40% of the headline's letters). Nothing overlays the headline or any copy in an ad: no product, prop or shape crossing the letters, however intentional. Readability comes first. For depth, put a shape behind the product and let the product break out of it (his suggestion: a shape behind the lid for a 3D look), and keep the type clear above it.
+- **L-31** · 29 Nov 2026, from Shresht ("make sure the subline below the heading is bigger so its readable even if the ad is scaled down"). The subline (body under the headline) is sized for the scaled-down view, not the full-size frame: at least 40 px on a 1080-wide frame (scale with the width), and still readable when the ad shows about 360 px wide on a website grid or feed. The CTA label is never smaller than it. Check it on a 360 px-wide preview before the frame passes.
 
 ## C · Copy
 
