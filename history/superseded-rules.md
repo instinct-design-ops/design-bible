@@ -4,6 +4,12 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## B-03: themed AI portraits on LinkedIn carousels (replaced 29 Nov 2026, late)
+
+Replaced by the new B-03 in design-bible.md (no photo of him on carousels at all; profile kit stays real). He saw two Gemini film-director portraits, asked for the likeness pushed closer, then dropped the idea.
+
+- **B-03** · 29 Nov 2026, from Shresht. Profile kit stays real: one B&W headshot on the warm mesh and a dark profile banner across LinkedIn, Behance and X; cutouts done locally, any AI background removal shown to him first. Banners can go dark; the light-ground rule is for posts. LinkedIn carousels get themed portraits, never the same headshot again and again ("You're using the same headshot again and again... He usually creates a photo of himself with the theme of the entire carousel", after @adswithsimon): for each carousel, a new photo of Shresht whose outfit, props and scene link cleverly or metaphorically to the title, used on the cover, the end slide or both. AI generation is allowed for these ("you can even produce some from AI, but do preserve 100% of the detailing of my face so I don't look weird"): render from his real photos as reference, compare the face with the reference before use (features, beard, hairline, skin, no smoothing), and re-make or drop any render that drifts. G-01 still applies to every render.
+
 ## B-03: face never generated or altered by AI (replaced 29 Nov 2026)
 
 Replaced by the new B-03 in design-bible.md (themed AI portraits allowed for LinkedIn carousels with his face kept exact; profile kit stays real).
