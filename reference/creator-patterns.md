@@ -51,7 +51,7 @@ Adam Mosseri, January 2025, [as reported by Social Media Today](https://www.soci
 
 ## Script score
 
-Claude's judgement tool, not a prediction model. 0 to 2 on each, 10 in all; record the next script that scores 8 or more.
+Claude's judgement tool, not a prediction model. 0 to 2 on each, 10 in all; aim for 8 or more. An order Shresht has set wins, and a dated trend can matter more than the score.
 
 1. The problem is visible in frame one.
 2. The viewer can play (pick, guess, spot).
