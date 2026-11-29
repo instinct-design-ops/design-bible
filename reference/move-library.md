@@ -20,6 +20,13 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | Product breaking out of a bordered panel | 29 Nov 2026 | Grainhouse (06) | Works with fixes: flat panel fill; heavy CTA label. |
 | Light cone as the device, splitting warm and cool light | 29 Nov 2026 | Lumen Arc (07) | Awaiting review |
 | Hero product on a dark panel with its parts or variants in a side column | 29 Nov 2026 | Glacier (08) | Works with fixes: the shapes were good for contrast; make them same-hue gradients. The equal side cards read as a template grid. |
+| Frame inside the frame: a bathroom mirror holds the person, copy on the plain wall below | 29 Nov 2026 | Dyson Airwrap (real products 05) | Awaiting review |
+| Frame inside the frame: the photo set as an instax print, tilted, on a same-hue pastel ground | 29 Nov 2026 | instax mini 12 (real products 06) | Awaiting review |
+| Hand-drawn arrows from two headline words ("Sip", "swig") to the one product part they name | 29 Nov 2026 | Owala FreeSip (real products 04) | Awaiting review |
+| Hand-drawn ring around the proof point in the photo (the tumbler sitting in the cupholder) | 29 Nov 2026 | Stanley Quencher (real products 02) | Awaiting review |
+| Cropped hero: the product at huge scale bleeding off the bottom, copy in the bright windshield zone | 29 Nov 2026 | Stanley Quencher (real products 02) | Awaiting review |
+| Progress bar under the headline, filled to 64%, as the story beat ("Still on chapter 12") | 29 Nov 2026 | Kindle Paperwhite (real products 01) | Awaiting review |
+| Stillness against motion: the one sharp, calm person in a blurred crowd | 29 Nov 2026 | AirPods Pro (real products 03) | Awaiting review |
 
 ## Untried
 
@@ -28,10 +35,8 @@ Candidates for the next batches. Move a line into Used when it's built.
 - Type framed by the product: the headline sits inside the negative space the product's form makes (the curve of a handle, the gap between two objects).
 - Scale contrast: one huge macro crop of the product's texture or detail beside the whole product small.
 - Product sequence: the same product in 3 states (closed, open, in use) as one rhythm across the frame.
-- Frame inside the frame: a window, mirror or cut-out showing a second view of the scene.
 - Angled planes: the ground tilts into two or three gradient planes, the product standing where they meet.
 - Ingredient or part explosion: the product's parts or ingredients floating in an ordered arc around it, with real shadows.
 - Shadow as the device: a long cast shadow that becomes a shape or points to the CTA.
 - Split by material: half the frame is the product's surface (wood, glass, fabric) and the copy sits on the other half's colour gradient.
-- Cropped hero: the product bleeds off two edges at huge scale, and the copy sits in the remaining corner.
 - Top-down flat-lay with the copy set as part of the arrangement grid.
