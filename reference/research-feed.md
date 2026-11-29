@@ -2,6 +2,17 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## 29 Nov 2026 - Trend intel
+
+Job T, Sunday (Behance trending + weekly synthesis). Concept or spec work on Behance; proof is curation or appreciation, not results. Lasting moves are in trend-intel.md.
+
+- 29 Nov 2026. The proof becomes the object: shopping receipts folded into origami trees on a lime same-hue glow ground (Synergetic, Masha Mars, https://www.behance.net/gallery/256234133/Giving-the-cashback-to-the-forests-Synergetic). Proof: Behance most appreciated this week; "Short list 2026" ribbon unverified. Use it: offers, loyalty, refills; supplements where the scoop or label can be shaped into the benefit. Supports V-06 and V-11.
+- 29 Nov 2026. The brand mark becomes the doorway: the logo's letter-shapes built as 3D portals onto destinations, one per ad (Gathern, Hozaifa El-mahadi, https://www.behance.net/gallery/255259043/Gathern-Advertising-Campaign-Art-Direction). Proof: Behance most appreciated this week (121). Use it: a brand's mark or pack silhouette as frame inside the frame (move library, untried; V-12). Its tracked-caps microline breaks Q-07: skip that part.
+- 29 Nov 2026. Each execution gets its own symbol and colour, logo and line fixed (Gathern, same project). Proof: as above. Use it: batch variety in one campaign (V-01, V-03); second sighting of palette per execution.
+- 29 Nov 2026. The gilded frame as the stage: a staged fan banquet shown inside an ornate gold frame on warm paper (TARRAGONISTAS, multiple owners, https://www.behance.net/gallery/257780971/TARRAGONISTAS-TARRAGONA). Proof: Behance curated Advertising gallery (169). Use it: premium or heritage claims; second sighting of frame inside the frame.
+- 29 Nov 2026. The pack worn as the fan's identity: the bucket becomes the community's mask (TARRAGONISTAS, same project). Proof: as above. Use it: community ads for DTC or own brand; not for R-01 brands.
+- 29 Nov 2026. Giant word as the ground with the product flying through the letters (TARRAGONISTAS cover). Proof: as above. Use it: not as built; clashes with L-30.
+
 ## 28 Nov 2026 - Mood-board verdicts
 
 - 28 Nov 2026. Mood board: Spacegoods "No More Brain Fog", a dense offer stack that ran 230 days - rejected. Reason: "nops". Takeaway: a long run time does not make a dense offer stack his style; one offer, one mass.
@@ -23,23 +34,3 @@ Job T, Saturday deep dive on Behance (Most Appreciated this week and the Adverti
 - 28 Nov 2026. Texture smear as proof: one clean swipe of the product across a forearm beside the jar, on a flat brand-blue ground, as the calm frame between the busy miniature scenes (same Vaseline project). Proof: as finding 3. Use it: gels, creams, powders: show the texture in use instead of a claim. Q-06 craft floor: the flat ground needs light falloff or texture (L-29 for flat colour).
 
 Use next: a world built on the body for the Solace earbuds (or any wearable), because it is the one move seen twice this week from two makers, the product stays hero-size (V-10) and the scene says the headline (V-06).
-
-## 27 Nov 2026 - LinkedIn to design
-
-From the 8am LinkedIn run. Fictional brand; design lessons only.
-
-- 27 Nov 2026. Sign-panel card for spec lists: a black header bar over ruled rows in one DIN-like grotesk shows a "what's inside" or spec list on a food or supplement static without bullet clutter (signage-utilitarian trend, designrush.com and digitalsynopsis.com 2026 trend round-ups). Why it works: the ruled rows do the job of bullets and read as a real label.
-- 27 Nov 2026. Brief card beside the ad it produced, one arrow between: inputs on the left, output on the right. Passed the thumbnail test with a 116 px headline and the product at about 60% of the ad's height. Why it works: the before-and-after is the whole story at a glance.
-- 27 Nov 2026. An offer chip never touches the product: the first build had it over the pouch's corner; moved to the bottom-left, the product reads whole. Confirms L-10's clear-space logic for every badge, not only the logo.
-- 27 Nov 2026. A blank label on a rendered pack carries the brand as live type, which keeps the pack editable (Q-01, B-07).
-
-## 27 Nov 2026 - Daily layout research
-
-Job A, fallback scan (no new layout candidates in the desk since 24 Nov). Source tested: Ads of the World print statics. Visual references only, never assets to copy; health claims in these ads come from their own briefs, ours only from the claims register.
-
-- 27 Nov 2026. One-hue scene that is the headline's mood: the whole illustrated frame (street, sky, building, figure) sits in one blue because the line is about "the bluest day of the year" (Fybeca vitamin D print "Smile Sunshine", Punto 99, Ecuador 2025: adsoftheworld.com/campaigns/smile-sunshine-a66fc028-4a6f-4512-a607-5254e3a777b1). Why it works: the colour says the problem before a word is read, so the scene carries the headline and the copy can stay small. A sharper case of V-06.
-- 27 Nov 2026. Copy set into the scene's open area, small: a three-line headline sits in the open sky over the rooftops at about a tenth of frame height, with no band, card or scrim, while the figure holds the opposite side (Fybeca, same source). Why it works: when the scene does the talking, small type in a naturally quiet area reads as part of the picture, not a label on top (scenario-as-copy). Q-04's thumbnail test still applies.
-- 27 Nov 2026. One hand-drawn mark on the turn phrase: the only emphasis is a small hand-drawn sun beside "but only if you allow it", the line where the ad turns from problem to answer, and that line alone steps up to bold (Fybeca, same source). Why it works: the one drawn mark is the product's promise (sunlight, vitamin D) at doodle size, placed exactly where the meaning flips. Confirms hand-drawn marks over icons (Q-07) and one emphasis device (L-25).
-- 27 Nov 2026. One-row sign-off lockup: proof line and offer stacked flush right, a thin vertical rule, then the logo, all in one row in the bottom-right corner (Fybeca, same source). Why it works: proof, offer and brand read as one unit in the last place the eye lands, and the rule gives the logo its clear space (L-10).
-- 27 Nov 2026. Quote-and-rebut headline: open with a phrase the audience already says, in quote marks, then answer it ("'Rosé all day' doesn't meet your daily nutrient requirement"), centred on one warm ground with the product small at the foot (Nature's Bounty "Complement Yourself", Creative Circus student OOH 2021, not a live ad: adsoftheworld.com/campaigns/complement-yourself). Why it works: borrowing the reader's own line earns the stop and the rebuttal becomes the reason to buy; a short cousin of the letter-to-the-problem seed. Structure only: its script words inside a caps serif break L-24.
-- 27 Nov 2026. Try next batch: a one-hue scenario scene for Lucori, a warm everyday moment graded to one honey-cream hue with the Newsreader headline set small in the scene's quiet area, because LU-06 already asks for real everyday scenes and letting the scene carry the line answers V-06 without touching the brand's type system.

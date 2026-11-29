@@ -14,11 +14,17 @@ How it works:
 ## Ideas and devices
 
 - **Miniature world on the body** (watching, 2, last 28 Nov 2026): a tiny built world on the skin or body part where the product works, the product at real scale. HUAWEI FreeClip arena in the ear (multiple owners, Behance, 394 appreciations); Vaseline miniature repair crew on cracked skin (Saifullah Sardar, Behance, 170). Fits wearables, skincare, recovery.
-- **Aftermath, not action** (watching, 1, last 28 Nov 2026): show the evidence the problem left behind, not the problem happening; product small in the sign-off. Purina One "Hunger made him do it" (Malak Haredy, Behance most appreciated this week, 256). Works with zero humans (R-01).
+- **One idea, many executions** (watching, 2, last 29 Nov 2026): one metaphor run as several different executions (scene, portrait, document; or one portal per brand symbol) with one line and sign-off. Purina One (Malak Haredy, Behance); Gathern, six symbols as six doorways (Hozaifa El-mahadi, Behance most appreciated this week, 121). Distinct concepts for V-03, one campaign for V-01.
+- **The proof becomes the object** (watching, 1, last 29 Nov 2026): something the customer already holds is shaped into the benefit (receipts folded into origami trees), on a same-hue glow ground. Synergetic cashback (Masha Mars, Behance most appreciated this week; "Short list 2026" ribbon unverified). Fits offers, loyalty, refills; no humans needed (R-01). Supports V-06 and V-11.
+- **Aftermath, not action** (watching, 1, last 28 Nov 2026): show the evidence the problem left behind, not the problem happening; product small in the sign-off. Purina One "Hunger made him do it" (Malak Haredy, Behance, 256). Works with zero humans (R-01).
 - **The benefit floods the ordinary room** (watching, 1, last 28 Nov 2026): a real everyday room whose floor is taken over by the benefit's world. Oculus VR "Live the game" (Re Bo, Behance, 362).
-- **One metaphor, three executions** (watching, 1, last 28 Nov 2026): one idea run as three different layout devices (scene, portrait, document) with one line and sign-off. Purina One (Malak Haredy, Behance). Distinct concepts for V-03, one campaign for V-01.
+- **The pack worn as the fan's identity** (watching, 1, last 29 Nov 2026): the product's pack becomes the community's mask or uniform, a tribe built around the brand. TARRAGONISTAS (multiple owners, Behance curated Advertising gallery, 169). Humans in costume: not for R-01 brands.
 
 ## Layout
+
+- **Frame inside the frame** (watching, 2, last 29 Nov 2026): a portal, doorway or ornate picture frame inside the ad that shows a second world. Gathern, the logo's letter-shapes built as 3D doorways onto destinations (Hozaifa El-mahadi, Behance); TARRAGONISTAS, a staged banquet inside a gilded frame (Behance curated gallery). Listed untried in move-library.md (V-12). Gives depth with nothing crossing the copy (L-30).
+- **The grid drawn on the ad** (watching, 1, last 23 Nov 2026): thin hairlines divide the frame like a spec sheet and every element snaps to a cell. Momentous creatine (Meta Ad Library, long-running 45 days). Supports L-01 and L-02.
+- **The timeline is the layout** (watching, 1, last 23 Nov 2026): a vertical three-step line (month 1, 2, 3) turns benefits into a plan, product beside it on a tonal ground. Arrae (Meta Ad Library, long-running 93 days).
 
 ## Type
 
@@ -26,15 +32,24 @@ How it works:
 
 ## Colour and ground
 
-- **A palette per execution** (watching, 1, last 28 Nov 2026): each ad in a campaign gets its own named colour harmony while logo, line and type stay fixed. HUAWEI FreeClip (Behance). Supports V-01.
+- **A palette per execution** (watching, 2, last 29 Nov 2026): each ad in a campaign gets its own colour while logo, line and type stay fixed. HUAWEI FreeClip (Behance); Gathern, blue, green, orange and yellow portals on one purple ground (Behance). Supports V-01; each ground still a same-hue gradient (V-11).
+- **One-hue scene in the headline's mood** (watching, 1, last 27 Nov 2026): the whole scene graded to one colour that carries the line's feeling, copy small in the open sky. Fybeca vitamin D "Smile Sunshine" (Punto 99, Ads of the World). Supports V-06.
 
 ## Imagery
 
 - **Texture smear as proof** (watching, 1, last 28 Nov 2026): one clean swipe of the product on skin beside the pack, on the brand colour. Vaseline (Saifullah Sardar, Behance). Flat grounds still need falloff or texture (Q-06, L-29).
+- **The contents as the set** (watching, 1, last 23 Nov 2026): the tub stands on a drift of its own powder with flecks in the air. Momentous (Meta Ad Library, long-running 45 days). Fits R-02 powder vials.
 
 ## Copy and image together
+
+- **Quote and rebut** (watching, 1, last 27 Nov 2026): the headline opens with a phrase the audience already says, in quote marks, then answers it. Nature's Bounty (Creative Circus student OOH, Ads of the World; student work). Take the structure, keep one family (L-24).
 
 ## Clashes with a rule
 
 - **Script initial capital inside a sans headline** (seen 28 Nov 2026, Vaseline conceptual, Behance): clashes with L-24.
-- **Corner microlabels and dossier microtype** ("Concept Design" corner tags, case-file forms; seen 28 Nov 2026, Vaseline and Purina One, Behance): clashes with Q-07 and V-07.
+- **Corner microlabels and dossier microtype** ("Concept Design" corner tags, case-file forms, tracked-caps microlines under headlines; seen 28 and 29 Nov 2026, Vaseline, Purina One, Gathern, Behance): clashes with Q-07 and V-07.
+- **Giant word as the ground with the product flying through the letters** (seen 29 Nov 2026, TARRAGONISTAS cover, Behance curated gallery): clashes with L-30.
+
+## Weekly synthesis
+
+- Week to 29 Nov 2026: 15 moves, all watching; none at 3 sightings yet. Top five this week: miniature world on the body, one idea many executions, palette per execution, frame inside the frame, the proof becomes the object. Next to watch for promotion: the four moves at 2.
