@@ -20,13 +20,15 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | Product breaking out of a bordered panel | 29 Nov 2026 | Grainhouse (06) | Works with fixes: flat panel fill; heavy CTA label. |
 | Light cone as the device, splitting warm and cool light | 29 Nov 2026 | Lumen Arc (07) | Awaiting review |
 | Hero product on a dark panel with its parts or variants in a side column | 29 Nov 2026 | Glacier (08) | Works with fixes: the shapes were good for contrast; make them same-hue gradients. The equal side cards read as a template grid. |
-| Frame inside the frame: a bathroom mirror holds the person, copy on the plain wall below | 29 Nov 2026 | Dyson Airwrap (real products 05) | Awaiting review |
-| Frame inside the frame: the photo set as an instax print, tilted, on a same-hue pastel ground | 29 Nov 2026 | instax mini 12 (real products 06) | Awaiting review |
-| Hand-drawn arrows from two headline words ("Sip", "swig") to the one product part they name | 29 Nov 2026 | Owala FreeSip (real products 04) | Awaiting review |
-| Hand-drawn ring around the proof point in the photo (the tumbler sitting in the cupholder) | 29 Nov 2026 | Stanley Quencher (real products 02) | Awaiting review |
+| Frame inside the frame: a bathroom mirror holds the person, copy on the plain wall below | 29 Nov 2026 | Airwrap, now Aerelle (real products 05) | Winner, with a fix: "I really, really like this ad overall... the concept is really good. Kudos to that." The sage wall was too dark for the headline; graded to white (L-36). |
+| Frame inside the frame: the photo set as an instax print, tilted, on a same-hue pastel ground | 29 Nov 2026 | instax, now Keepsake (real products 06) | Works with fixes: "I love the image, I love the ad", but one print left dead space on both sides; now a stack of three prints (V-13). |
+| Hand-drawn arrows from two headline words ("Sip", "swig") to the one product part they name | 29 Nov 2026 | Owala, now Tidewell (real products 04) | Works with fixes: the arrows blended into the bottle near the cap; now they end on a white fade above it (L-37). |
+| Hand-drawn ring around the proof point in the photo (the tumbler sitting in the cupholder) | 29 Nov 2026 | Stanley, now Fieldhaul (real products 02) | Retired: "There's no point in adding the circle here... a person would not really pay attention to that... and it's also out of the safe zones" (L-37). |
 | Cropped hero: the product at huge scale bleeding off the bottom, copy in the bright windshield zone | 29 Nov 2026 | Stanley Quencher (real products 02) | Awaiting review |
 | Progress bar under the headline, filled to 64%, as the story beat ("Still on chapter 12") | 29 Nov 2026 | Kindle Paperwhite (real products 01) | Awaiting review |
 | Stillness against motion: the one sharp, calm person in a blurred crowd | 29 Nov 2026 | AirPods Pro (real products 03) | Awaiting review |
+| Stack of three prints: the hero print in front, two more tilted either way behind it, filling the sides | 29 Nov 2026 | Keepsake (real products 06, round 2) | His idea (V-13); awaiting review of the build |
+| Subject cut-out over a warm-white fade from the top edge, so the copy gets a clean light ground | 29 Nov 2026 | Fieldhaul (02) and Tidewell (04), round 2 | His technique (V-14); awaiting review of the build |
 
 ## Untried
 
