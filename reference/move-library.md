@@ -29,6 +29,16 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | Stillness against motion: the one sharp, calm person in a blurred crowd | 29 Nov 2026 | AirPods Pro (real products 03) | Awaiting review |
 | Stack of three prints: the hero print in front, two more tilted either way behind it, filling the sides | 29 Nov 2026 | Keepsake (real products 06, round 2) | His idea (V-13); awaiting review of the build |
 | Subject cut-out over a warm-white fade from the top edge, so the copy gets a clean light ground | 29 Nov 2026 | Fieldhaul (02) and Tidewell (04), round 2 | His technique (V-14); awaiting review of the build |
+| Quote and rebut: the headline is the line the person already says, in quote marks ("Five more minutes."), the subline answers it | 29 Nov 2026 | Loomfield (real products 02, ad 02) | Awaiting review |
+| Aftermath, not action: the empty skillet with crumbs and four forks proves the dish, a hand taking the last bite | 29 Nov 2026 | Ovenly (02-04) | Awaiting review |
+| The timeline is the layout: a thin vertical line with Week 1, 4, 12 beside the open planner | 29 Nov 2026 | Driftnote (02-06) | Awaiting review |
+| Type as proof: two times set heavier inside the headline ("Light at 6:00. Awake by 6:30.") | 29 Nov 2026 | Nookglow (02-07) | Awaiting review |
+| Frame inside the frame: the dog seen in the car's side mirror, with the mirror line as the headline | 29 Nov 2026 | Pawtrail (02-08) | Awaiting review |
+| Lo-fi sticky note on the photo's wall carrying the headline in handwriting | 29 Nov 2026 | Fernly (02-09) | Awaiting review |
+| Odd one out from above: one intact red umbrella among black ones on a zebra crossing | 29 Nov 2026 | Brollo (02-10) | Awaiting review |
+| The falling drop in the photo is the headline's full stop ("One drop") | 29 Nov 2026 | Dewly (02-16) | Awaiting review |
+| Type framed by the product: the headline set inside the lunchbox's empty compartment | 29 Nov 2026 | Brightside (02-20) | Awaiting review |
+| Heavy italic two-line lockup tilted along the runner's stride in open sky | 29 Nov 2026 | Pebblestep (02-03) | Awaiting review |
 
 ## Untried
 
