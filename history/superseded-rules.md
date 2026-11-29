@@ -4,6 +4,12 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## V-08: never fake-real AI people (replaced 29 Nov 2026)
+
+Replaced by the new V-08 (from Shresht, 29 Nov 2026: real-to-life people allowed, faces rendered as iPhone captures). The live version is V-08 in design-bible.md.
+
+> **V-08** · 20 and 24 Nov 2026. Imagery standard: no AI slop. Make scenes look built, not generated. Never fake-real AI people; for apparel and wearables, ask for client photos first.
+
 ## V-05, V-09 card fills and LU-09: flat solid grounds (replaced 29 Nov 2026)
 
 Replaced by V-11 (from Shresht, 29 Nov 2026: every colour ground and shape is a tonal gradient of its own colour, into a lighter shade of it). The live versions are V-05 and V-09 in design-bible.md and LU-09 in clients/lucori.md.
