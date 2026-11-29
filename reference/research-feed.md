@@ -2,6 +2,12 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## 29 Nov 2026 - Mood-board verdicts
+
+- 29 Nov 2026. Mood board: Ka'Chava "6g fiber. Zero effort.", one stat plus a contrast word, hand-drawn underline, three-item checklist, mid-pour photo, round badge, live 154 days - lukewarm. Reason: "meh". Takeaway: a stat-and-checklist structure with a badge stacks too many small devices; one device, one mass (agrees with the dense-offer reject).
+- 29 Nov 2026. Mood board: Ka'Chava "One easy morning win", phone photo from the driver's seat, two plain white text boxes, live 151 days - approved for the image. Reason: "visual good". Takeaway: lo-fi native wins again on the picture (4 of 4); a candid phone photo of the real moment of use carries the ad, and the plain text boxes are not what he praised.
+- 29 Nov 2026. Mood board: Ka'Chava "My brain at 11am vs my stomach", two-voice inner dialogue in plain text over one lifestyle photo, live 154 days - lukewarm. Reason: "meh". Takeaway: text-led dialogue with a stock-looking photo is not design-heavy enough for him, even on a long-runner.
+
 ## 29 Nov 2026 - Trend intel
 
 Job T, Sunday (Behance trending + weekly synthesis). Concept or spec work on Behance; proof is curation or appreciation, not results. Lasting moves are in trend-intel.md.
