@@ -4,6 +4,12 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## B-03: face never generated or altered by AI (replaced 29 Nov 2026)
+
+Replaced by the new B-03 in design-bible.md (themed AI portraits allowed for LinkedIn carousels with his face kept exact; profile kit stays real).
+
+- **B-03** · 24 Nov 2026. Shresht's own photos stay real: the face is never generated or altered by AI. Cutouts are done locally, and any AI background removal is shown to Shresht before use. Profile kit: B&W headshot on the warm mesh, dark profile banner. Banners can go dark; the light-ground rule is for posts. One photo and one banner across LinkedIn, Behance and X.
+
 ## V-08: never fake-real AI people (replaced 29 Nov 2026)
 
 Replaced by the new V-08 (from Shresht, 29 Nov 2026: real-to-life people allowed, faces rendered as iPhone captures). The live version is V-08 in design-bible.md.
