@@ -2,7 +2,7 @@
 
 What gets design and ad creators their reach, read from their public pages, so reel scripts and post hooks start from evidence (W-18). Borrow the structure, never the words or the footage. Scripts still follow B-12: designer voice, one design decision on screen.
 
-First read: 30 Nov 2026. Next read due: 30 Nov 2026.
+First read: 30 Nov 2026. Last read: 30 Nov 2026 (weekly refresh, test run: no new Shorts on any channel, no new outlier). Next read due: Mon 7 Dec 2026.
 
 ## Who we track
 
@@ -32,7 +32,7 @@ YouTube Shorts, newest first as shown on each public page, 309 in all. "Best / m
 | PiXimperfect | 39 | 41k | 253k | 6x |
 | Malewicz | 33 | 5.2k | 96k | 18x |
 | Dara Denney (ads) | 40 | 2.5k | 8.6k | 4x |
-| Simon Robert (ads) | 17 | 197 | 930 | 5x |
+| Simon Robert (ads) | 17 | 199 | 930 | 5x |
 
 ## Patterns
 
