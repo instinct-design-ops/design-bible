@@ -39,6 +39,15 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | The falling drop in the photo is the headline's full stop ("One drop") | 29 Nov 2026 | Dewly (02-16) | Awaiting review |
 | Type framed by the product: the headline set inside the lunchbox's empty compartment | 29 Nov 2026 | Brightside (02-20) | Awaiting review |
 | Heavy italic two-line lockup tilted along the runner's stride in open sky | 29 Nov 2026 | Pebblestep (02-03) | Awaiting review |
+| Split by material: the cork mat's top edge is the split line, copy on the pale floor above | 29 Nov 2026 | Corkwell (03-23) | Awaiting review |
+| Shadow as the device: sunglasses held to the sun, their long shadow on the plaster is the shade | 29 Nov 2026 | Sunhaus (03-24) | Awaiting review |
+| Flat-lay grid: the copy block sits as one more cell of the packing arrangement | 29 Nov 2026 | Tidyfold (03-25) | Awaiting review |
+| The grid drawn on the ad: teal hairlines cut the tile column into three spec cells | 29 Nov 2026 | Brushwell (03-26) | Awaiting review |
+| Scale contrast: extreme eye macro, the wand's bristles huge | 29 Nov 2026 | Lashline (03-27) | Awaiting review |
+| Product sequence: the same bottle flat, half and full in one row, the hand lifting the full one | 29 Nov 2026 | Foldo (03-28) | Awaiting review |
+| Split by state: one shirt, creased half and smooth half, the steamer on the line | 29 Nov 2026 | Steamly (03-30) | Awaiting review |
+| One-hue scene, cool: the bedroom in moon blue for a cooling pillow | 29 Nov 2026 | Frostfeather (03-21) | Awaiting review |
+| Frame inside the frame: the fryer's lit window, the child's face beside it | 29 Nov 2026 | Crispwell (03-22) | Awaiting review |
 
 ## Untried
 
