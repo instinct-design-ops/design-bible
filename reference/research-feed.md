@@ -2,6 +2,17 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## Week of 30 Nov 2026 - Winning ads
+
+Job B, week 49 (fallback scan: no winning-ad finds in the desk digests this week). Meta Ad Library, US, public. All five are Long-running (still active 83-236 days); none has a published result. Third-party ads, references only.
+
+- 30 Nov 2026. The proof number is the headline: "99.98% PURITY" in two colours over two vials on a dark reflective floor with a blue rim light; the offer and rating sit in a bottom band (Prime Lab Research, research peptides, https://www.facebook.com/ads/library/?id=2373189913489252). Judged: long-running 88 days, 8+ siblings on the same proof line. Bible: confirms V-10 and R-01; second long-running peptide competitor (with Certified-Pep, still live at 56 days) whose whole ad is the purity claim. Labels stay blank for us (R-03).
+- 30 Nov 2026. One news line on a real scene: "NOW FSA + HSA ELIGIBLE" boxed in black over the tub wedged among gym dumbbells, the only colour in a grey frame (Naked Nutrition, creatine, https://www.facebook.com/ads/library/?id=975900358725923). Judged: long-running 236 days. Bible: supports V-06, V-22 and L-38 (a box behind copy on a busy photo).
+- 30 Nov 2026. The negation headline answers the buyer's fear: "THIS IS NOT FILLER" in a two-size serif, a hand holding a small vial up to a pale sky, one guarantee box (Hanacure, women's skincare, https://www.facebook.com/ads/library/?id=2032389274264046). Judged: long-running 83 days. Bible: supports L-26, V-06, V-08; a serif carrying the whole ad when the concept asks for it (L-40). For R-01 brands, the "held to the light" framing works with the vial alone.
+- 30 Nov 2026. Taste in the image, proof in the copy: "TONE YOUR ARMS" over a hand dropping a gummy by a watermelon slice, with pointers, a 43% sticker and a pill; the lab-test argument lives in the post text (OMNI Longevity, creatine gummies, https://www.facebook.com/ads/library/?id=2886696311704121). Judged: long-running 91 days. Bible: challenges L-40 (condensed face) and the "one device, not a stack" lesson from the 29 Nov Ka'Chava verdict; its spend comes from offer and proof copy, not craft. Take only the split of proof into copy and the pointer idea (L-44).
+- 30 Nov 2026. A real person carries a plain ground: a smiling model with the pouch on flat taupe, three line icons with tiny captions in a column (Just Ingredients, creatine, https://www.facebook.com/ads/library/?id=1592796932582945). Judged: long-running 105 days. Bible: supports V-08 and L-32; challenges V-11 (flat ground) and L-31 (captions far under 40 px). Ours keep the tonal ground and L-31 sizes.
+- 30 Nov 2026. Watchlist: Momentous (52 days), Arrae (100) and Ritual (74) still running; Certified-Pep's tracked ID left the Library but its creative family runs on (56 days); GHOST "BE A LEGEND" verified at 537 days. Nothing stopped this week.
+
 ## 30 Nov 2026 - Trend intel
 
 Job T, Monday (Behance trending + award winners). The Behance projects are the makers' own AI concept work; proof is appreciation. The award work is proven by the shows named. Lasting moves are in trend-intel.md.
