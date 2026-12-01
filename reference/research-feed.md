@@ -2,6 +2,20 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## 1 Dec 2026 - Daily layout research
+
+Job A (Tuesday), judged from Instinct's 27 and 28 Nov layout candidates. Visual references only; these finds expire after 2 days (H-09).
+
+- 1 Dec 2026. Copy on the gaze line: the one line, a tiny packshot and the logo sit as one short row on the path between the animal's eyes and the tattoo it stares at (Bayer Acid Mantle Tattoo, "Tattoos more alive than ever", Dentsu Creative Colombia, 2026). Why it works: the viewer follows the subject's stare, so copy on that line is read without being hunted for. https://www.adsoftheworld.com/campaigns/tattoos-more-alive-than-ever
+- 1 Dec 2026. Skin is the ground, the product is a stamp: the tattooed arm fills two thirds of the frame at macro distance, the pack only a thumbnail in the sign-off row (same Bayer campaign). Why it works: the scene proves the claim before a word is read, so the product needn't be big; supports V-20 and L-26. Its serif italic copy breaks L-40: take the placement, not the type.
+- 1 Dec 2026. The wordmark is the headline's last word: "READY SET" in a heavy condensed sans runs into the script Ford logo at the same cap height, one line across the sky (Ford "Instinct Never Lies", BBA Ecuador for Orgu). Why it works: the logo is read as language, so the brand lands in the headline's first second. Confirms the in-force trend move "the brand's own shape is the device", new angle: the whole mark, not one letter. https://www.adsoftheworld.com/campaigns/instinct-never-lies
+- 1 Dec 2026. A ring of cast frames the product: figures with a director's chair, camera and clapper stand in an arc around the vehicle, every gaze and lens on it (same Ford campaign). Why it works: the cast's attention is a built-in arrow, no lines or callouts needed. The frames read as generated: take the staging, never the render finish (V-08).
+- 1 Dec 2026. Oversized mark plus a reversed descriptor bar: the wordmark spans about 60% of the pack width, the descriptor knocked out of a black bar right under it, claim small above and quantity small below (UNDO pre-alcohol gummies, designer Sarah Ryu, Dieline, 2026). Why it works: one mass reads at thumbnail size and the bar gives the second message its own container. https://thedieline.com/the-night-should-start-with-undos-pre-alcohol-gummies/
+- 1 Dec 2026. One saturated hue on a cool neutral ground: the whole product family in one hot pink on a slate blue-grey sweep, nothing else coloured (same UNDO shoot). Why it works: warm against cool separates product from ground without outlines or glows, and wellness reads expressive instead of clinical white.
+- 1 Dec 2026. Two or three colours, each with a job: constructivist posters (Rodchenko, Klutsis) kept to red, black and white so every element recedes or demands, with direction from a diagonal composition, not tilted type (LS Graphics, "7 Soviet poster techniques", 2026). Why it works: few colours set the hierarchy by colour alone. For us the diagonal runs through subject and props only; type stays level (L-45). https://www.ls.graphics/ideas/7-soviet-poster-techniques-designers-still-use-today-without-realizing-it
+
+Try next batch: copy on the gaze line for any ad with a person or animal looking at the product (Lucori or own-brand portfolio ads), because it fixes the reading order (L-27, L-46) with no arrows or extra elements.
+
 ## 1 Dec 2026 - Trend intel
 
 Job T, Tuesday (Behance trending + top agencies). Lasting moves go to trend-intel.md; these finds expire after 2 days (H-09).
