@@ -4,6 +4,12 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## B-15: portfolio link in the first DM (replaced 1 Dec 2026)
+
+Replaced by the new B-15 in design-bible.md (first DM has no link and ends with one small question; the link only after they reply). Why: about 20 link-first DMs got one polite reply, and the Behance card read as a template pitch.
+
+- **B-15** · 30 Nov 2026, from Shresht. No first comment under his own LinkedIn posts, with or without a link: "dont comment on my post with the link. sounds desperate". Sources in word posts are named in words. His portfolio link goes only in a first DM to a new connection. Existing comments stay unless he asks.
+
 ## B-03: themed AI portraits on LinkedIn carousels (replaced 29 Nov 2026, late)
 
 Replaced by the new B-03 in design-bible.md (no photo of him on carousels at all; profile kit stays real). He saw two Gemini film-director portraits, asked for the likeness pushed closer, then dropped the idea.

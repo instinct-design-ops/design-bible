@@ -2,6 +2,12 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## 1 Dec 2026 - LinkedIn to design
+
+- 1 Dec 2026. Split a CTR problem in two before touching the file. Low from day one means the hook is not stopping the thumb: write new headlines on the same visual. Started well, then slid as frequency rose, means fatigue: keep the proven headline and rebuild the visual, layout and colour (agrees with ad-psychology 23 Nov and 24 Nov fatigue notes; judge by link CTR). Source: linkedin/FACTS.md D5, D6.
+- 1 Dec 2026. The half-second name test: Decca (NYC ready-to-drink decaf) renamed from Tranquila because the name read as tequila at a glance. The same test applies to every pack and feed thumbnail: the product should say what it is before the headline is read.
+- 1 Dec 2026. First synthetic pre-test (G-11): of two portfolio ads, the one with a person and the moment of use (Pawtrail, round 4) beat the still product scene (Stillwater) on stop power, 8 vs 5, and tap intent, 6.3 vs 4, on a 6-twin US DTC-shopper panel. One test, a skewed panel (it leaned to designers); a hint that agrees with his lo-fi native preference, not proof.
+
 ## 1 Dec 2026 - Daily layout research
 
 Job A (Tuesday), judged from Instinct's 27 and 28 Nov layout candidates. Visual references only; these finds expire after 2 days (H-09).
