@@ -303,3 +303,9 @@ Live rule: W-12
 
 - L-35, first wording (29 Nov 2026, replaced the same evening after Shresht's second CTA comment):
   - **L-35** · 29 Nov 2026, from Shresht ("the text might have auto-layout itself and made itself centered to the pill... But from a normal, natural person's viewing angle, it was a bit towards the upper side"; on another pill: "it's not centered at all. You should move the text a bit up"). Auto-layout centres the line box, not the letters, and every font sits differently in its box (Newsreader read high, so he moved it 4 px down; Barlow read low). Centre the visible band from cap height to baseline in the shape, ignoring descenders, and nudge the label by eye until it looks centred at 100% and at thumbnail size. Check every pill, badge and button in every frame before export; measure the ink in the export if unsure (ad_check-style row scan).
+
+## B-17: subtitle colour for the other characters (replaced 3 Dec 2026)
+
+Replaced by the corrected B-17 (3 Dec 2026, after a frame-by-frame comparison with the @retirdclub reel he asked us to match: their friends' subtitles are cyan). The live version is B-17 in design-bible.md.
+
+> one-line pixel subs, white for the others and yellow for the hero

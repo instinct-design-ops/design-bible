@@ -2,6 +2,10 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## 3 Dec 2026 - LinkedIn to design
+
+- 3 Dec 2026. Plain name before clever name: a snack founder renamed a flavour from a playful name to a plain one ("Spicy Dill") after soft sales, because shoppers couldn't tell what the product was at a glance (founder post on LinkedIn, 3 Dec). Design read: on a static, the headline or product line should say plainly what the thing is before it tries to be clever, the same 5-second test as the shelf (Q-04). One founder's story, so feed only, not a rule; MPS copy stays verbatim (W-03), so on agency work this is a flag to raise, not a rewrite.
+
 ## 3 Dec 2026 - Trend intel
 
 Job T, Thursday (Behance trending + creative press). Behance finds are proven by appreciation (mostly the makers' own concept work); the Clio find is award-proven. Lasting moves go to trend-intel.md; these finds expire after 2 days (H-09).
