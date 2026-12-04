@@ -2,6 +2,16 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## 4 Dec 2026 - Daily layout research
+
+Job A, Friday. Fallback scan (no new layout candidates from the desk since 1 Dec): 3 finds. Visual references only, never assets to copy; these finds expire after 2 days (H-09).
+
+1. 4 Dec 2026. One accent colour, and it's a working object: a monochrome street shot (grey asphalt, brushed-silver cans, black type) where the only colour is the orange industrial cable tie that holds three cans together as a handle (ALTO Hard-Seltzer, Series Nemo, Barcelona, conceptual, Packaging of the World curator's pick, https://packagingoftheworld.com/2026/12/alto-hard-seltzer.html). Why it works: the eye goes straight to the one warm thing, and because it is useful (it carries the pack) the accent tells a story instead of decorating. New angle on trend-intel's "brand colour rationed as one light": the ration can be a prop, not only a light.
+2. 4 Dec 2026. Two variants as an inverted diptych: one frame split in half, a silver can on a pale grey sweep with black type (DAY) beside a black can on black with white type (NIGHT), same crop and light angle, only the values flipped (same ALTO project). Why it works: the pair reads in one glance as one product in two moments, with no copy needed; puts V-17 (the light follows when the product is used) into the layout. For two-SKU lines (day/night, AM/PM) as a 1:1 split, each half with its own readable copy zone (L-38). The motion-blurred wordmark on the cans is illegible by design: never on an ad's logo (L-41).
+3. 4 Dec 2026. Copy boxes step down the product's diagonal: a first-person phone shot of a cordless vacuum running bottom-left to top-right, with three plain white creator-story boxes stepping down in a zigzag beside the shaft, never on it (Samako CleanDetect, Subyect ad wall, https://www.subyect.com/). Why it works: the boxes follow the line the product already draws, so the reading path and the product are one path; the hook ("buying it a second time" plus an angry emoji) is resolved in box two, which pulls the read on. Native look: suggest first (V-07).
+
+Try next batch: the inverted diptych for any day/night or two-variant pair (an own-brand portfolio ad for a sleep and energy duo), because it shows two products as one idea at a glance.
+
 ## 4 Dec 2026 - Trend intel
 
 Job T, Friday (Behance trending + DTC statics in the Meta Ad Library). Behance finds are proven by appreciation or the curated gallery; DTC finds by run time to 4 Dec 2026. Lasting moves go to trend-intel.md; these finds expire after 2 days (H-09).
