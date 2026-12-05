@@ -92,3 +92,7 @@ His notes (9 Figma comments) and the rule each one leaves:
 - Ad 03 1:1: "how much spacing there is on the top-left corner and how much spacing is in the lower-right corner? ...balance spacing overall." Rule: opposite corners get matching margins; the product gets the type's margin (Whitespace).
 - Ad 04 1:1: "Why an empty place here?" (the band between the headline and the lower-left body), and of the marks: "make them look a bit more alive. This gives off a claude vibe." Rules: no dead bands between copy groups; comparison marks are hand-drawn, never circle-badge icons.
 - Ad 06 (all four frames): "When there is a color differentiation in the heading, instead of playing with the weight, you're already playing with the color." Rule: one emphasis device per headline (Hierarchy).
+
+## 5 Dec 2026 - Game reel look
+
+- Procedural low-poly characters built in Blender from code: "i dont think the animation is matching the style, its so cheap". Then CC0 PS2-style game models on mocap idle loops: "still the animation is way odd than the one in the reference". The reference's look is AI-made (prompted stills then image-to-video), so the Flow route was chosen (B-20).
