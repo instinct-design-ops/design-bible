@@ -2,6 +2,17 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## Week of 7 Dec 2026 - Winning ads
+
+Job B (fallback scan: no Instinct winning-ad finds this week). Four statics, all Long-running in the Meta Ad Library (still active on 7 Dec 2026), none with a published ad result. Visual references only. Full notes: research drop 2026-W50.
+
+- 7 Dec 2026. The proof number as the headline, with its footnote: a huge "86%" over three short lines ("agree: best anti-aging cream ever used"), the jar on a swoosh of its own cream, a two-line footnote naming the study size ([BABOR, Meta Ad Library](https://www.facebook.com/ads/library/?id=2204675753437602)). Judged: Long-running, 77 days, 4 ads on the creative. Third long-running stat-as-headline this month (with Prime Lab Research and Certified-Pep): supports L-26 and L-28; the footnote is how a claim number stays honest. Its tight heavy CTA box is not ours (L-33, L-34).
+- 7 Dec 2026. A phone photo that points at the proof: a hand holds the jar's back label to the camera, the ingredient line circled in a white hand-drawn loop, two Story-style caption boxes ([Wild Gold Tallow, Meta Ad Library](https://www.facebook.com/ads/library/?id=4322783381327948)). Judged: Long-running, 298 days. The native look V-07 keeps for Shresht's yes; worth offering DTC skincare clients as a tested option. The circled label fits V-06 and L-44. Out for research brands (R-01, R-03).
+- 7 Dec 2026. The face is the whole ad: a bare before/after selfie split with no text, logo or CTA on the image; a founder story in the copy does the selling ([Botanique Paris, Meta Ad Library](https://www.facebook.com/ads/library/?id=3866084660349814)). Judged: Long-running, 619 days. Supports V-16 and V-18; challenges V-04 and Q-06 (proof-led skincare can run with no design on the image). Check the client's claims register and Meta's health policy before any before/after.
+- 7 Dec 2026. A plain packshot on white earns its run in the catalogue slot, not on craft: serum bottle and box, all words on the pack ([DANG Lifestyle, Meta Ad Library](https://www.facebook.com/ads/library/?id=1078868541272265)). Judged: Long-running, 98 days, multiple versions. Challenges V-05, V-06 and Q-06; read it as a product-feed ad. A "simple product ad" request from a client still gets a tonal ground (V-11) and one device (V-04).
+
+Use next: the stat-as-headline with a footnote on Alpha One's dark product hero (V-10) for the purity number.
+
 ## 7 Dec 2026 - Trend intel
 
 Job T, Monday (Behance trending, then award winners). Two unlogged projects from Behance most appreciated this week (counts as read on 7 Dec 2026; both published in September 2026, still high in the weekly sort) and two 2026 award winners with static or poster work. These finds expire after 2 days (H-09).
