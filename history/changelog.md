@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 8 Dec 2026, 5:25am. New V-23 from Shresht on NURRA Batch #1: only the given copy goes on the ad (no cards, chips, stat tiles, pills, strips or UI words of ours, even from the MPS visual column), and when the CRD asks for people, real-feeling people carry most frames. Added by Claude on the Mac.
 - 8 Dec 2026, 4:35am. W-03 addendum from Shresht: MPS copy goes in character for character, punctuation included, with no added words anywhere, UI drawn in a phone included; every text layer is script-checked against the MPS before sending. Added by Claude on the Mac.
 - 8 Dec 2026, 4:15am. New W-21 from Shresht: the Roveir batch intake (ClickUp task, MPS read with strikethroughs and the credits row, the CRD he calls the "CID" with its mood board as the base, new clients researched first, frames per credit, first two ads first, Magnific only on his yes for that task). New client file clients/nurra.md (NURRA, Batch #1): brand, don'ts, claims register, sizes and open questions. Added by Claude on the Mac.
 - 7 Dec 2026, 10:25pm. Nightly retro: no new rules (no design feedback from Shresht today: no mood-board verdicts, Figma comments or renders to judge; his only messages were about a monitor). LinkedIn to design: one fact added to meta-platform-facts.md (Advantage+ now animates statics, so build every static to survive a push-in). Job T and Job B commits already carry changelog lines, nothing to backfill.
