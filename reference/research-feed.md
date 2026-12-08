@@ -2,6 +2,15 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## 8 Dec 2026 - Daily layout research
+
+Job A (fallback scan: no new Instinct candidates since 28 Nov). Visual references only. Full notes: research drop 2026-12-08-layout.
+
+- 8 Dec 2026. The idiom made literal, copy in the photo's dark corner, a brand strip below: a low macro of a footwell where the driver's boot is cast in riveted lead on the accelerator, "DON'T DRIVE WITH A LEAD FOOT." big in a heavy orange sans in the dark empty lower-left, and a full-width green strip along the bottom with an icon and "Respect the speed limits." left and the two logos right ([Prefeitura de Goiânia, Logos Propaganda, print, Dec 2026](https://www.adsoftheworld.com/campaigns/don-t-drive-with-a-lead-foot)). Why it works: the picture is the phrase, so headline and image land in one beat, and the strip keeps the tagline and logos off the hero. Supports L-41 (bottom strip) and V-06; on our ads the strip gets the same-hue gradient (V-11).
+- 8 Dec 2026. The product's surface carries the benefit's symbol, with a tiny figure for scale: a 4:5 tyre shot head-on from low, fading to black at the top, its tread blocks laid out as a cheetah's paw print with dust in the grooves and a small cheetah sitting on top at the centre line; short line above, sign-off bottom left, logo bottom right ([Michelin "The Art of Grip", student work, Dec 2026](https://www.adsoftheworld.com/campaigns/the-art-of-grip-visual-storytelling-in-tyre-advertising)). Why it works: the claim is drawn into the product instead of told, and the tiny animal against the huge tread gives scale contrast and a second read. Fits V-10; its small thin headline breaks L-26 and L-28, so take the image idea, not the type.
+- 8 Dec 2026. Half brand, half the moment of use: a white OOH frame split down the middle, the left half the wordmark over a heavy all-caps headline, the right half a tall strip of the phone format the campaign lives in with the brand's sticker over the embarrassing song ([Pleno "Área Protegida", Bastarda, Burson and Mindshare, OOH, Dec 2026](https://www.adsoftheworld.com/campaigns/area-protegida-protected-area)). Why it works: the right half shows the product in its exact moment, so the left only has to name it. Take only the split, shown as a picture: its stacked word pills would break V-23 and Q-07, and a native-format half is suggest-first (V-07).
+- Try next batch: the literal-idiom photo with a brand strip for any client whose benefit has a common phrase (a "heavy legs" or "foggy head" supplement, a "beauty sleep" product), because the picture says the headline in one beat (V-06) and the strip keeps the logo and small lines off the hero (L-41).
+
 ## 8 Dec 2026 - Trend intel
 
 Job T (Tuesday: Behance trending + agencies). Visual references only. Full notes: research drop 2026-12-08-intel; lasting moves in trend-intel.md.
