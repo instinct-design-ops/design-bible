@@ -12,6 +12,11 @@ Client rules for Nurra Health, a Roveir (RV agency) client since Creative Batch 
 - **NU-03** · 8 Dec 2026, from the Batch #1 CRD. No lab-coat clichés. No syringes, medicines, vials or medical devices. No chatbot or AI-only framing: on the site, people do the calling and AI does the paperwork. No guaranteed revenue: every revenue figure carries its MPS disclaimer. Never name the case-study client. Never "free for all patients": the line is "no cost to most patients".
 - **NU-04** · 8 Dec 2026. The CRD mood board can show things the MPS does not approve; in Batch #1 these were a "4X faster gap closure" stat and doctors in lab coats. The MPS copy and NU-03 win: leave such items out and flag them to Shresht.
 
+## Look and layout
+
+- **NU-06** · 9 Dec 2026, from Shresht on Batch #1 ads 03, 06, 07 and 10 ("Remove people from the visual and create the ad entirely without any visual, just plain text with a nice patterned biotechnology or medical (or the same field as a client) kind of pattern in the background. Maybe even something better: gradients, aurora gradients."; "Same feedback as ad 3"). These four ads are text-only on both sizes: no people, no product, no image. The copy alone, set big (headline 90-126 px on 4:5), over a soft aurora gradient (blurred lights in one hue family, V-11) with a faint medical or biotech line pattern (plus grid, pulse line, DNA helix, hex lattice) that fades out behind the copy, with grain. Each text-only ad still gets its own palette, pattern and alignment (V-01, V-04), light and dark ones mixed. People carry the other six ads (V-23).
+- **NU-07** · 9 Dec 2026, from Shresht's own edit on 01A (W-19, no comment): on 4:5 the disclaimer leaves the copy stack and sits in a white footer strip across the bottom (65 px, edge to edge), centred on one line, Inter Regular 22 in indigo at 70% (two lines and a taller strip only when one line won't fit, as on 02A). The logo line then closes the copy stack. 9:16 keeps the disclaimer under the logo line, because its bottom 35% sits under Meta's buttons (NU-05).
+
 ## Claims register (W-11)
 
 | Claim | Source | Status |
