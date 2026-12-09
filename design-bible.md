@@ -6,7 +6,7 @@ The rules in force for Shresht's ads and own-brand work. Every rule here applies
 
 | Folder | What's in it |
 |---|---|
-| `clients/` | One file per client: brand facts, logo and type specifics, product locks, claims register, review anchors. [Alpha One Labs](clients/alpha-one-labs.md) · [Lucori](clients/lucori.md) |
+| `clients/` | One file per client: brand facts, logo and type specifics, product locks, claims register, review anchors. [Alpha One Labs](clients/alpha-one-labs.md) · [Lucori](clients/lucori.md) · [NURRA](clients/nurra.md) · [YUVIGO](clients/yuvigo.md) |
 | `ops/` | [Studio Desk and Studio Link](ops/studio-desk.md): the full W-09, W-13 and W-14 |
 | `own-brand/` | [Behance](own-brand/behance.md): the full B-04, B-05 and B-08 · [LinkedIn posts](own-brand/linkedin.md): the full B-06 and B-07 |
 | `reference/` | Research that informs the rules: [layout studies](reference/layout-studies.md), [ad psychology](reference/ad-psychology.md), [Meta platform facts](reference/meta-platform-facts.md), [research feed](reference/research-feed.md), [trend intel](reference/trend-intel.md), [layout move library](reference/move-library.md), [approved directions](reference/approved-directions.md), [style directions](reference/style-directions.md), [reel studies](reference/reel-studies.md). Images the layout studies link are in `reference/images/` |
