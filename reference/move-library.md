@@ -48,6 +48,8 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | Split by state: one shirt, creased half and smooth half, the steamer on the line | 29 Nov 2026 | Steamly (03-30) | Awaiting review |
 | One-hue scene, cool: the bedroom in moon blue for a cooling pillow | 29 Nov 2026 | Frostfeather (03-21) | Awaiting review |
 | Frame inside the frame: the fryer's lit window, the child's face beside it | 29 Nov 2026 | Crispwell (03-22) | Awaiting review |
+| Dark product hero, reversed type: the product group fills the right half on dark velvet with fairy-light bokeh, white copy column on the dark half, white CTA, white-wordmark logo | 9 Dec 2026 | YUVIGO Batch #2 01 (gift box, vial and tablets) | Awaiting review |
+| Frame inside the frame, top-down: the product revealed through a hole torn in flat lilac wrapping paper, copy on the plain paper | 9 Dec 2026 | YUVIGO Batch #2 02 (pricing, vials and tablets) | Awaiting review |
 
 ## Untried
 
