@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 10 Dec 2026. From Shresht's Figma comments on YUVIGO Batch #2: an L-22 addendum (a phrase line breaks at its separator; the separator ends line 1 and the next phrase starts line 2 whole, from ad 10), and a V-22 addendum (the product, not a shinier prop, holds the eye; at least about 60 px between copy and product; soft highlight behind copy on mid-tone grounds, from ad 07). Added by Claude on the Mac.
 - 10 Dec 2026. New Q-17 from Shresht on YUVIGO Batch #2 04: props in a generated image are separate objects, never fused (the candy canes "sticking together" read as AI slop); check every render for merged props and re-check after any image edit. Added by Claude on the Mac.
 - 10 Dec 2026. L-56 settled for 9:16: no footer strip there; the disclaimer stays under the logo line inside the safe band (Shresht: "Keep under logo"). Added by Claude on the Mac.
 - 10 Dec 2026. New L-56 from Shresht on NURRA Batch #1 v7: the disclaimer goes in a white footer strip across the bottom of every ad (one line, centred, small, in the brand's dark colour), so the copy stack ends at the logo line and gets more room; from his own 01A edit and his words. Feed ratios now; 9:16 still open. NU-07 now points to it. Added by Claude on the Mac.
