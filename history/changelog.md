@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 10 Dec 2026. New YU-08 in clients/yuvigo.md from Shresht on YUVIGO Batch #2: a frame that shows tablets shows tablets only, with no vial; it covers 01 and 02, which were already approved. YU-06 now points to it. Added by Claude on the Mac.
 - 10 Dec 2026. From Shresht on YUVIGO Batch #2 01/02: L-42 addendum (on offer ads the price is the biggest, boldest type, above the headline), Q-16 addendum (a logo that blends into the ground fails: readable size, calm ground, one-colour contrast version when needed), new YU-07 in clients/yuvigo.md applying both. Added by Claude on the Mac.
 - 10 Dec 2026. G-12 confirmed by Shresht: Magnific's upscale and edit tools stay under the ask ("Keep the upscale and edit tools under the ask too"). Added by Claude on the Mac.
 - 9 Dec 2026. New G-12 from Shresht: Magnific credit cap. Each visual gets one Magnific generation of two images; small fixes are made in Figma (AI image tools, crop, masks, colour); any further Magnific spend on it (re-roll, new visual, Magnific's own edit or upscale) is asked first with the two renders attached. G-02, G-08, W-21 and L-54 now point to it. Added by Claude on the Mac.
