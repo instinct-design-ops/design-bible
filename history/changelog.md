@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 10 Dec 2026. L-56 settled for 9:16: no footer strip there; the disclaimer stays under the logo line inside the safe band (Shresht: "Keep under logo"). Added by Claude on the Mac.
 - 10 Dec 2026. New L-56 from Shresht on NURRA Batch #1 v7: the disclaimer goes in a white footer strip across the bottom of every ad (one line, centred, small, in the brand's dark colour), so the copy stack ends at the logo line and gets more room; from his own 01A edit and his words. Feed ratios now; 9:16 still open. NU-07 now points to it. Added by Claude on the Mac.
 - 10 Dec 2026. New YU-08 in clients/yuvigo.md from Shresht on YUVIGO Batch #2: a frame that shows tablets shows tablets only, with no vial; it covers 01 and 02, which were already approved. YU-06 now points to it. Added by Claude on the Mac.
 - 10 Dec 2026. From Shresht on YUVIGO Batch #2 01/02: L-42 addendum (on offer ads the price is the biggest, boldest type, above the headline), Q-16 addendum (a logo that blends into the ground fails: readable size, calm ground, one-colour contrast version when needed), new YU-07 in clients/yuvigo.md applying both. Added by Claude on the Mac.
