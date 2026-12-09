@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 9 Dec 2026, 11:55pm. YU-06 added to clients/yuvigo.md: Batch #2 visuals carry no people; vials in some ads, plain white tablets where the copy names semaglutide; full, high-contrast Christmas scenes (Shresht). YU-04's note on the MPS lifestyle direction now points to it.
 - 9 Dec 2026, 10:55pm. New client file clients/yuvigo.md (YUVIGO, Holiday Batch #2 intake, W-21 step 4): brand and Batch #1 look, the client's Batch #1 review notes (pink-to-purple, people-led, no clock), compliance don'ts, claims register, sizes 1x1 + 9x16 (his pick). Added by Claude on the Mac.
 - 9 Dec 2026, 11:05pm. From Shresht on NURRA Batch #1 v5: L-55 addendum (on 4:5 the face sits level with the copy column, beside the subline and CTA; lift, extend or slightly scale the photo to get there and keep the 24 px gap; on 9:16 lift as far as the gap allows), from his 02A edit and his "Yes, lift 05 and 07". Added by Claude on the Mac.
 - 9 Dec 2026, 10:40pm. From Shresht on NURRA Batch #1 v4: Q-02 addendum (on 4:5 and 9:16 the copy column starts about 77-78 px from the left, from his words and his own edits on 02A, 02B and 03A), L-38 repeat (clutter behind copy counts; keep the edge highlight with its own tonal ramp and the people cut out above it; cross-noted in L-55), W-07 repeat (a fix on one ratio goes on its resize unasked). Added by Claude on the Mac.
