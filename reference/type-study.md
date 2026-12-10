@@ -38,3 +38,29 @@ Same in all of them: few words a line, the headline filling the width, tight lea
 ## Where it was used
 
 Page "Typography (11 Dec)" in the Calibre copy (3060:11), nine frames on stand-in photos. Sent to Shresht 11 Dec, not yet judged.
+
+## Lettering as the idea (L-60, 11 Dec 2026)
+
+Shresht on the first work-shoes ad: "Think like Behance creative designers." The first try was "Twelve hours in. / Still comfy." in one clean sans, centred in the sky: correct, and could have sat on any ad. Looked at for this: the Nike, New Balance and Spotify lettering projects on Behance (New Balance's thin set-up and bold pay-off, "Fog. **Still running.**", is the closest).
+
+What changed, in order:
+
+1. **The idea first.** The soles face the camera, so they carry the words. STILL and COMFY have five letters each, one word per shoe.
+2. **Six sky lines tried on the photo, side by side:** 7am / 7pm either side of her head; "Twelve hours in." across; the same at double size behind her head (her hair ate "hours"); "HOUR 12" in heavy caps; "12 hours" thin; "Hour 12." thin. The last won: it needs no second line, because the shoes finish the sentence.
+3. **One family, two weights far apart.** Rubik Light at 295 px in the sky against Rubik's heavy block letters on the soles.
+4. **The photo was changed to serve the type.** Beige sky turned blue, so white reads at 5:1; subject enlarged; her hair in front of the bottom of "Hour", about 15% of its height.
+5. **Words cut.** No subline: the button says "Shop work shoes".
+
+How the sole lettering was made: letter outlines bent to the outline of each sole (each letter as wide as the sole is at that height), then shaded with the photo's own light. The first version had rubber grain on the letters; taken off again for L-59.
+
+Ways in, to try for any product:
+
+| Way | Example |
+|---|---|
+| The product says it | Words moulded into shoe soles; a word split across two pots that knock together |
+| An object is a letter | Two cherries as the oo in Good; a slim bottle as the i in night |
+| The letters do what the picture does | A word that surges up where two pots hit |
+| Quiet, then loud | One giant thin line answered by one heavy one |
+| Subject in front | Hair or product over the last 10-30% of the line |
+
+Test: cover the logo. If the lettering would suit another product, it isn't the idea yet.
