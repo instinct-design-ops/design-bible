@@ -61,7 +61,7 @@ The rules in force for Shresht's ads and own-brand work. Every rule here applies
   - Report the image count per ad and the batch total, and log each render in the ad's Studio Desk row.
 - **G-03** · Tool facts for the ask (context, not a default route):
   - Magnific connector, Business plan (connected 23 Nov 2026). It is the agency's work account: Roveir client jobs only (G-08). A free Magnific account also exists.
-  - Gemini API via Google AI Studio (GEMINI_API_KEY), pay per image: Standard about ₹4.30, Pro about ₹12.40, including GST (21 Nov 2026). Used for Shresht's own work so far (brand, X, portfolio, KDP).
+  - Gemini API (the paid, pay-per-image route): retired 11 Dec 2026, from Shresht: "I don't want to pay anything", and "Yes, remove it" about its key. Never use it; own-work images come from the free Gemini app (below). The twice-weekly Behance showcase job has the free Gemini app as its set route, two images an ad.
   - Higgsfield skipped (21 Nov 2026): $27/month billed yearly only beats the API past about 200 Pro images a month, and type is set in Figma anyway. Revisit only if motion ads become a real ask.
   - Figma is the design surface (20 Nov 2026): one file per client, batch pages inside.
   - Gemini Pro in Shresht's own Chrome (28 Nov 2026): free on his account, the default free route for his own work; erase the sparkle before use (G-07).
