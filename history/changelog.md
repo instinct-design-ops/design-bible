@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 11 Dec 2026. New W-25 from Shresht: the Golden Folder, a Figma file that gets two of our own ads every day without asking, made from the Inspo Vault; when an ad isn't good enough, rebuild it from those. G-01 gains that one exception (free generators only). Two rows added to reference/move-library.md. Added by Claude on the Mac.
 - 11 Dec 2026. New W-24 from Shresht: the Inspo Vault, one named place for every ad link he likes; saying the name means opening the links again before making the ad. The links live in the inspo-vault skill, not here.
 - 11 Dec 2026. New V-30 from Shresht: three more campaign looks (wide-angle street, colour table, night still life), from Nike Pegasus 40, Bono and Little Garden plus nine projects like them and Pinterest; full study in reference/three-looks-study.md. One untried move added to reference/move-library.md. Added by Claude on the Mac.
 - 11 Dec 2026. New L-58 from Shresht on the Calibre trial: headlines are designed, two or three full-width lines with one change of voice each and a bold lead in the subline; full study in reference/type-study.md.
