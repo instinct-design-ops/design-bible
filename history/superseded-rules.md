@@ -4,6 +4,14 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## V-08 and V-16: the iPhone look for every person (narrowed 11 Dec 2026)
+
+Narrowed by V-26 in design-bible.md (the campaign look is now the standard). The iPhone look stays for UGC-style ads only. The old wording:
+
+> A full person with a face is rendered as an iPhone capture
+
+> In the real-people direction every photo must read as a phone snapshot
+
 ## B-15: portfolio link in the first DM (replaced 1 Dec 2026)
 
 Replaced by the new B-15 in design-bible.md (first DM has no link and ends with one small question; the link only after they reply). Why: about 20 link-first DMs got one polite reply, and the Behance card read as a template pitch.

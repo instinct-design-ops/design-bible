@@ -1,0 +1,50 @@
+# The campaign look
+
+The full study behind rule V-26. Shresht, 11 Dec 2026, on Frontline Growth's three portfolio boards: "They look really campaign-style, really good. The feel, warmth, texture, everything, placement to shots, back shots, angles, everything is up to the point ... this is the best quality that I've ever seen."
+
+What was studied: every ad on the three boards, 272 in all. Necessary Good (skincare, 124), Oxford Online Pharmacy (weight, hair and ED care, 69) and JERMS (gut powder, 79). Visual references only, never assets to copy.
+
+## What makes them look like a campaign
+
+1. **The set is the copy space.** There is no scrim, fade or panel under the type. The photo is planned with 40-55% of calm ground in it: open sky, a seamless paper sweep, a painted wall, a shaded worktop. The copy sits on real set.
+2. **One ground colour per ad, and it is the brand's.** Oxford's blue is the sky. JERMS' pouch runs pink to blue, so its walls are powder blue and its night sets navy. Necessary Good shoots its burgundy pack on burgundy and plum. Then warm skin or food, and one accent for the CTA. Three colours, no more.
+3. **One hard light with a name.** Low golden sun, a shaft of window light, a single studio key. It rakes from the side, it is warm, and it leaves one crisp shadow shape. Never flat front light, never grey overcast. The warmth he likes is this: warm light on skin against a cool or deep ground.
+4. **A camera position with a reason.**
+   - Low, looking up: the man and the sky, the couple on the hill. It makes ordinary people heroic.
+   - Wide-angle thrust (about 24 mm): an arm pushes the product at the lens, the product is huge, the face sits behind it.
+   - Extreme close-up: half a face filling a tall panel, every pore, one eye.
+   - Straight overhead with window-bar shadows.
+   - Low macro: food or a pack as a monument, from plate height.
+   - Peeking in: the top of a head and one hand rising from the bottom edge.
+5. **Big and cropped on purpose.** The subject owns the bottom or one side and runs off the frame. Heads start 25-50% of the way down. Nothing small floats in a big room.
+6. **Real casting.** 30s to 50s, stubble, freckles, sun-red noses, grey hairs, forehead lines. Looking past the camera or straight down the lens, one clear feeling. Plain clothes with weave and creases: chambray, linen, chunky knit, a white tee.
+7. **Texture you can feel.** Creased linen, pores, wet drops on a pouch, powder mid-air, syrup pouring, seeds on an avocado. One tactile hero detail per ad, tack sharp.
+8. **A moment, or a small joke.** Tired twin beside the fresh twin. A pouch sitting in ice cream. "Will I fit?" beside a plastic chair. The picture says the headline before it is read.
+9. **To-the-point type.** Two or three headline lines, very big, tight leading, one change of voice (an italic phrase, or the last line). Two short lines of support, one CTA, one logo. Nothing else. Left-aligned when the subject is right, centred when it is centred.
+
+## Where they can be beaten (the 10%)
+
+- Copy and buttons sit on people's chests and arms (the hair-loss tee, the funny-lad button). Ours never do (L-55).
+- White callout boxes cover arms and packs. Ours carry only the given copy (V-23).
+- Headlines run over the product ("STEP" over the bottle). Ours keep clear (V-22).
+- Logo sublines and button labels too small to read on a phone (Q-04, L-31).
+- Letter-spacing accidents in big italics ("f amiliar"). Check every headline at 200%.
+- Some food and skin is over-sharpened by AI: melted seeds, plastic pores. Ours is checked at full size (V-08).
+- Light on the cut-out doesn't match the ground on a third of them. Ours is shot in one take: subject, ground and shadow in one render.
+
+## The prompt recipe
+
+Attach one or two of the reference ads as "camera, lens, light and finish only; do not copy text, product or person", then write, in this order:
+
+1. FRAME: ratio, and which part stays empty ("the whole upper half is only calm, empty, dark green wall").
+2. SUBJECT: age, hair, one flaw, clothes by fabric, the exact expression and why.
+3. HERO DETAIL: the one tactile thing that is tack sharp.
+4. POSITION: where the top of the head falls, which edges crop the body.
+5. GROUND: one brand colour, with its hex, and what it is made of.
+6. LIGHT: one hard warm source, its direction, the shadow it throws, and how the set itself darkens the copy area (a roof's shade on a sunlit wall, night at the top of the sweep).
+7. PALETTE: three colours by name.
+8. FINISH: fine film grain, f/8, true colours, editorial advertising quality, no retouching glow. No text, letters, numbers, logos or watermark.
+
+A phone in the shot: ask for a plain, blank, evenly lit white screen with all four corners showing and no finger over it, then place the client's real screen on it in Figma.
+
+Line a batch up side by side: each ad uses a different camera position from the list in 4, and all of them share the brand's ground colour. That is what makes three ads look like one campaign.
