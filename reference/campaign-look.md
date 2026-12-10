@@ -37,13 +37,13 @@ What was studied: every ad on the three boards, 272 in all. Necessary Good (skin
 Attach one or two of the reference ads as "camera, lens, light and finish only; do not copy text, product or person", then write, in this order:
 
 1. FRAME: ratio, and which part stays empty ("the whole upper half is only calm, empty, dark green wall").
-2. SUBJECT: a random stranger, different from every other ad in the batch: age, ethnicity, build, hair colour, two or three flaws, clothes by fabric, the exact expression and why.
+2. SUBJECT: a random stranger, different from every other ad in the batch: age, ethnicity, build, hair colour, really good-looking with real skin and one or two small human details (V-27 addendum), clothes by fabric, the exact expression and why.
 3. HERO DETAIL: the one tactile thing that is tack sharp.
 4. POSITION: where the top of the head falls, which edges crop the body.
 5. PLACE: a real, ordinary room or street where this problem happens, with three pieces of everyday clutter. Name the wall colour; it is never the brand's and differs from every other ad in the batch (V-27).
 6. LIGHT: one hard warm source, its direction, the shadow it throws, and how the set itself darkens the copy area (a roof's shade on a sunlit wall, night at the top of the sweep).
 7. PALETTE: what the room would really hold. Say "no [brand colour] anywhere".
-8. FINISH: fine film grain, f/8, true colours, editorial advertising quality, no retouching glow. No text, letters, numbers, logos or watermark.
+8. FINISH: fine film grain, f/8, true colours, tack sharp, editorial advertising quality, no retouching glow; never dim, grey or gritty. No text, letters, numbers, logos or watermark.
 
 A phone in the shot: ask for a plain, blank, evenly lit white screen with all four corners showing and no finger over it, then place the client's real screen on it in Figma.
 
