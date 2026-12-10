@@ -23,7 +23,7 @@ Same in all of them: few words a line, the headline filling the width, tight lea
 ## The moves, with numbers (1080 wide, Denim INK WD)
 
 - **Size jump.** Set-up line at half the size of the pay-off word. "What's your energy" 72 / "breakthrough?" 141. Good when the last word carries the idea.
-- **Fade.** Last line runs white to 50% white, left to right, starting about a quarter in. "Constant / fatigue?" 217, 88% leading, -3.5%. Only when the fade means something (energy running out). Keep the last letter readable.
+- **Fade.** Last line runs white to 50% white, left to right, starting about a quarter in. Only when the fade means something (energy running out). Keep the last letter readable. On the fatigue ad: "Constant" left and "fatigue?" stepped right, 164 on 9:16 and 140 on 4:5. Stacked left at 217 it is bigger but leaves the photo under half.
 - **Step.** First line on the left edge, the rest on the right edge, both edges shared with the copy column. "Get an all-in-one / preventative / health doctor" 124, 95%.
 - **Two tones.** Set-up line at 60% white, the rest full white. The calmest of the four.
 - Not tried on Calibre, whose guide keeps headlines black or white in one family: italic turn, accent-colour line, regular-to-bold.
@@ -33,7 +33,7 @@ Same in all of them: few words a line, the headline filling the width, tight lea
 - Leading 88-95%, tracking -2 to -3.5% (the bigger, the tighter). Subline 40-42, 116%, -1%. CTA label 42-44 Regular.
 - Bold lead: the subline's first phrase in the heavier weight, one step up only (Denim Strong on Body), and it should be the benefit.
 - A stepped line whose descenders meet the next line's ascenders: slide it sideways until the tails drop over short letters.
-- Full-width sublines push the person down: the head tops out around y 860 on 9:16 and y 720-780 on 4:5, right of x 620, beside the CTA. To raise the head (L-55, V-27), the copy has to get narrower or shorter, so tell whoever makes the photo.
+- The type has to leave the photo 0.55 of the frame (L-55, V-27): head or phone top at y 864 or higher on 9:16 and y 607 or higher on 4:5. So on a full-width stack the subline ends by about y 790 on 9:16 and y 580 on 4:5, and the button and logo sit beside the person, left of x 600. When it runs long, shrink the headline before anything else. The first try missed this (4:5 at 0.42-0.46, two 9:16s at 0.48-0.51) and was caught by the visuals session the same morning.
 
 ## Where it was used
 
