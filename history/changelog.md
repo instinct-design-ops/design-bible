@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 10 Dec 2026, 7:50am. Job T trend intel (Thursday, Behance + creative press): 6 finds in reference/research-feed.md; trend-intel.md: "leave it out" promoted to in force (4 sightings, a Clio Gold and three roster agencies, BK Brazil Clean Menu by AlmapBBDO); bumped frame inside the frame (5), the brand's own shape (11), brand colour rationed as one light (5), one weather (8), the functional number (3); still 25 moves (6 in force). Research-feed sections from 7 Dec removed (H-09). Added by Claude on the Mac.
 - 10 Dec 2026. From Shresht's Figma comments on YUVIGO Batch #2: an L-22 addendum (a phrase line breaks at its separator; the separator ends line 1 and the next phrase starts line 2 whole, from ad 10), and a V-22 addendum (the product, not a shinier prop, holds the eye; at least about 60 px between copy and product; soft highlight behind copy on mid-tone grounds, from ad 07). Added by Claude on the Mac.
 - 10 Dec 2026. New Q-17 from Shresht on YUVIGO Batch #2 04: props in a generated image are separate objects, never fused (the candy canes "sticking together" read as AI slop); check every render for merged props and re-check after any image edit. Added by Claude on the Mac.
 - 10 Dec 2026. L-56 settled for 9:16: no footer strip there; the disclaimer stays under the logo line inside the safe band (Shresht: "Keep under logo"). Added by Claude on the Mac.
