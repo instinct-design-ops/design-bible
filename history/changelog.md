@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 11 Dec 2026. New V-30 from Shresht: three more campaign looks (wide-angle street, colour table, night still life), from Nike Pegasus 40, Bono and Little Garden plus nine projects like them and Pinterest; full study in reference/three-looks-study.md. One untried move added to reference/move-library.md. Added by Claude on the Mac.
 - 11 Dec 2026. New L-58 from Shresht on the Calibre trial: headlines are designed, two or three full-width lines with one change of voice each and a bold lead in the subline; full study in reference/type-study.md.
 - 11 Dec 2026. V-27 addendum from Shresht on the Calibre round 5 photos ("a downgrade ... sharp and campaign-style. The model should look good"): real does not mean plain; sharp, bright, campaign-grade photos with really good-looking models, and a ranked reference board before any new photo. reference/campaign-look.md prompt lines changed to match. Added by Claude on the Mac.
 - 11 Dec 2026. New V-29 from Shresht: the flash campaign look, from the Nike x Amazônia concept campaign and ten projects like it, as a direction for brand and campaign visuals; full study in reference/flash-campaign-study.md. One untried move added to reference/move-library.md. Added by Claude on the Mac.
