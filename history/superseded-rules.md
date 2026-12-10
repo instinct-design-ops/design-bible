@@ -317,3 +317,11 @@ Live rule: W-12
 Replaced by the corrected B-17 (3 Dec 2026, after a frame-by-frame comparison with the @retirdclub reel he asked us to match: their friends' subtitles are cyan). The live version is B-17 in design-bible.md.
 
 > one-line pixel subs, white for the others and yellow for the hero
+
+## V-26: one brand-coloured ground (replaced 11 Dec 2026)
+
+Replaced the same day by V-27: Shresht said brand-colour sets, the same in every ad, make the photos look AI-generated.
+
+> one brand-coloured ground
+>
+> Line a batch up side by side: each ad uses a different camera position from the list in 4, and all of them share the brand's ground colour. That is what makes three ads look like one campaign.

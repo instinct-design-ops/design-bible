@@ -7,7 +7,7 @@ What was studied: every ad on the three boards, 272 in all. Necessary Good (skin
 ## What makes them look like a campaign
 
 1. **The set is the copy space.** There is no scrim, fade or panel under the type. The photo is planned with 40-55% of calm ground in it: open sky, a seamless paper sweep, a painted wall, a shaded worktop. The copy sits on real set.
-2. **One ground colour per ad, and it is the brand's.** Oxford's blue is the sky. JERMS' pouch runs pink to blue, so its walls are powder blue and its night sets navy. Necessary Good shoots its burgundy pack on burgundy and plum. Then warm skin or food, and one accent for the CTA. Three colours, no more.
+2. **One ground colour per ad.** (What the references do with their brand colours is below for the record only. Ours never put the brand colour in the photo, and no two ads in a batch share a ground: V-27, Shresht, 11 Dec 2026.) Oxford's blue is the sky. JERMS' pouch runs pink to blue, so its walls are powder blue and its night sets navy. Necessary Good shoots its burgundy pack on burgundy and plum. Then warm skin or food, and one accent for the CTA. Three colours, no more.
 3. **One hard light with a name.** Low golden sun, a shaft of window light, a single studio key. It rakes from the side, it is warm, and it leaves one crisp shadow shape. Never flat front light, never grey overcast. The warmth he likes is this: warm light on skin against a cool or deep ground.
 4. **A camera position with a reason.**
    - Low, looking up: the man and the sky, the couple on the hill. It makes ordinary people heroic.
@@ -37,14 +37,14 @@ What was studied: every ad on the three boards, 272 in all. Necessary Good (skin
 Attach one or two of the reference ads as "camera, lens, light and finish only; do not copy text, product or person", then write, in this order:
 
 1. FRAME: ratio, and which part stays empty ("the whole upper half is only calm, empty, dark green wall").
-2. SUBJECT: age, hair, one flaw, clothes by fabric, the exact expression and why.
+2. SUBJECT: a random stranger, different from every other ad in the batch: age, ethnicity, build, hair colour, two or three flaws, clothes by fabric, the exact expression and why.
 3. HERO DETAIL: the one tactile thing that is tack sharp.
 4. POSITION: where the top of the head falls, which edges crop the body.
-5. GROUND: one brand colour, with its hex, and what it is made of.
+5. PLACE: a real, ordinary room or street where this problem happens, with three pieces of everyday clutter. Name the wall colour; it is never the brand's and differs from every other ad in the batch (V-27).
 6. LIGHT: one hard warm source, its direction, the shadow it throws, and how the set itself darkens the copy area (a roof's shade on a sunlit wall, night at the top of the sweep).
-7. PALETTE: three colours by name.
+7. PALETTE: what the room would really hold. Say "no [brand colour] anywhere".
 8. FINISH: fine film grain, f/8, true colours, editorial advertising quality, no retouching glow. No text, letters, numbers, logos or watermark.
 
 A phone in the shot: ask for a plain, blank, evenly lit white screen with all four corners showing and no finger over it, then place the client's real screen on it in Figma.
 
-Line a batch up side by side: each ad uses a different camera position from the list in 4, and all of them share the brand's ground colour. That is what makes three ads look like one campaign.
+Line a batch up side by side: each ad uses a different camera position from the list in 4, and each has its own place, light and cast: different wall colour, time of day, age, hair and skin. A shared brand-colour set is what made the Calibre round 4 photos look AI-made (V-27). The type, logo and CTA are what tie the batch together.
