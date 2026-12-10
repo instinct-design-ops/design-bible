@@ -63,6 +63,7 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 
 Candidates for the next batches. Move a line into Used when it's built.
 
+- Borrowed animal: the benefit cast as a real animal beside the person, played straight (bear for sleep, goat for joints), with the product pushed at the lens (V-29).
 - Type framed by the product: the headline sits inside the negative space the product's form makes (the curve of a handle, the gap between two objects).
 - Scale contrast: one huge macro crop of the product's texture or detail beside the whole product small.
 - Product sequence: the same product in 3 states (closed, open, in use) as one rhythm across the frame.
