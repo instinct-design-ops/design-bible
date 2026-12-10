@@ -58,8 +58,8 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | Frame inside the frame: frosted lilac glass with one wiped-clear oval showing a heap of tablets on plum velvet (vials taken out 10 Dec, YU-08), 2x2 price grid on the frost | 10 Dec 2026 | YUVIGO Batch #2 08 (pricing, tablets only) | Awaiting review |
 | Prop as frame: a stethoscope curled into a wreath with a plum bow, filled with tablets (vial taken out 10 Dec, YU-08) | 10 Dec 2026 | YUVIGO Batch #2 09 (physician helps you choose) | Awaiting review |
 | The last present: a royal-purple box with gold ribbon beside the vial, the strongest accent in the batch, the offer itself as the headline | 10 Dec 2026 | YUVIGO Batch #2 10 (last chance, vial) | Awaiting review |
-| Giant thin headline in the open sky, the person's cut-out head covering the bottom of the last line; the product is the only warm colour | 11 Dec 2026 | Swelter (Golden Folder), after Lumen (V-28) | Awaiting review |
-| Borrowed animal under a hard night flash: the saying made real (a duck held by the person in the jacket), small set-up line over a pay-off line more than twice its size | 11 Dec 2026 | Mardle (Golden Folder), after V-29 and L-58 | Awaiting review |
+| Giant thin headline in the open sky, the person's cut-out head covering the bottom of the last line; the product is the only warm colour | 11 Dec 2026 | Swelter (Golden Folder), after Lumen (V-28) | Winner: "Really nice ... This is really good. Well done" (V-31). |
+| Borrowed animal under a hard night flash: the saying made real (a duck held by the person in the jacket), small set-up line over a pay-off line more than twice its size | 11 Dec 2026 | Mardle (Golden Folder), after V-29 and L-58 | Winner: "Really nice ... This is really good. Well done" (V-31). |
 
 ## Untried
 
