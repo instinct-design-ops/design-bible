@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 11 Dec 2026, 12:55pm. reference/golden-tricks.md brought in line with the rules Shresht set after it: no drops or grain over letters and no drop shadows (L-59), lettering as the idea (L-60), the idea line and swap test first (W-26). No new rule. Added by Claude on the Mac.
 - 11 Dec 2026. Job A layout research (fallback scan): 3 finds added to reference/research-feed.md (two prices in one scene, the price tag as punchline, the pack in its raw ingredients); finds past 2 days removed (H-09). Added by Claude on the Mac.
 - 11 Dec 2026, 4:55am. New L-60 from Shresht on the work-shoes ad: the lettering is the idea, not a caption; one sentence on why the letters look like that, six ideas on the real photo, build the one that only fits this product. How-to added to reference/type-study.md.
 - 11 Dec 2026. New W-26 from Shresht: idea first, rules last, with two strikes before a new idea; from comparing every ad he has had researched with every ad of ours (what theirs do to the eye, where ours go wrong, the designer's thinking, the whole process). New reference/why-theirs-win.md. Added by Claude on the Mac.
