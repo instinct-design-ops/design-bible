@@ -15,7 +15,7 @@ So this page replaces the reference hunt for ads like these (Bible V-31). Read i
 7. **The empty space is ordered in the prompt, in percentages.** "The whole left 45 percent and the whole top third are only empty clear sky." "The bottom 40 percent is only black, still, empty water." The copy then sits straight on the photo: no panel, no box, no band. At most a soft dark fade, edge to edge, 45% at its darkest.
 8. **The headline is the second hero, with one trick and no more.** Two lines, about 82% of the frame wide (877-886 px of 1080). The voice matches the light: thin and airy in the sun, heavy and tight in the dark. The trick has to come from this product (L-60): write one sentence saying why the letters look like that, try about six type ideas on the real photo, and build the one that wouldn't work on another product.
 9. **Everything else goes quiet.** One subline with the benefit half one weight heavier, a white pill, a wordmark. Nothing else on the ad.
-10. **The finish is real.** The product carries its wordmark, set along its own angle, in one plain, clean colour that reads at a glance. Nothing lies over the letters: no drops, grain or blend mode, and no drop shadow on anything (L-59). Cut-out hair keeps its fuzz. The film grain is in the photo, under the type. (Swelter's can still has drops over its name; it was made before L-59, so don't copy that part.)
+10. **The finish is real.** The product carries its wordmark, set along its own angle, in one plain, clean colour that reads at a glance. Nothing lies over the letters: no drops, grain or blend mode, and no drop shadow on anything (L-59). Cut-out hair keeps its fuzz. The film grain is in the photo, under the type.
 
 ## The two headline tricks, with numbers (1080 x 1350)
 
