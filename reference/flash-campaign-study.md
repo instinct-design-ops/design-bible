@@ -39,6 +39,6 @@ Where it can be beaten: "INDOMÁVEL" loses letters behind bodies, and "BRUTA" an
 
 **Prompt opening:** "Generate an image, vertical 4:5. High-end outdoor campaign photograph, 24 mm lens, f/8, low camera. A hard flash close to the camera lights the person and the product; the place behind is two stops darker. Real skin with pores and flyaway hair, heavy fabric weave, true colours, fine film grain. No text, letters, numbers, logos or watermark. Keep the bottom-right corner plain."
 
-Then, in order: the place and hour; the stranger (age, hair, two or three flaws, clothes by fabric); the verb; the strange thing; the product pushed at the lens, nearest and sharpest; where the top of the head falls (above halfway); the empty zone for copy.
+Then, in order: the place and hour; the stranger (a really good-looking model: age, hair, one or two small human details, clothes by fabric); the verb; the strange thing; the product pushed at the lens, nearest and sharpest; where the top of the head falls (above halfway); the empty zone for copy.
 
 Untested as of 11 Dec 2026: nothing has been generated with it yet.

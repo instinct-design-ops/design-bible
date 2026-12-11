@@ -4,7 +4,7 @@ Moved from design-bible.md on 25 Nov 2026, text unchanged.
 
 Mood board round 1, 20 Nov 2026. All three approved, no rejections. Source: design4.ca/guides/supplement-ads. Visual references only; not performance-verified, not assets to copy.
 
-- Ritual: tonal product photography. One brand hue, one architectural prop, hard directional light. Keep clean space for approved copy instead of overlaying it on the product.
+- Ritual: tonal product photography. One brand hue in type and ground only (not walls, clothes or props, V-27), one architectural prop, hard directional light. Keep clean space for approved copy instead of overlaying it on the product.
 
 - Seed: one-variable comparison. Split background, matched scale and position, exactly one comparison variable, readable before the copy.
 

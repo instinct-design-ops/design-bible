@@ -1,5 +1,7 @@
 # Type study: how winning ads set their words
 
+**Status, 11 Dec 2026.** The first frames built from the moves below were turned down by Shresht ("really cheap ... The inspirations which you have set below, along with the designs, are really good, and they look nothing like that"). The moves are a toolbox, not the idea. Start from the idea line (W-26) and the lettering idea on the real photo (L-60, further down this page); no shadow and nothing over the letters (L-59). The fade and two-tone moves were part of the frames he turned down: use them only when they are the idea itself.
+
 Shresht, 11 Dec 2026, for the Calibre trial: "study really good typography styles too. You can even check their own ads, the three links which I sent, and the trial Figma links which they have sent ... Search up some more typography styles on Pinterest, some really winning typography styles for my ads, and on Behance too ... think like a pro, like a pro designer". Rule L-58.
 
 Looked at on 11 Dec 2026: Calibre's brand guide, October ads and pasted inspiration (the trial Figma); every ad on Frontline Growth's three Foreplay boards (Necessary Good, Oxford, JERMS); the longest-running Meta ads of Whoop, Seed, Hims, Function, Oura and Withings; Emmanuel Alhassan's Lumen on Behance. Pinterest showed one page signed out, then blocked. Behance's search gives mostly mockups; named projects are the useful part.

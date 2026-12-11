@@ -8,33 +8,33 @@ Studied about 90 ads across Subyect's public work (subyect.com ad wall and proje
 
 - 23 Nov 2026. One structural idea per ad: the strongest ads commit to a single layout device (a wheel, a flowchart, a mirrored split, a panel) instead of the generic headline-photo-CTA stack. The weak ads in the set all share that default: top headline, middle photo, bottom pill.
 
-- 23 Nov 2026. Center axis with orbiting proof: product dead center; label pills, ingredients or stats float around it on implied rails or a circle (Subyect Mobile Vikings: floating label pills on rails around the phone; Roveir Graymatter: radial ingredient wheel, wedges around the bottle with monospace labels on the circle). The orbit turns specs into composition.
+- 23 Nov 2026. Center axis with orbiting proof: product dead center; label pills, ingredients or stats float around it on implied rails or a circle (Subyect Mobile Vikings: floating label pills on rails around the phone; Roveir Graymatter: radial ingredient wheel, wedges around the bottle with monospace labels on the circle). The orbit turns specs into composition. [Off unless the brief supplies the labels and stats: V-23.]
 
   ![Mobile Vikings: floating label pills on rails around the product](images/mobile-vikings-pills-on-rails.png)
 
   ![Graymatter: radial ingredient wheel, wedges around the pack](images/graymatter-ingredient-wheel.png)
 
-- 23 Nov 2026. A diagram can be the whole layout: Subyect Q-Park runs a decision flowchart down the frame and the green outcome box doubles as the CTA; Roveia Verve's weight-loss ad is a three-step vertical timeline with numbered cards alternating sides. The process itself becomes the layout.
+- 23 Nov 2026. A diagram can be the whole layout: Subyect Q-Park runs a decision flowchart down the frame and the green outcome box doubles as the CTA; Roveia Verve's weight-loss ad is a three-step vertical timeline with numbered cards alternating sides. The process itself becomes the layout. [Timelines and numbered cards only with the brief's own words: V-23.]
 
   ![Q-Park: decision flowchart as the whole layout](images/q-park-flowchart.png)
 
-- 23 Nov 2026. Mirrored splits sell contrast: split the canvas and repeat the same module on each side - blurred competitor vs sharp product (Subyect Hears: label pill, star row and quote on each half), or old-me struck through vs new-me (Roveia Verve). Symmetry makes the comparison readable at a glance.
+- 23 Nov 2026. Mirrored splits sell contrast: split the canvas and repeat the same module on each side - blurred competitor vs sharp product (Subyect Hears: label pill, star row and quote on each half), or old-me struck through vs new-me (Roveia Verve). Symmetry makes the comparison readable at a glance. [No pills, star rows or quotes of ours: V-23.]
 
   ![Hears: mirrored split, blurred competitor vs sharp product](images/hears-mirrored-split.png)
 
-- 23 Nov 2026. Panel vs photo split, roughly 40/60: a flat-color text panel against a full-height lifestyle photo (Subyect Amacx: navy panel with headline, chips and CTA against the athlete shot). The panel informs, the photo feels.
+- 23 Nov 2026. Panel vs photo split, roughly 40/60: a same-hue gradient text panel (V-11) against a full-height lifestyle photo (Subyect Amacx: navy panel with headline, chips and CTA against the athlete shot). The panel informs, the photo feels. [Brief copy only, no added chips: V-23.]
 
   ![Amacx: flat-color text panel against a full-height photo](images/amacx-panel-split.png)
 
 - 23 Nov 2026. Strikethrough marks the old: old price or old state struck through beside the new (Roveia Wellvia: $259 struck to $129.99; Roveia Verve: symptoms struck under old-me). The strike carries the comparison; no extra copy needed.
 
-- 23 Nov 2026. UI mimicry as layout: fake chat bubbles, comment sheets, iOS toggles, review cards and real screenshots (Google Maps route on Roveir Traction, export dialog on Roveir Metatailor) carry the copy, and the UI's own grid becomes the layout grid (Subyect Hears and Blocout).
+- 23 Nov 2026. UI mimicry as layout: fake chat bubbles, comment sheets, iOS toggles, review cards and real screenshots (Google Maps route on Roveir Traction, export dialog on Roveir Metatailor) carry the copy, and the UI's own grid becomes the layout grid (Subyect Hears and Blocout). [Off unless the brief supplies the UI and its words: V-23, W-03.]
 
 - 23 Nov 2026. One headline device per ad: a marker highlight, a color swap or one italic serif accent word, never all three at once (Subyect throughout). [Live rule L-24: never an italic serif accent inside a headline; L-25: one device, colour or weight.]
 
-- 23 Nov 2026. Serif carries emotion, sans carries information: display serif or condensed uppercase for the headline, small sans for specs and labels (Roveir Graymatter mixes an italic serif word into a sans stack). [Live rule L-24: one family per headline; a serif accent inside a sans headline flags as machine-made.]
+- 23 Nov 2026. Serif carries emotion, sans carries information: a heavy sans for the headline (serif only as the exception, never condensed: L-40), small sans for specs and labels (Roveir Graymatter mixes an italic serif word into a sans stack). [Live rule L-24: one family per headline; a serif accent inside a sans headline flags as machine-made.]
 
-- 23 Nov 2026. Benefits go in pill chips, 2-3 max, in one row or a loose stack, never as a typed bullet list (Subyect Hears chips and Blocout toggles).
+- 23 Nov 2026. Benefits stay as plain brief copy lines, never pill chips of ours (V-23) and never a typed bullet list.
 
 - 23 Nov 2026. Corner framing: product cropped at opposite corners or propped at frame edges, leaving the center for the text stack (Roveia Verve vials at the corners).
 
@@ -83,12 +83,12 @@ Reviewed on Shresht's ask, 24 Nov 2026: home, portfolio, the Hollow Socks and Oa
 
 - 24 Nov 2026. Brief before design: every concept gets five answers before any image prompt, in this order: the person, what they really want (usually a feeling), how aware they are, the belief that has to shift, and only then the angle. Write them above each concept in the batch notes. Weak briefs jump straight to the angle.
 - 24 Nov 2026. Vary one answer across a batch: concepts change one of the five answers (the persona, say) and keep the others, so a winner teaches something. Visuals and layouts still differ ad to ad (creative diversity rule under Meta platform facts). Fonts, badges and CTAs get tuned later, on the winner.
-- 24 Nov 2026. Type size sets the order of the argument: the biggest line carries the pain or the surprising fact, the next carries the question or turn, and the shortest line lands last (Hollow: small kicker, huge condensed middle line, small closer). This takes the designed scan order under Hierarchy down to the lines inside the headline block.
-- 24 Nov 2026. Product inside the headline: the product can sit in the type as the gap between two words or cut across a line (an Oar pill between "TOO" and "MUCH?", an Oar bottle through the headline, a Jiyu jar over one word). Every word must still pass the thumbnail test. For Alpha One the empty vial can take this role; sharing an edge with the headline (ad 01 rule) is the quieter version.
+- 24 Nov 2026. Type size sets the order of the argument: the biggest line carries the pain or the surprising fact, the next carries the question or turn, and the shortest line lands last (Hollow: small kicker, huge heavy middle line, small closer). This takes the designed scan order under Hierarchy down to the lines inside the headline block.
+- 24 Nov 2026. Product inside the headline: the product can sit in the type as the gap between two words or cut across a line (an Oar pill between "TOO" and "MUCH?", an Oar bottle through the headline, a Jiyu jar over one word). Every word must still pass the thumbnail test. For Alpha One the empty vial can take this role; sharing an edge with the headline (ad 01 rule) is the quieter version. [L-30: nothing overlays the headline, except the V-28 Lumen look.]
 - 24 Nov 2026. One split, one contrast: one product straddling two worlds (Hollow's sock across a desert/snow split) or one object split down the middle (HexClad pan against plain stainless) carries a comparison without a second image. Claims on each side stay inside the client's claims register.
 - 24 Nov 2026. Build a scene that says the line: make the headline literal in the set (Hollow's sock behind glass in a snowy emergency box). Generated scenes make this cheap; image routing, budget and vial rules still apply.
 - 24 Nov 2026. Premium products: name the price objection in the headline, then answer it (Manukora asks if the honey is worth it, with the old price struck through and a review count; Lucky Fours quotes the objection in serif and answers with spec and price). Pairs with the strikethrough rule. Prices and counts come only from the brief.
-- 24 Nov 2026. Italic as the emphasis device on dark grounds: Oar sets an all-white serif headline with one italic phrase. Where the red key phrase is off (headlines on dark go all white), one italic phrase can carry the emphasis. Still one headline device per ad. For Alpha One, suggest it before using it, since batch 1 sets a heavy uppercase sans headline. Replaced by 25 Nov 2026 (one family per headline, under Hierarchy): never put a serif italic inside a headline; use weight contrast instead.
+- 24 Nov 2026. Emphasis on dark grounds: one family per headline (Hierarchy); never put a serif italic inside a headline, use weight contrast instead. Still one headline device per ad.
 - 24 Nov 2026. Proof sits small and low: a stat line or review strip along the bottom edge (Oar, Fussy), lighter than the CTA and never competing with the headline.
 - 24 Nov 2026. Callouts with arrows are the category cliche for hooks: Hollow's earlier agencies stalled on "four value props with arrows". Statiq keeps callout layouts for offer and story ads. Don't make a callout layout the hook of a batch.
 - 24 Nov 2026. Native can mean a designed copy of a non-ad format: Statiq's native winners imitate an iOS email notification (Carmoola), a LinkedIn post, a store listing (Manukora) or a handwritten note over a product shot (Stasis), all crafted. This is a different option from the unpolished photo look he rejected on 21 Nov. It still needs his yes; his answer is pending through Instinct (C-1123-14).

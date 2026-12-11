@@ -4,6 +4,34 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## L-58: headline moves as a recipe (rewritten 11 Dec 2026)
+
+Rewritten in place in design-bible.md after Shresht turned down the first frames built from it ("really cheap"). L-60, W-26 and L-59 now lead. The old wording:
+
+> **L-58** · 11 Dec 2026, from Shresht on the Calibre trial ("study really good typography styles ... some really winning typography styles for my ads ... think like a pro, like a pro designer, with really good designs"). A headline is designed, not typed in. Two or three lines that fill the copy width (about 880-920 px on 1080), few words a line, leading 88-95%, tracking -2 to -3.5%. Each headline gets one change of voice, and each ad in a batch a different one: a size jump (set-up line at half the size of the pay-off word), a fade on the last line, a step from the left edge to the right edge, two tones, an italic turn or an accent line where the brand allows it, or type built into the photo (V-28). The subline opens with its benefit phrase one weight heavier. The brand's own type guide sets the family, colour and tracking first. Study, numbers and sources: [reference/type-study.md](reference/type-study.md). *Not yet judged by him on finished ads.* Adds to L-24 to L-26 and L-42; L-25 (one emphasis device per headline) and L-45 (no tilt) still hold.
+
+## V-27: the list of flaws (rewritten 11 Dec 2026)
+
+Replaced by V-27's own addendum of the same day (a really good-looking model with real skin and one or two small human details). The old wording:
+
+> cast each ad as a different stranger and write it in the prompt: age, ethnicity, build, hair colour and cut, and two or three real flaws (uneven eyes, thinning or grey hair, rosacea, eye bags, stubble, a double chin, crooked teeth). No two people in a batch share a hair colour, and none looks like a model.
+
+## Older rules narrowed by the newest ones (11 Dec 2026)
+
+Checked on Shresht's ask ("cross-check if anything is clashing with the design bible. If it is, then replace those past things with these ones, because this is the latest update we are giving to ourselves"). The live wording is in design-bible.md. The old wording of each changed phrase:
+
+> L-42: "No headline line holds a single word; two words at least per line", with no exception. Now a giant-type headline may hold one word a line (V-28).
+
+> L-42 addendum: "the figure set large, with FROM and the unit small beside it". Now FROM sits on its own line above the figure (L-57).
+
+> Q-16: "every image makes sense (V-15) and looks phone-shot (V-16)". Now the campaign look (V-26, V-27), phone-shot only in UGC-style ads.
+
+> V-23: "candid, diverse, in real settings, natural unretouched faces". Now real skin, cast and lit as V-27's addendum says.
+
+> V-27: "Replaces V-26's 'one brand-coloured ground'". V-26 no longer has that wording.
+
+L-18, L-28, L-30, L-38, L-50, V-09 and V-10 kept their wording and gained a closing note that says which newer rule narrows them.
+
 ## V-08 and V-16: the iPhone look for every person (narrowed 11 Dec 2026)
 
 Narrowed by V-26 in design-bible.md (the campaign look is now the standard). The iPhone look stays for UGC-style ads only. The old wording:
