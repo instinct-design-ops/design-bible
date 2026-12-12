@@ -60,6 +60,8 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | The last present: a royal-purple box with gold ribbon beside the vial, the strongest accent in the batch, the offer itself as the headline | 10 Dec 2026 | YUVIGO Batch #2 10 (last chance, vial) | Awaiting review |
 | Giant thin headline in the open sky, the person's cut-out head covering the bottom of the last line; the product is the only warm colour | 11 Dec 2026 | Swelter (Golden Folder), after Lumen (V-28) | Winner: "Really nice ... This is really good. Well done" (V-31). |
 | Borrowed animal under a hard night flash: the saying made real (a duck held by the person in the jacket), small set-up line over a pay-off line more than twice its size | 11 Dec 2026 | Mardle (Golden Folder), after V-29 and L-58 | Winner: "Really nice ... This is really good. Well done" (V-31). |
+| Button and logo on one row either side of the person's head, headline and subline centred above on a plain wall; heavy line answered by a thin one in the same family | 12 Dec 2026 | Brawly (Golden Folder) | Awaiting review |
+| Headline whose second line turns italic to act out the picture (drifting off to sleep); button and logo low on a dark bench, level with the product in her hand | 12 Dec 2026 | Nodwell (Golden Folder) | Awaiting review |
 
 ## Untried
 
