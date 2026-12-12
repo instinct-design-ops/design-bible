@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 12 Dec 2026. From Shresht's own edit to the Calibre ad 2 story: L-65 (a button outside the copy card gets about 35-40 px of air on 9:16).
 - 11 Dec 2026, late night. From Shresht: L-64 (on 9:16 the words go up top; the headline stays in one piece).
 - 11 Dec 2026, 10:30pm. Nightly retro: new W-27 from Shresht (the client's own ads for the same brief go beside ours, at the same size, before sending) and a G-13 addendum (the first photos he approved; an approved photo is never regenerated). Lines older than 2 days removed (H-09). Added by Claude on the Mac.
 - 11 Dec 2026 (backfilled by the retro, from live sessions). New from Shresht: V-28 (the Lumen look: bright, one feeling, type built into the picture), L-59 (no drop shadows ever, no texture on text), L-61 (the picture makes room, copy spread through it), V-32 (true sizes, one take), L-62 (borrow the client's kit, never their layout), V-33 (the idea is a gesture, not a stunt), G-13 (photos get his go before any design). G-03: the paid Gemini API retired. YU-12: YUVIGO Batch #2 shipped.
