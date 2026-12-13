@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 14 Dec 2026, about 2:45am. Q-20 second addendum: added elements stay inside one tone of the photo (all light or all dark); if they'd cross, drop them (default), reroute, or add a contrasting stroke. L-66 Thawley example updated (arrow dropped). Added by Claude on the Mac.
 - 14 Dec 2026, about 2:30am. Q-20 addendum: every added element (arrows, doodles, shapes) is checked for visibility at phone size; strokes 10 px+, contrasting colour, tip on clean ground. Added by Claude on the Mac.
 - 14 Dec 2026, about 2:00am. V-11 addendum: shapes behind words, coloured headline words, doodles and buttons get a subtle same-hue gradient, never solid (Shresht: "I've told this before"). L-66 wording matched. Added by Claude on the Mac.
 - 14 Dec 2026, about 1:45am. Q-19 (no fake wordmark or small text on the product in a photo), Q-20 (check every letter against what's behind it after designing), L-66 (a thin headline gets one point of emphasis: shape behind a word or a weight jump; subline plays sometimes). golden-tricks.md tricks 9 and 10 changed to match. From Shresht's four comments in the Golden Folder. Added by Claude on the Mac.
