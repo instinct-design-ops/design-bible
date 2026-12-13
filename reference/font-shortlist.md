@@ -2,6 +2,8 @@
 
 Kept up to date by the daily type study. The best pairings so far, by mood. "Figma hosted" means use_figma can set it; "installed" means only Figma in Chrome or the desktop app can set it (fonts in ~/Library/Fonts); "needs install" gives the licence. Remove a row when a later run judges it worse. Under 40 rows. Rules still win: one family per headline (L-24), no condensed or extended headline faces and serifs only when the concept asks (L-40), tight tracking on big type (L-67).
 
+Fontshare families installed 14 Dec 2026 (Satoshi, General Sans, Clash Display, Cabinet Grotesk, Switzer) are under ITF's Fontshare Free Font License, free for personal and commercial use. use_figma runs on Figma's servers and can't load them; set them through Figma in Chrome or the desktop app.
+
 Last updated 14 Dec 2026.
 
 | Mood | Headline | Text / subline | Numbers that worked | Where | Judged |
