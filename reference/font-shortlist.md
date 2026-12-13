@@ -2,7 +2,7 @@
 
 Kept up to date by the daily type study. The best pairings so far, by mood. "Figma hosted" means use_figma can set it; "installed" means only Figma in Chrome or the desktop app can set it (fonts in ~/Library/Fonts); "needs install" gives the licence. Remove a row when a later run judges it worse. Under 40 rows. Rules still win: one family per headline (L-24), no condensed or extended headline faces and serifs only when the concept asks (L-40), tight tracking on big type (L-67).
 
-Fontshare families installed 14 Dec 2026 (Satoshi, General Sans, Clash Display, Cabinet Grotesk, Switzer) are under ITF's Fontshare Free Font License, free for personal and commercial use. use_figma runs on Figma's servers and can't load them; set them through Figma in Chrome or the desktop app.
+Fontshare families installed 14 Dec 2026 (Satoshi, General Sans, Clash Display, Cabinet Grotesk, Switzer; later the same day Clash Grotesk, Chillax, Zodiak, Boska, Gambetta, Sentient, Tanker, Bespoke Serif, Erode, Stardom, Pally, Supreme, Melodrama, Telma) are under ITF's Fontshare Free Font License, free for personal and commercial use. use_figma runs on Figma's servers and can't load them; set them through Figma in Chrome or the desktop app.
 
 Last updated 14 Dec 2026.
 
@@ -15,4 +15,26 @@ Last updated 14 Dec 2026.
 | Tech | Geist SemiBold | Geist Regular | not tried yet | Figma hosted | To test |
 | Health | Host Grotesk Bold | Host Grotesk Regular | not tried yet | Figma hosted | To test |
 | Bold DTC | Cabinet Grotesk ExtraBold | Satoshi Regular | not tried yet | Installed (Fontshare, free commercial) | To test in Figma in Chrome |
-| Playful | Clash Display Semibold | General Sans Regular | not tried yet | Installed (Fontshare, free commercial) | To test in Figma in Chrome |
+| Playful | Clash Display Semibold | General Sans Regular | -4% made letters touch on Thawley | Installed (Fontshare, free commercial) | To test in Figma in Chrome |
+| Bold DTC | Satoshi Black | Satoshi Medium, lead phrase Bold; CTA Satoshi Medium | 221 px, -6%, leading 90% (Thawley, 14 Dec) | Installed (Fontshare) | In use on Thawley, 14 Dec |
+
+## Poppy display faces (specimen board, 14 Dec 2026)
+
+Shresht, 14 Dec 2026: "new, really trending, and cool fonts that can be used in ads and designs that really make them poppy and cool". From Behance's most-appreciated ad and font projects of the month (chunky geometric and retro-bold display faces lead: Magnuvo, Decoma, Funkio, a heavy rounded grotesk in Sam's Club's set) and Fontshare's popular list. All set on the "Type lab" page of the Golden Folder file. Pair each with Satoshi or General Sans for text.
+
+| Feel | Face | Best for | Watch |
+|---|---|---|---|
+| Loud offer | Tanker | sales, price-first offer ads | narrow caps: offer ads only, never a whole batch (L-40) |
+| Snappy grotesk | Clash Grotesk Semibold | snacks, drinks, tech DTC | -3% max, letters close fast |
+| Soft friendly | Chillax Semibold | sleep, wellness, kids | rounded, keep colours calm |
+| Warm italic serif | Zodiak Black Italic | coffee, food, bakery | flat or calm ground |
+| Fashion serif | Boska Black | skincare, beauty | serif concepts only (L-40) |
+| Chunky bakery serif | Bespoke Serif Extrabold | food, home, gifting | flat or calm ground |
+| High-contrast display | Stardom / Melodrama Bold | fashion, drama, launch | thin hairlines: never over busy photos (L-40) |
+| Playful bold | Pally Bold | snacks, pets, Gen Z | one ad a batch |
+| Sporty grotesk | Supreme Extrabold | fitness, sport, recovery | good with neon on dark green |
+| Retro chunky | Caprasimo (Figma hosted) | breakfast, diner, sweets | use_figma can set it |
+| Bubble | Bagel Fat One (Figma hosted) | snacks, kids, fun drinks | headline only, 2-4 words |
+
+Paid faces seen trending that we don't have (no licence, so stand-ins): Limitype's Magnuvo / Decoma (stand-in Cabinet Grotesk Black or Bagel Fat One), Funkio (Caprasimo), Pangram Pangram's Neue Montreal / Editorial New (Satoshi / Gloock).
+

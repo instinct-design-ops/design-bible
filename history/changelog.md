@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 14 Dec 2026, about 5:00am. font-shortlist: 14 more Fontshare families installed (free commercial), poppy display table from Behance + Fontshare research, Satoshi row from Thawley. Added by Claude on the Mac.
 - 14 Dec 2026, about 2:20am. Daily type study, first run: "Daily type log" added to reference/type-study.md (Pinterest, Behance, Fontshare; two pairings tested), new reference/font-shortlist.md. No rule changes. Added by Claude on the Mac.
 
 - 14 Dec 2026, about 4:10am. L-67 (his Thawley headline edit: -7% tracking, capital C rhyme, horizontal blue gradient), V-11 addendum (vary gradient direction), V-36 + reference/calibre-lessons.md (Calibre ads as a thinking standard, with variety caps). Added by Claude on the Mac.
