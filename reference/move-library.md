@@ -62,6 +62,8 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | Borrowed animal under a hard night flash: the saying made real (a duck held by the person in the jacket), small set-up line over a pay-off line more than twice its size | 11 Dec 2026 | Mardle (Golden Folder), after V-29 and L-58 | Winner: "Really nice ... This is really good. Well done" (V-31). |
 | Button and logo on one row either side of the person's head, headline and subline centred above on a plain wall; heavy line answered by a thin one in the same family | 12 Dec 2026 | Brawly (Golden Folder) | Awaiting review |
 | Headline whose second line turns italic to act out the picture (drifting off to sleep); button and logo low on a dark bench, level with the product in her hand | 12 Dec 2026 | Nodwell (Golden Folder) | Awaiting review |
+| Person on a ledge across the top half, the whole copy stack on the clean ground below it; the pay-off line in an icy tint that acts out the words ("cold feet.") | 13 Dec 2026 | Thawley (Golden Folder) | Awaiting review |
+| One headline word set in the colour the product gives (hair colour: "blue." in the hair's blue), copy column in the night sky beside two linked heads | 13 Dec 2026 | Rinsel (Golden Folder) | Awaiting review |
 
 ## Untried
 
