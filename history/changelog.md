@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 13 Dec 2026, 9:50pm (the 12 Dec nightly self-upgrade, run late). From Shresht on the Calibre trial, 12 Dec: new V-34 (show only the product we have seen: packs stay closed, match the client's real pack, print and size) and a W-07 addendum (a resize keeps the approved ratio's layout, gaps and air; never hotpatch the copy to fit). Added by Claude on the Mac.
 - 12 Dec 2026. From Shresht's own edit to the Calibre ad 2 story: L-65 (a button outside the copy card gets about 35-40 px of air; on 4:5 he chose to lift the card).
 - 11 Dec 2026, late night. From Shresht: L-64 (on 9:16 the words go up top; the headline stays in one piece).
 - 11 Dec 2026, 10:30pm. Nightly retro: new W-27 from Shresht (the client's own ads for the same brief go beside ours, at the same size, before sending) and a G-13 addendum (the first photos he approved; an approved photo is never regenerated). Lines older than 2 days removed (H-09). Added by Claude on the Mac.
