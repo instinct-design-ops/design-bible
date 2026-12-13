@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 14 Dec 2026, about 3:10am. L-40 addendum: no extended wide-set headline faces (Lexend Exa etc.), no thin-over-heavy weight jump in one headline; Thawley reset in Syne Bold. Added by Claude on the Mac.
 - 14 Dec 2026, about 2:45am. Q-20 second addendum: added elements stay inside one tone of the photo (all light or all dark); if they'd cross, drop them (default), reroute, or add a contrasting stroke. L-66 Thawley example updated (arrow dropped). Added by Claude on the Mac.
 - 14 Dec 2026, about 2:30am. Q-20 addendum: every added element (arrows, doodles, shapes) is checked for visibility at phone size; strokes 10 px+, contrasting colour, tip on clean ground. Added by Claude on the Mac.
 - 14 Dec 2026, about 2:00am. V-11 addendum: shapes behind words, coloured headline words, doodles and buttons get a subtle same-hue gradient, never solid (Shresht: "I've told this before"). L-66 wording matched. Added by Claude on the Mac.
