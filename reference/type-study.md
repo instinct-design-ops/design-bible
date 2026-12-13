@@ -66,3 +66,26 @@ Ways in, to try for any product:
 | Subject in front | Hair or product over the last 10-30% of the line |
 
 Test: cover the logo. If the lettering would suit another product, it isn't the idea yet.
+
+## Daily type log
+
+Written by the daily type study (Shresht, 14 Dec 2026: "study many font style designs that are trending and really look good in designs ... on Pinterest and on Behance. Make this research a job too, every day"). Newest first. The best pairings so far live in [font-shortlist.md](font-shortlist.md).
+
+### 14 Dec 2026 (started from Pinterest)
+
+Looked at about 35 pieces: Pinterest "ad typography poster", "font pairing editorial typography" (mostly blog pairing cards, little use), "dtc static ad bold typography"; Behance "brand identity typography", "key visual typography" and "ad campaign typography" by Appreciations; Fontshare's popular/trending list; Typewolf's site-of-the-day feed (its newest entries were a year old, so not used for trends). Fonts In Use's advertising listing errored twice, skipped.
+
+- **Bold display serif, two colours, one family** (DTC skincare ad, "If it didn't work, I wouldn't be on bottle 56."): heavy high-contrast serif (looks like a Tiempos/GT Super-style headline cut), set-up line black, pay-off line in the product's orange, same weight, leading about 90%, left stack. The move: colour, not a second face, carries the turn, so L-24 holds. (pinterest.com, search "dtc static ad bold typography")
+- **Heavy grotesk, price as the punch** (Good Day vitamins, "A sick day costs the average Aussie $400. Good Day costs $1.99."): one bold grotesk (looks like Helvetica Now Display Bold), leading about 88%, tight tracking, no colour change at all; the two numbers do the work. Shows a long headline can still read when the leading is that tight and every line is filled. (same search)
+- **Sans with a one-word italic serif accent** (Samolet identity, Behance, 824 appreciations): CoFo Sans Medium for everything, CoFo Robert Medium Italic for the single warm word ("atmosphere", "for living"), same size, same colour. Looks expensive because the swap is one word only and both faces share x-height. For us: fine in a subline or a stat caption, never inside a headline (L-24); paid fonts (Contrast Foundry). (behance.net/gallery/246257999/Samolet-Brand-Identity-Redesign)
+- **Huge light grotesk with tiny annotations** ("I want to think less and do more" poster): one thin grotesk at full width, word gaps opened into a grid, tiny 10-12 pt notes tucked into the gaps. Premium through restraint; needs a flat ground. L-66 applies: a thin headline needs one point of emphasis in an ad. (pinterest.com, search "ad typography poster")
+- **Serif headline, single italic word** (Guardian "We don't have all the answers. / Yet."): bold serif set huge and tight on one flat colour, the answer word alone at the bottom. The move is the space between the two parts, not the font. (same search)
+- **Strikethrough list** (Seed, "Painful poops / Weird poops / Hard poops" struck through): light serif lines with a rule through each, the product says what's left. Type that acts out the claim (L-60 "letters do what the picture does"). (pinterest.com, "dtc static ad bold typography")
+- **Big shapes as letters** (Coliner "be/yond", Pinterest): heavy rounded grotesk split across two lines and cropped by the frame, yellow on cobalt. Works only as a key visual with no photo.
+- **Fontshare's most popular right now:** Satoshi, Switzer, General Sans, Clash Display, Cabinet Grotesk, Chillax, Zodiak, Sentient, Clash Grotesk, Boska, Gambetta, Tanker. All free for commercial use; Satoshi, Switzer, General Sans, Clash Display and Cabinet Grotesk are already installed, but none of them are in Figma's hosted list, so only Figma in Chrome or the desktop app can set them.
+- **Pattern across today's best:** one family per headline, the change of voice done by colour or one word, leading 88-92%, every line filled to the copy width. Condensed caps (Nike, Brad Mead "THE ROAD IS LONG") were everywhere on Pinterest but are out for us (L-40).
+
+Tested on the Golden Folder "Type lab" page, 1080x1350, invented brands:
+
+- **Fraunces SemiBold + Instrument Sans** ("Jar one. / Jar nine." for Pellow night cream; headline 305 px to fill 887 px, leading 92%, tracking -5%, pay-off in a horizontal plum gradient; subline 42/118% with the benefit phrase in SemiBold). Looks editorial and fairly premium on white, and holds at 360 px wide. But Fraunces' display cut is high-contrast with a swash J, and at -5% the "ar" touch: use -3% on this face. Per L-40 it's a serif for when the concept asks, on a flat or very calm ground, not on a busy photo. Kept as premium/editorial, with that caveat.
+- **Bricolage Grotesque ExtraBold + Bricolage Regular/Bold** ("Mile 20. / No cramp." for Ostra electrolytes; 215 px, leading 88%, tracking -6%, pay-off in a horizontal orange gradient). Dense, confident, reads instantly at 360 px; the stronger of the two for bold DTC. Kept.

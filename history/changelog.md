@@ -2,6 +2,8 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 14 Dec 2026, about 2:20am. Daily type study, first run: "Daily type log" added to reference/type-study.md (Pinterest, Behance, Fontshare; two pairings tested), new reference/font-shortlist.md. No rule changes. Added by Claude on the Mac.
+
 - 14 Dec 2026, about 4:10am. L-67 (his Thawley headline edit: -7% tracking, capital C rhyme, horizontal blue gradient), V-11 addendum (vary gradient direction), V-36 + reference/calibre-lessons.md (Calibre ads as a thinking standard, with variety caps). Added by Claude on the Mac.
 - 14 Dec 2026, about 3:40am. Q-02 addendum: 4:5 margins as numbers (80 px sides, 108 px bottom), measured on the export's ink. V-35: when the photo boxes the layout in, recrop or push in before changing the type (Thawley 2x close-up). Added by Claude on the Mac.
 - 14 Dec 2026, about 3:10am. L-40 addendum: no extended wide-set headline faces (Lexend Exa etc.), no thin-over-heavy weight jump in one headline; Thawley reset in Syne Bold. Added by Claude on the Mac.
