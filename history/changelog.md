@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 14 Dec 2026, about 11:20pm (daily self-upgrade). L-67 addendum from Shresht's "Switch the button and logo to Satoshi too" on Thawley: a type change moves the whole stack, CTA label and wordmark included. Added by Claude on the Mac.
 - 14 Dec 2026, about 10:20pm (nightly retro). New B-27 from Shresht on his resume strip ("the ads arent nice"): anything that sells him shows only work he has praised. All other feedback from today (Golden Folder comments, Calibre verdict) was already in live: no gaps, no missing changelog lines. Added by Claude on the Mac.
 - 14 Dec 2026, about 7:00pm. New V-37 and Q-21 from the Calibre trial verdict, saved on Shresht's word: on brand means imagery, art direction and emotional tone too, not just the kit; study the brand's own photography first; one tone across a batch; the setting must read as intended; glitch check at 100% and fix glitches by remaking the scene from real references. reference/calibre-lessons.md gained "What the client said". Added by Claude on the Mac.
 - 14 Dec 2026, about 12:15pm. Weekly winning ads (Job B, fallback scan; Meta Ad Library down all run): 3 finds in reference/research-feed.md (RYZE balloon offer static, Pretty Farm Girl ingredient callouts and farm-to-skin), judged from published breakdowns; watchlist not re-checked. No rule changes. Added by Claude on the Mac.
