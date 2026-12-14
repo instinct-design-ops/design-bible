@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 14 Dec 2026, about 10:30am. Daily layout research (Job A, first daily run): 6 finds in reference/research-feed.md (North Face trail type and photo inset, Balexert two-voice headline, Heinz muted first line, Siete sign-off rail, Storage Full sky-band headline). No rule changes. Added by Claude on the Mac.
 - 14 Dec 2026, about 7:40am. Trend intel (Job T, Monday awards): 7 finds in research-feed.md; trend-intel.md: scale swap world promoted to in force (OMA 2026 Gold, Whiskas Purradise), bumps to type in the product's material, palette per execution, leave it out, spec structure, product's own material (Heinz OMA GP); 11 Dec feed sections expired (H-09). Added by Claude on the Mac.
 - 14 Dec 2026, about 5:00am. font-shortlist: 14 more Fontshare families installed (free commercial), poppy display table from Behance + Fontshare research, Satoshi row from Thawley. Added by Claude on the Mac.
 - 14 Dec 2026, about 2:20am. Daily type study, first run: "Daily type log" added to reference/type-study.md (Pinterest, Behance, Fontshare; two pairings tested), new reference/font-shortlist.md. No rule changes. Added by Claude on the Mac.

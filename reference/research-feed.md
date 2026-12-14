@@ -2,6 +2,18 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## 14 Dec 2026 - Daily layout research
+
+Job A (own scan: Behance, Ads of the World outdoor, Runneth, Fonts In Use advertising). Steered by today's Golden Folder notes (L-66, Q-20). Visual references only, never assets to copy. Full notes: research drop 2026-12-14-layout.
+
+- 14 Dec 2026. Copy laid out as a trail: each word one step lower and right of the last, tight leading, small white sans drawn as a path across sky or slope; the sign-off in the same stair shape in one corner and the logo small in the opposite one ([The North Face "Never just a hike.", ffforum, Fonts In Use](https://fontsinuse.com/uses/80375/the-north-face-never-just-a-hike-campaign)). Why it works: the copy gets a shape that means "route" with no box, pill or panel, so small type still holds the frame and the photo stays whole.
+- 14 Dec 2026. A photo inside the photo: a tight action frame set as a plain rectangle in the middle of a wide landscape of the same place, the copy stepping toward it (same project). Why it works: one static shows the place and the person's moment at once, without a split screen or a collage.
+- 14 Dec 2026. Two voices in one headline: the plain word huge in the brand sans, cropped at the top edge and tinted one step off the ground; the emphasis word over it in a white hand that sounds like the subject ([Balexert "Soldes Monstres", Valeor, 2014, Fonts In Use](https://fontsinuse.com/uses/81075/balexert-soldes-monstres-campaign)). Why it works: the quiet word sets the stage at almost no weight and the loud word carries the joke: one point of emphasis without adding a shape (an L-66 option).
+- 14 Dec 2026. Muted first line, full second line: "STILL GOOD." in a pale tint of the brand red over "NOW BETTER." in full red, same face and size, run as a copy system ([Heinz "Leftovers Deserve Heinz", Maxim Chan, concept, Behance 72](https://www.behance.net/gallery/256229243/Heinz-Leftovers-Deserve-Heinz)). Why it works: the colour jump is the one emphasis device (L-25), so a two-part headline reads as before then after with no shape or underline.
+- 14 Dec 2026. One sign-off rail along the foot: logo, thin vertical rule, condensed headline, rule, two lines of small body, all on one baseline over a calm floor; the scene fills the rest ([Siete "Nothing to Hide", student, Ads of the World](https://www.adsoftheworld.com/campaigns/nothing-to-hide-2ee93b6c-636a-4e8f-bc30-04f77a3f136e)). Why it works: all copy sits in the one even band the photo already gives (Q-20), and logo, headline and proof read as one line.
+- 14 Dec 2026. The headline in the sky band: a place-name pun ("NO-NITAL", "OH-TY") huge in condensed white across the top third where sky or snow is even, the jammed town below ([Climate Par Charcha "Storage Full", Illumineye, Ads of the World](https://www.adsoftheworld.com/campaigns/storage-full-de467a56-6541-4c60-bda6-b758f16134d4)). Why it works: big type lands where the photo is quiet. Counter-lesson: its small data lines sit over busy hillside and lose letters, which Q-20 forbids.
+- Try next batch: the muted-first-line headline for the next Golden Folder or offer ad with a thin or two-part headline, because it gives L-66's one point of emphasis with colour alone and keeps L-25's one device.
+
 ## 14 Dec 2026 - Trend intel
 
 Job T (Monday: award winners; Behance curated Advertising gallery). Visual references only. Full notes: research drop 2026-12-14-intel.
