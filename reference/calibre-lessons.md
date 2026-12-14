@@ -21,3 +21,11 @@ The three finished ads (9:16 and 4:5, sent 12 Dec 2026): the yoghurt man ("What'
 ## How to use this without repeating it
 
 Take the thinking, not the look. In any batch, at most one ad uses a glass card, at most one uses a two-tier headline, and at most one puts a letter inside the picture. Vary the light (flash, hard sun, dusk, studio), the colour pair, the alignment (centred, left, stepped) and where the copy sits, so the batch shows range.
+
+## What the client said (14 Dec 2026)
+
+Frontline Growth liked the creativity "from a direct response perspective", but said the three ads didn't feel on brand in their imagery, art direction and emotional tone, only in the graphic design. They also found the tone of voice hard to read across the three, and spotted that ad 3's tap had no sink under it. Rule V-37 and check Q-21 came from this.
+
+- The kit (type, colours, button, logo) was right; the pictures weren't Calibre's. Next time, start from the brand's own photography and test every photo against it.
+- Each ad had its own mood (wry, empathetic, reassuring) to show range. To the client that read as no voice. Keep one tone and vary the ideas.
+- A glitch is fixed by remaking the scene from real references, not by patching it. A basin patched into the old photo came out too small. Real sink ads make the sink the stage.

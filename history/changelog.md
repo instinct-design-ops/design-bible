@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 14 Dec 2026, about 7:00pm. New V-37 and Q-21 from the Calibre trial verdict, saved on Shresht's word: on brand means imagery, art direction and emotional tone too, not just the kit; study the brand's own photography first; one tone across a batch; the setting must read as intended; glitch check at 100% and fix glitches by remaking the scene from real references. reference/calibre-lessons.md gained "What the client said". Added by Claude on the Mac.
 - 14 Dec 2026, about 12:15pm. Weekly winning ads (Job B, fallback scan; Meta Ad Library down all run): 3 finds in reference/research-feed.md (RYZE balloon offer static, Pretty Farm Girl ingredient callouts and farm-to-skin), judged from published breakdowns; watchlist not re-checked. No rule changes. Added by Claude on the Mac.
 - 14 Dec 2026, about 11:40am. Daily type study, second run (from Behance, Pinterest, Fonts In Use): 7 finds in the type-study log; Host Grotesk and Funnel Display bar pairings tested and added to font-shortlist.md. No rule changes. Added by Claude on the Mac.
 - 14 Dec 2026, about 10:30am. Daily layout research (Job A, first daily run): 6 finds in reference/research-feed.md (North Face trail type and photo inset, Balexert two-voice headline, Heinz muted first line, Siete sign-off rail, Storage Full sky-band headline). No rule changes. Added by Claude on the Mac.
