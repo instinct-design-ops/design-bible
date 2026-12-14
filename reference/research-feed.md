@@ -2,6 +2,15 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## Week of 14 Dec 2026 - Winning ads
+
+Job B, fallback scan: no Instinct finds this week and the Meta Ad Library was down for the whole run, so these come from published breakdowns, not a Library check. Visual references only, never assets to copy. Full notes: research drop 2026-W51-winning.
+
+- 14 Dec 2026. A saying made real on an offer static: "BYE BYE BLOATED BELLY" in heavy brown caps over one red balloon on flat cream, pack bottom right, "$27 (was $45) THIS WEEK ONLY" bottom left ([RYZE, Virlo supplement swipe file](https://virlo.ai/resources/supplement-ads)). Judged: long-running by a third-party count, 213 days live (Virlo, data pulled 1 Nov 2026); not re-checked in the Library. Why it works: one object and one loud colour say the problem with no body shot, so it reads at thumbnail and stays clear of health-image rules. Supports V-31 and V-06; ours would put it on a same-hue gradient (V-11).
+- 14 Dec 2026. A countable promise paid off on the pack: "Soft, glowing skin starts with just 3 pure ingredients" over a hand-held jar, five leader-line callouts naming the ingredients and the free-froms ([Pretty Farm Girl, Smart Marketer case study](https://smartmarketer.com/500-to-5000-pretty-farm-girl-case-study/)). Judged: published result at account level (named a top static while spend grew from $500 to $5,000 a day in under 5 months; no per-ad numbers). Challenges Q-07: callouts only when the headline names the number they count off, unnumbered, big and at most five.
+- 14 Dec 2026. The product in front of its main ingredient's source: the tallow cream jar over a misty pasture of grazing cows, "FROM FARM TO SKIN", four proof marks on a ruled rail along the foot (same case study, same judgment). Why it works: the scene explains the ingredient before the copy does (V-06). Counter-lesson: the jar is a pasted cut-out at the wrong scale and light for the field, which V-32 and Q-14 forbid; ours is shot or generated in the scene.
+- Try next batch: the saying-made-real offer static for the next offer ad with a body or feeling claim, because it matches V-31 and has a 213-day run behind it.
+
 ## 14 Dec 2026 - Daily layout research
 
 Job A (own scan: Behance, Ads of the World outdoor, Runneth, Fonts In Use advertising). Steered by today's Golden Folder notes (L-66, Q-20). Visual references only, never assets to copy. Full notes: research drop 2026-12-14-layout.
