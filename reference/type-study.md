@@ -71,6 +71,24 @@ Test: cover the logo. If the lettering would suit another product, it isn't the 
 
 Written by the daily type study (Shresht, 14 Dec 2026: "study many font style designs that are trending and really look good in designs ... on Pinterest and on Behance. Make this research a job too, every day"). Newest first. The best pairings so far live in [font-shortlist.md](font-shortlist.md).
 
+### 14 Dec 2026, second run (started from Behance)
+
+Looked at about 32 pieces: Behance "typography poster" (this month; mostly experimental posters, little for ads), "advertising campaign" and "brand identity typography" sorted by Appreciations; Pinterest "bold type ad campaign poster"; Fonts In Use's Advertising list (newest contributions, Nov 2026). Condensed caps again led half of what's trending (Blendora, Humanimal Tourism, Nike, "One ticket. Two weekends."): still out for us (L-40).
+
+- **Small, tight sans on a colour that matches the product** (Vaseline concept ads, Behance): a Medium grotesk headline only about a tenth of the frame tall, two lines at about 95% leading, white on the jar's own blue, set top left. Premium through restraint: the photo carries the scale. Each line opens on a swash script capital, which breaks L-24 for us; keep the restraint, skip the swash. (behance.net/gallery/257809631)
+- **A wordmark whose letters share strokes** (Waybill movers, Behance): heavy, tightly spaced caps where the Y runs into the A, a yellow offset copy behind it "like the duplicate sheet of a multi-part form". The type acts out the brand idea (L-60 "letters do what the picture does"). Tagline in three one-word beats: "Counted. Carried. Signed for." (behance.net/gallery/259597695)
+- **A joke claim, set plain and heavy** (Koia protein billboard, Pinterest): "If being smooth is a crime, we plead guilty." in a heavy grotesk, four left lines at about 100% leading, white on the brand purple, bottle on the right. Nothing clever in the type; the line is the idea and the weight lets it read from across a street.
+- **Each line on its own reversed bar** (Create Not Hate "I shoot people for a living", Pinterest): heavy soft slab caps-and-lowercase in yellow on black bars, stepped line to line, an asterisk footnote gives the twist. The original tilts the bars (out, L-45); level and stepped it still works.
+- **Contoured rounded type for a squeeze** (Blue Dragon sweet chilli, Fonts In Use): "Small Squeeze, Big Difference" in Graf Rounded (Typeverything, paid) bent on a curve, like sauce coming out. The letters do what the product does. (fontsinuse.com/uses/81175)
+- **High-contrast display with ligatures over still lifes** (Allure Readers' Choice 2026, Fonts In Use): CoFo Raffiné (paid) for headings, Larken (paid) for text. Expensive because the display face only ever sits on calm, empty parts of the photo: the L-40 condition for any high-contrast serif. (fontsinuse.com/uses/81143)
+- **Technical display for a running shop** (SFRC, Fonts In Use): Quadro (Blaze Type, paid), rally-car lettering for runners. A borrowed world gives the type its reason (L-60). Quadro is squarish and wide-set, so not for our headlines (L-40 addendum). (fontsinuse.com/uses/80930)
+- **Pattern today:** the type that looked expensive had a reason tied to the product (shared strokes, squeeze curve, jar-blue ground) or was deliberately quiet against a big photo. Plain heavy sans carries joke claims.
+
+Tested on the Golden Folder "Type lab" page (new row on top), 1080x1350, invented brands:
+
+- **Host Grotesk ExtraBold + Host Grotesk Regular** ("Guilty of / being smooth." for Kelvo oat protein shake; 158 px filling 920 px, leading 90%, set-up line in a deep plum horizontal gradient, pay-off in a brighter purple one; subline 42/118% with "32 g protein" in SemiBold). At -6% "th." and "Gu" touched; -5% is right for this face. Clean, confident, holds at 360 px wide. Premium enough for health and DTC. Kept.
+- **Funnel Display Bold + Funnel Sans Regular, each line on its own dark bar** ("Packed light. / Landed loud." for Tallo carry-on; 136 px, bars in a near-black horizontal gradient, second bar stepped to the right edge). At -5% "nd" collided; -3% for this face. Loud and reads instantly at phone size, but the bars make it a poster for a bold claim or a sale, not an everyday headline, and short lines keep the size under 150 px. Kept for loud claims only, one ad a batch.
+
 ### 14 Dec 2026 (started from Pinterest)
 
 Looked at about 35 pieces: Pinterest "ad typography poster", "font pairing editorial typography" (mostly blog pairing cards, little use), "dtc static ad bold typography"; Behance "brand identity typography", "key visual typography" and "ad campaign typography" by Appreciations; Fontshare's popular/trending list; Typewolf's site-of-the-day feed (its newest entries were a year old, so not used for trends). Fonts In Use's advertising listing errored twice, skipped.
