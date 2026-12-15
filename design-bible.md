@@ -288,7 +288,7 @@ A frame that fails any rule in this section does not ship to Shresht.
 ### Hierarchy and headline type
 
 - **L-24** · 25 Nov 2026, from Shresht. One family per headline. Never mix a second typeface into a headline, such as a serif-italic accent word inside a grotesk headline. (A client whose own brand system sets an accent face, like Lucori, follows its client file.)
-- **L-25** · 25 Nov 2026, from Shresht. One emphasis device per headline: colour or weight, never both.
+- **L-25** · 16 Dec 2026, from Shresht. One emphasis device per headline: colour or weight, never both. Exception: a headline set in a thin weight may have both a coloured shape behind a word and a heavier weight on the key words (L-66).
 - **L-26** · 23 Nov 2026. One dominant element per frame, clearly the biggest: the headline or the visual, not both fighting. The headline is never timid.
 - **L-27** · 23 Nov 2026. The scan order is designed: headline, then visual, then subline, then CTA and logo. Check with a 2-second flash test.
 - **L-28** · 11 Dec 2026. Hook weight beats hook size: set hooks in bold to black weights; light weights are for supporting lines. Exception (V-28, V-31): a giant thin headline is right on a bright, sunlit picture; in dark or busy pictures the hook stays heavy and tight.
