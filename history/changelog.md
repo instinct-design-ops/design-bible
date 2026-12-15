@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 15 Dec 2026, about 10:12am. Daily layout research (Job A, started from Ads of the World): 8 finds in reference/research-feed.md (Alka-Seltzer rhyme stack, Badz twin lines, Domino's sound word, Heineken stretched vowel, Glossier price line and hand diagonal, Patagonia shape rhyme, Fox headline bookends). No rule changes. Added by Claude on the Mac.
 - 15 Dec 2026, about 7:20am. Trend intel (Job T, Tuesday agencies, from Duet's research shift, links checked): 7 finds in reference/research-feed.md; trend-intel.md bumps scale swap world (10), the proof becomes the object (4), the functional number tells the story (4), the type is made of the product's material (4), flash-lit candid snapshot (3); no promotions, nothing fading. 12-13 Dec research-feed section removed (H-09). Added by Claude on the Mac.
 - 14 Dec 2026, about 11:20pm (daily self-upgrade). L-67 addendum from Shresht's "Switch the button and logo to Satoshi too" on Thawley: a type change moves the whole stack, CTA label and wordmark included. Added by Claude on the Mac.
 - 14 Dec 2026, about 10:20pm (nightly retro). New B-27 from Shresht on his resume strip ("the ads arent nice"): anything that sells him shows only work he has praised. All other feedback from today (Golden Folder comments, Calibre verdict) was already in live: no gaps, no missing changelog lines. Added by Claude on the Mac.
