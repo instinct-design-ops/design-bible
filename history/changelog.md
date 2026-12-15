@@ -2,6 +2,8 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 16 Dec 2026. W-23 reversed on Shresht's word: Figma pages use the dark defaults, canvas #1E1E1E and sections #444444, not white. Old wording moved to superseded-rules.md. Added by Claude on the Mac.
+- 16 Dec 2026. Shresht's second comments on an agency batch: L-11 never right-aligned (left or centred, mirror the photo), L-19 repeat (one statement per line even when short), L-22 paired terms side by side with a divider, V-14 readability floor for the highlight and the cut-out rim check. Added by Claude on the Mac.
 - 16 Dec 2026, about 12:50am. V-14 repeat from Shresht's own edit on an agency people ad: photo, gradient highlight, cut-out subject, copy is now the default build for every photo ad with a highlight, with his measurements (the highlight runs past the CTA and behind the head). Q-16 addendum: check the layer order in the file before sending. Added by Claude on the Mac.
 - 15 Dec 2026, about 10:15pm (nightly retro). New W-28 from Shresht on an agency sock batch ("I think all the ads need a redo"): a full redo starts from the newest version of the client's folder, checks every ad against it, then designs again. No other design feedback today; no missing changelog lines. Added by Claude on the Mac.
 - 15 Dec 2026, about 11:16am. Daily type study (from Google Fonts trending, Pangram Pangram, Pinterest, Behance): 7 finds in the type-study log; stepped Geist SemiBold and Schibsted Grotesk Black pairings tested and added to font-shortlist.md. No rule changes. Added by Claude on the Mac.

@@ -4,6 +4,12 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## W-23: white canvas, white sections (replaced 16 Dec 2026)
+
+Replaced by W-23 in design-bible.md: Figma's own dark defaults, canvas #1E1E1E and sections #444444 (Shresht: "the default, which is what a designer usually gets"). The old wording:
+
+> **W-23** · 11 Dec 2026, from Shresht ("whenever you design, the background is always white, and the sections also. Look at my previous design files and check out the color of the background and the sections which I do. That feels more like it's intentionally done by a human and not AI"). White canvas, white sections. Every page he designs on in Figma uses pure white #FFFFFF for the page background, and every section that holds ads is filled solid #FFFFFF at 100%. The white sections come from his own Nurra client file in the work account (Batch 1 page, 8 Dec 2026), whose canvas was #F5F5F5. He then asked for the canvas to be pure white too ("make the canvas pure white too", 11 Dec 2026). No grey, dark or brand-tinted sections, and no coloured backing shapes behind frames: the ads sit straight on the white section. This covers client batches, trials, his own brand and review boards. It also covers the batch pages he works on in someone else's file, even when the template's other pages are dark (the RV template's batch page is #4B4B4B; set his batch page to #FFFFFF). It changes nothing inside the ads. The look to avoid: the grey sections (#5C5A5A, #434343) that crept into Nurra x Rv after v3.
+
 ## L-58: headline moves as a recipe (rewritten 11 Dec 2026)
 
 Rewritten in place in design-bible.md after Shresht turned down the first frames built from it ("really cheap"). L-60, W-26 and L-59 now lead. The old wording:
