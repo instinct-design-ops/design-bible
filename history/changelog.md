@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 16 Dec 2026, about 12:50am. V-14 repeat from Shresht's own edit on an agency people ad: photo, gradient highlight, cut-out subject, copy is now the default build for every photo ad with a highlight, with his measurements (the highlight runs past the CTA and behind the head). Q-16 addendum: check the layer order in the file before sending. Added by Claude on the Mac.
 - 15 Dec 2026, about 10:15pm (nightly retro). New W-28 from Shresht on an agency sock batch ("I think all the ads need a redo"): a full redo starts from the newest version of the client's folder, checks every ad against it, then designs again. No other design feedback today; no missing changelog lines. Added by Claude on the Mac.
 - 15 Dec 2026, about 11:16am. Daily type study (from Google Fonts trending, Pangram Pangram, Pinterest, Behance): 7 finds in the type-study log; stepped Geist SemiBold and Schibsted Grotesk Black pairings tested and added to font-shortlist.md. No rule changes. Added by Claude on the Mac.
 - 15 Dec 2026, about 10:12am. Daily layout research (Job A, started from Ads of the World): 8 finds in reference/research-feed.md (Alka-Seltzer rhyme stack, Badz twin lines, Domino's sound word, Heineken stretched vowel, Glossier price line and hand diagonal, Patagonia shape rhyme, Fox headline bookends). No rule changes. Added by Claude on the Mac.
