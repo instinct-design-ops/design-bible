@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 16 Dec 2026 · Bible shortened (Shresht: "Shorten the Bible"). All 207 rules kept under the same IDs, each as one current version. B-01 to B-27 moved word for word to own-brand/rules.md. Full old text: history/bible-full-2026-12-16.md. New H-10: feedback is merged into the rule, no addenda. Where two rules disagreed the newer one stands: V-10 follows L-40, V-31 and L-63 follow Q-19.
 - 16 Dec 2026. W-23 reversed on Shresht's word: Figma pages use the dark defaults, canvas #1E1E1E and sections #444444, not white. Old wording moved to superseded-rules.md. Added by Claude on the Mac.
 - 16 Dec 2026. Shresht's second comments on an agency batch: L-11 never right-aligned (left or centred, mirror the photo), L-19 repeat (one statement per line even when short), L-22 paired terms side by side with a divider, V-14 readability floor for the highlight and the cut-out rim check. Added by Claude on the Mac.
 - 16 Dec 2026, about 12:50am. V-14 repeat from Shresht's own edit on an agency people ad: photo, gradient highlight, cut-out subject, copy is now the default build for every photo ad with a highlight, with his measurements (the highlight runs past the CTA and behind the head). Q-16 addendum: check the layer order in the file before sending. Added by Claude on the Mac.
