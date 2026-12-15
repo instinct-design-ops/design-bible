@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 15 Dec 2026, about 10:15pm (nightly retro). New W-28 from Shresht on an agency sock batch ("I think all the ads need a redo"): a full redo starts from the newest version of the client's folder, checks every ad against it, then designs again. No other design feedback today; no missing changelog lines. Added by Claude on the Mac.
 - 15 Dec 2026, about 11:16am. Daily type study (from Google Fonts trending, Pangram Pangram, Pinterest, Behance): 7 finds in the type-study log; stepped Geist SemiBold and Schibsted Grotesk Black pairings tested and added to font-shortlist.md. No rule changes. Added by Claude on the Mac.
 - 15 Dec 2026, about 10:12am. Daily layout research (Job A, started from Ads of the World): 8 finds in reference/research-feed.md (Alka-Seltzer rhyme stack, Badz twin lines, Domino's sound word, Heineken stretched vowel, Glossier price line and hand diagonal, Patagonia shape rhyme, Fox headline bookends). No rule changes. Added by Claude on the Mac.
 - 15 Dec 2026, about 7:20am. Trend intel (Job T, Tuesday agencies, from Duet's research shift, links checked): 7 finds in reference/research-feed.md; trend-intel.md bumps scale swap world (10), the proof becomes the object (4), the functional number tells the story (4), the type is made of the product's material (4), flash-lit candid snapshot (3); no promotions, nothing fading. 12-13 Dec research-feed section removed (H-09). Added by Claude on the Mac.
