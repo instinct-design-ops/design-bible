@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 16 Dec 2026, about 11:14am. Daily type study (from Pinterest, Behance, Fonts In Use): 7 finds in the type-study log; Archivo Black Italic and Instrument Sans Medium pairings tested and added to font-shortlist.md. No rule changes. Added by Claude on the Mac.
 - 16 Dec 2026, about 10:09am. Daily layout research (Job A, started from Runneth): 8 finds in reference/research-feed.md (Technics price as the last headline line, Smirnoff gift on the bottle, Hims stepped copy and routine row, Oura twin panels and turning line-up, Huel three hands, Biche product over the frame). No rule changes. Added by Claude on the Mac.
 - 16 Dec 2026, about 7:20am. Trend intel (Job T, Wednesday designers; five finds from Duet's research shift, links checked, plus three from Behance): 8 finds in research-feed.md; trend-intel.md bumped in seven moves (functional number 6, the brand's own shape 15, scale swap world 11, aftermath 5, spec structure 5, one object both meanings 3, one subject two states 3); nothing promoted or fading, still 25 moves. Feed section of 13 Dec expired (H-09). No rule changes. Added by Claude on the Mac.
 - 16 Dec 2026. L-25 gets an exception on Shresht's word ("Allow both"): a thin headline may have a coloured shape and a heavier weight together, as L-66 says. Before: colour or weight, never both, with no exception.
