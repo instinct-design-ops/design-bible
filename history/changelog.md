@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 16 Dec 2026, about 7:20am. Trend intel (Job T, Wednesday designers; five finds from Duet's research shift, links checked, plus three from Behance): 8 finds in research-feed.md; trend-intel.md bumped in seven moves (functional number 6, the brand's own shape 15, scale swap world 11, aftermath 5, spec structure 5, one object both meanings 3, one subject two states 3); nothing promoted or fading, still 25 moves. Feed section of 13 Dec expired (H-09). No rule changes. Added by Claude on the Mac.
 - 16 Dec 2026. L-25 gets an exception on Shresht's word ("Allow both"): a thin headline may have a coloured shape and a heavier weight together, as L-66 says. Before: colour or weight, never both, with no exception.
 - 16 Dec 2026 · Bible shortened (Shresht: "Shorten the Bible"). All 207 rules kept under the same IDs, each as one current version. B-01 to B-27 moved word for word to own-brand/rules.md. Full old text: history/bible-full-2026-12-16.md. New H-10: feedback is merged into the rule, no addenda. Where two rules disagreed the newer one stands: V-10 follows L-40, V-31 and L-63 follow Q-19.
 - 16 Dec 2026. W-23 reversed on Shresht's word: Figma pages use the dark defaults, canvas #1E1E1E and sections #444444, not white. Old wording moved to superseded-rules.md. Added by Claude on the Mac.
