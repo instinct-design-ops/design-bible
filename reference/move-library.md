@@ -65,6 +65,8 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | Person on a ledge across the top half, the whole copy stack on the clean ground below it; the pay-off line in an icy tint that acts out the words ("cold feet.") | 13 Dec 2026 | Thawley (Golden Folder) | Awaiting review |
 | One headline word set in the colour the product gives (hair colour: "blue." in the hair's blue), copy column in the night sky beside two linked heads | 13 Dec 2026 | Rinsel (Golden Folder) | Awaiting review |
 | Right-aligned copy stack in a deep open sky beside a full-length figure, the headline full width above his head; his long cast shadow carries the joke (a dog asleep inside it) | 15 Dec 2026 | Wenmoor (Golden Folder) | Awaiting review |
+| Two capital lines locked to one width, the big second line's feet tucked in under the product (the product's cut-out over the letters) | 16 Dec 2026 | Heffern (Golden Folder) | Awaiting review |
+| The headline's key word sits inside a drawn shape of the product itself ("pickle." in a gherkin), the rest of the line plain | 16 Dec 2026 | Gherwin (Golden Folder) | Awaiting review |
 
 ## Untried
 
