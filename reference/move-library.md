@@ -67,6 +67,7 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | Right-aligned copy stack in a deep open sky beside a full-length figure, the headline full width above his head; his long cast shadow carries the joke (a dog asleep inside it) | 15 Dec 2026 | Wenmoor (Golden Folder) | Awaiting review |
 | Two capital lines locked to one width, the big second line's feet tucked in under the product (the product's cut-out over the letters) | 16 Dec 2026 | Heffern (Golden Folder) | Awaiting review |
 | The headline's key word sits inside a drawn shape of the product itself ("pickle." in a gherkin), the rest of the line plain | 16 Dec 2026 | Gherwin (Golden Folder) | Awaiting review |
+| The headline sits on an object in the photo that really carries lettering (a boat's plain hull, where its name is painted), in a sign-painter's script; the whole copy stack stays on that object | 17 Dec 2026 | Skerrow (Golden Folder) | Awaiting review |
 
 ## Untried
 
