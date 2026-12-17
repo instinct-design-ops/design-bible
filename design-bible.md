@@ -373,6 +373,7 @@ A frame that fails any rule in this section does not ship to Shresht.
 
 - **C-01** · 21 Nov 2026, from Shresht. No pronouns in ad copy or video scripts: never "we", "us", "he", "him", "they", "them" or "I". CTAs are bare imperatives, e.g. "Need designs? DM or email."
 - **C-02** · 23 Nov 2026, from Shresht. Exception: Shresht's LinkedIn posts and captions use first person ("I"). Never invent personal stories or results; use opinions and the real process.
+- **C-03** · 17 Dec 2026, from the agency (Ryan, on a Hello New Health revision: "we want to keep it weight loss, use something different something that will fit with the product"). When an ad changes product or angle, rewrite every line from the old one in the same pass: headline, subline, CTA and price label. Leave nothing from the old angle for the reviewer to find, and don't ask whether to keep it: send the new line. Applies to every ad and every ratio of the changed concept.
 
 ## R · Research-use-only brands (peptides and similar)
 

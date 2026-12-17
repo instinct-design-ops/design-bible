@@ -17,10 +17,11 @@ Client rules for Hello New Health, a Roveir (RV agency) client since Creative Ba
 - **HN-05** · 16 Dec 2026, from the agency's senior review. The delivery parcel is small, about the size of a phone box: the product is peptide vials.
 - **HN-06** · 16 Dec 2026, from Shresht. Walls and boxes stay as the photo shot them (design-bible.md V-38).
 - **HN-07** · 16 Dec 2026. On 9:16 the disclaimer sits in a white strip at the very bottom, as in the CRD mood board (L-56).
-- **HN-08** · 16 Dec 2026, from the client's first revision round. They asked for a middle-aged person in place of an older one, and a person in place of a pet. Cast towards the middle of the age range, and don't make a pet the subject of an ad.
+- **HN-08** · 16 Dec 2026, from the client's first revision round, widened 17 Dec 2026 by the agency (Ryan: "remove the pet on all statics and replace it with a young woman or whatever fits the verbiage the best"). Cast towards the middle of the age range. No pets in any ad, as subject or extra: the person who replaces one is chosen to fit the ad's copy.
+- **HN-09** · 17 Dec 2026, from the client's revision round. Every ad carries the weight-loss starting price ("Weight loss starting at / $89 / a month forever") between the subline and the CTA, the $89 in the orange gradient (HN-02). All ads are weight-loss ads now: the agency turned the NAD+/B12 vitality ad into a GLP-1 weight-loss ad (16 Dec), so no vitality wording stays (C-03).
 
 ## Claims register (W-11)
 
 | Claim | Source | Status | Last verified |
 |---|---|---|---|
-| The weight-loss starting price the client asked to add on 16 Dec 2026 | Client's revision note | Unverified: check it on the live site, and which ads it belongs on, before use | - |
+| Weight loss starting at $89 a month forever | Client's revision note (16 Dec 2026), on every ad by their request | Shipped 17 Dec on the client's word; not yet checked on the live site, check before the next batch | - |
