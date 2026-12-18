@@ -4,7 +4,7 @@ Kept up to date by the daily type study. The best pairings so far, by mood. "Fig
 
 Fontshare families installed 14 Dec 2026 (Satoshi, General Sans, Clash Display, Cabinet Grotesk, Switzer; later the same day Clash Grotesk, Chillax, Zodiak, Boska, Gambetta, Sentient, Tanker, Bespoke Serif, Erode, Stardom, Pally, Supreme, Melodrama, Telma) are under ITF's Fontshare Free Font License, free for personal and commercial use. use_figma runs on Figma's servers and can't load them; set them through Figma in Chrome or the desktop app.
 
-Last updated 17 Dec 2026.
+Last updated 18 Dec 2026.
 
 | Mood | Headline | Text / subline | Numbers that worked | Where | Judged |
 |---|---|---|---|---|---|
@@ -15,6 +15,8 @@ Last updated 17 Dec 2026.
 | Premium / home / wellness | Instrument Sans Medium | Instrument Sans Regular, lead phrase SemiBold | 218 px for 2 lines on 914 px, leading 90%, tracking -3% (-4% touched); two meaningful colours, horizontal gradients; subline as two short terms with a divider | Figma hosted | Tested 16 Dec: calmest, most premium sans so far, reads at phone size |
 | Sport / recovery | Archivo Black Italic | Archivo Regular, lead phrase SemiBold | 195 px for 2 lines on 882 px, leading 90%, tracking -3.5%; 2-4 words with a full stop, subject in front | Figma hosted | Tested 16 Dec: fast, loud, clean at phone size; wants an action photo |
 | Home / everyday DTC | Figtree Bold | Figtree Regular, lead phrase SemiBold | 177 px for 2 lines on 900 px, leading 92%, tracking -5% (no touching); set-up and pay-off in two same-family gradients | Figma hosted | Tested 17 Dec: warm and readable, plain on white, needs the photo idea |
+| Grocery / everyday DTC | Onest Bold | Onest Regular, lead phrase SemiBold | 263 px for 2 short lines on 900 px, leading 90%, tracking -4% (no touching); deep same-hue gradients; off-white on a deep colour when on a photo | Figma hosted | Tested 18 Dec: crisp and friendly, plain on white like Figtree, needs the photo |
+| Food / bakery / home | Young Serif Regular (one weight) | Onest Regular, lead phrase SemiBold | 159 px for 2 lines on 900 px, leading 95%, tracking -3% ("ll" close, no touch); one ink from the product; serif concepts only (L-40) | Figma hosted | Tested 18 Dec: warmest, most food-like face so far, reads at phone size |
 | Tech / home | Geist SemiBold, line 2 stepped to the right edge | Geist Regular, lead phrase SemiBold | 171 px, leading 92%, tracking -3.5% (-6% touched); two meaningful colours, horizontal gradients | Figma hosted | Tested 15 Dec: calm, premium, reads at phone size; plain, so it needs the step or a photo |
 | Food / health, number-led | Schibsted Grotesk Black | Schibsted Grotesk Regular, lead phrase Bold | 168 px for 2 lines on 907 px, leading 92%, tracking -2.5% at the tightest (-5% touched) | Figma hosted | Tested 15 Dec: friendly, strong figures, reads at phone size |
 | Health / bold DTC | Host Grotesk ExtraBold | Host Grotesk Regular, lead phrase SemiBold | 158 px for 2 lines on 920 px, leading 90%, tracking -5% (-6% touched); set-up and pay-off in two same-family gradients | Figma hosted | Tested 14 Dec (run 2): clean, premium enough, reads at phone size |
