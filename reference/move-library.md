@@ -69,6 +69,7 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | The headline's key word sits inside a drawn shape of the product itself ("pickle." in a gherkin), the rest of the line plain | 16 Dec 2026 | Gherwin (Golden Folder) | Awaiting review |
 | The headline sits on an object in the photo that really carries lettering (a boat's plain hull, where its name is painted), in a sign-painter's script; the whole copy stack stays on that object | 17 Dec 2026 | Skerrow (Golden Folder) | Awaiting review |
 | Straight-down shot where one shaft of hard light cuts the frame in two: the subject lies in the light, all the copy sits in the shadow above, and the button sits alone in the opposite shadow corner (a diagonal reading path) | 18 Dec 2026 | Ondley (Golden Folder) | Awaiting review |
+| The subject's head splits the copy into two zones: the headline and a narrow subline in the open sky above and beside her head, the button and logo on one row along the plain dark ground below (a tent's lower flap) | 19 Dec 2026 | Dawnley (Golden Folder) | Awaiting review |
 
 ## Untried
 
