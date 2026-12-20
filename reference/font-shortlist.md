@@ -4,7 +4,7 @@ Kept up to date by the daily type study. The best pairings so far, by mood. "Fig
 
 Fontshare families installed 14 Dec 2026 (Satoshi, General Sans, Clash Display, Cabinet Grotesk, Switzer; later the same day Clash Grotesk, Chillax, Zodiak, Boska, Gambetta, Sentient, Tanker, Bespoke Serif, Erode, Stardom, Pally, Supreme, Melodrama, Telma) are under ITF's Fontshare Free Font License, free for personal and commercial use. use_figma runs on Figma's servers and can't load them; set them through Figma in Chrome or the desktop app.
 
-Last updated 19 Dec 2026.
+Last updated 20 Dec 2026.
 
 | Mood | Headline | Text / subline | Numbers that worked | Where | Judged |
 |---|---|---|---|---|---|
@@ -19,6 +19,8 @@ Last updated 19 Dec 2026.
 | Skincare / beauty / wellness | Albert Sans Bold, key word in Bold Italic, line 2 stepped right | Albert Sans Regular, lead phrase SemiBold | 250 px, stack 920 px wide, leading 90% but drop line 2 if a descender lands on it, tracking -4%; one deep same-hue gradient; the gap left of line 2 holds the product | Figma hosted | Tested 19 Dec: clean, premium enough, the italic word reads at phone size |
 | Drinks / food / gifting | Gloock Regular (one weight) | Hanken Grotesk Regular, lead phrase SemiBold | 203 px for 2 lines on 900 px, leading 92%, tracking -3% (no touching); one ink from the product; flat or calm ground only (L-40) | Figma hosted | Tested 19 Dec: richest, most magazine-like serif so far |
 | Food / bakery / home | Young Serif Regular (one weight) | Onest Regular, lead phrase SemiBold | 159 px for 2 lines on 900 px, leading 95%, tracking -3% ("ll" close, no touch); one ink from the product; serif concepts only (L-40) | Figma hosted | Tested 18 Dec: warmest, most food-like face so far, reads at phone size |
+| Comfort food / pizza / diner | Caprasimo Regular (one weight) | Instrument Sans Regular, lead phrase SemiBold | 144 px for 2 lines on 902 px, leading 92%, tracking -3% (ll close, no touch); one ink from the product; set the line in the space the food leaves | Figma hosted | Tested 20 Dec: warm and hungry, reads at phone size; diner, not premium |
+| Health / skincare, product strikes the copy | Hanken Grotesk Bold | Hanken Grotesk Regular, lead phrase SemiBold | 197 px for 2 lines on 901 px, leading 90%, tracking -4%; one deep same-hue gradient; the real balm stroke across the word it cures | Figma hosted | Tested 20 Dec: clean and clinical; the struck word stays guessable at phone size |
 | Tech / home | Geist SemiBold, line 2 stepped to the right edge | Geist Regular, lead phrase SemiBold | 171 px, leading 92%, tracking -3.5% (-6% touched); two meaningful colours, horizontal gradients | Figma hosted | Tested 15 Dec: calm, premium, reads at phone size; plain, so it needs the step or a photo |
 | Food / health, number-led | Schibsted Grotesk Black | Schibsted Grotesk Regular, lead phrase Bold | 168 px for 2 lines on 907 px, leading 92%, tracking -2.5% at the tightest (-5% touched) | Figma hosted | Tested 15 Dec: friendly, strong figures, reads at phone size |
 | Health / bold DTC | Host Grotesk ExtraBold | Host Grotesk Regular, lead phrase SemiBold | 158 px for 2 lines on 920 px, leading 90%, tracking -5% (-6% touched); set-up and pay-off in two same-family gradients | Figma hosted | Tested 14 Dec (run 2): clean, premium enough, reads at phone size |
