@@ -76,6 +76,8 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 
 Candidates for the next batches. Move a line into Used when it's built.
 
+- Saying made real on an offer static (kept from the 14 Dec 2026 winning ads, RYZE, 213-day run): the claim as heavy caps over one literal object on a flat ground (a single red balloon for "bloated belly"), pack in one corner, price in the other (V-31).
+- Product in front of its ingredient's source (kept from the 14 Dec 2026 winning ads, Pretty Farm Girl): the pack held up in front of the real place or animal the main ingredient comes from, so the scene explains the ingredient before the copy does.
 - Borrowed animal: the benefit cast as a real animal beside the person, played straight (bear for sleep, goat for joints), with the product pushed at the lens (V-29). One built (Mardle, Golden Folder); more to try.
 - The toast: two hands reach in from opposite sides and knock two of the product together in the middle, no faces (V-30, colour table).
 - Type framed by the product: the headline sits inside the negative space the product's form makes (the curve of a handle, the gap between two objects).
