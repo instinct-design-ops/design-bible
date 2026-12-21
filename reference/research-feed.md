@@ -2,6 +2,20 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## Week of 21 Dec 2026 - Winning ads
+
+Job B (fallback scan: no Instinct finds this week; Meta Ad Library, country US, active, start dates read today). All five are long-running only, no published results. Visual references only, never assets to copy.
+
+- 21 Dec 2026. The problem shown on the body beside the product: jar big on the left, two round crops of cracked winter heels on the right, headline on a pale corner card ([Wild Gold Tallow "Goodbye winter skin", Meta Ad Library](https://www.facebook.com/ads/library/?id=1738901370425464), 284 days live). Why it works: the viewer checks their own skin before reading, and the season lives in the problem, not in decor. Supports V-18, V-39 (the season in the picture) and L-68. Clash: flat green ground (V-11).
+- 21 Dec 2026. The face mid-treatment fills the frame: the dried facial mask cracking across her skin on plain grey, a two-line price-anchor headline above her head ([Hanacure "The $30 Facial That Rivals the Clinic", Meta Ad Library](https://www.facebook.com/ads/library/?id=1133621182659941), 86 days, 2 ads). Why it works: one odd sight played straight, then a price against the clinic explains it. Supports V-18, V-31 and the L-42 offer rule. Clash: the wordmark sits on her chin (L-55).
+- 21 Dec 2026. The price cut to one dose as the headline: "$1.94 PER SCOOP" huge in white on a sky-blue gradient, the subscribe line under it, three pouches below ([Just Ingredients, Meta Ad Library](https://www.facebook.com/ads/library/?id=1342955101379346), 126 days, multiple versions). Why it works: the smallest unit makes a subscription read cheap, and the price is the first stop. Supports L-42 offer ads and V-11; use the per-dose figure only when the client's copy gives it (W-03). Clash: burst sticker (V-23, Q-07).
+- 21 Dec 2026. A three-column "versus" table: the brand against conventional skincare and the basic version of its own category, eight rows of crosses and ticks ([Wild Gold Tallow "Sure, tallow balm is great... but we made it better", Meta Ad Library](https://www.facebook.com/ads/library/?id=999798229569441), 174 days). Why it works: it answers the buyer who already knows the category and asks why this one. Challenges Q-07 and V-23: only when every row is the client's copy, two or three rows that pass Q-04, marks hand-drawn.
+- 21 Dec 2026. A meme static: a toddler covered in the cream holding the jar, one dark caption box at the foot ([Wild Gold Tallow, Meta Ad Library](https://www.facebook.com/ads/library/?id=1911902726160180), 268 days). Native look: V-07 (his yes first) and V-16; closer to @adheadache memes (B-17) than to client statics.
+
+Watchlist (21 Dec 2026): 8 still running (Botanique Paris 633 days, Wild Gold 312, Naked Nutrition 257, Just Ingredients 126, Arrae 121, DANG 112, Hanacure 104, BABOR 91); 6 stopped after 59 to 544 days (Certified-Pep, Momentous, Ritual, OMNI, GHOST, Prime Lab Research), all had already proved long-running.
+
+Try next batch: the problem shown on the body beside the product for the next skincare or seasonal ad, because it carries the season and the proof in the photo itself (V-39).
+
 ## 21 Dec 2026 - Daily layout research
 
 Job A (own scan: Behance "print ad" and "key visual", most appreciated this week, 11 unseen projects judged at full size; Ads of the World outdoor list; Runneth Olipop and Dr. Squatch). Visual references only, never assets to copy.
