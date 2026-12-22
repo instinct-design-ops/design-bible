@@ -497,3 +497,9 @@ Replaced the same day by V-27: Shresht said brand-colour sets, the same in every
 > one brand-coloured ground
 >
 > Line a batch up side by side: each ad uses a different camera position from the list in 4, and all of them share the brand's ground colour. That is what makes three ads look like one campaign.
+
+## G-11: no crowds of invented people (replaced 22 Dec 2026)
+
+Replaced the same day, after more grading: people described one at a time make Claude worse, but a small panel in one question keeps its full score (85% on the exam, Claude alone 82%), and Shresht asked for the simulation in 13 countries. The live version is G-11 in design-bible.md.
+
+> Don't use crowds of invented people: described by age, job and town they got 48%, with full life stories 41%, where plain AI got 64%.
