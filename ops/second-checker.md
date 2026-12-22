@@ -18,7 +18,7 @@ A new Claude agent on Opus, started fresh each time. Never a fork of the chat th
 Put everything it needs in one empty folder, and nothing else:
 
 - the pictures at full size, renamed plainly (`01-4x5.png`), because file and folder names like "before fixes" give the answers away;
-- `BRIEF.md`: the five lines per ad (W-31) and the exact copy;
+- `BRIEF.md`: the five lines per ad (W-31) and the exact copy, and what each size shows when one is cropped tighter than the other;
 - `CLIENT.md`: the client's file with its bans, product card and claims card (W-10, W-11);
 - `FAULTS.md`: the fault list below.
 
@@ -72,7 +72,10 @@ Not faults: mood, taste, colour or font choice, "could be bigger", "I would try"
 
 ## Known false alarms
 
-None yet.
+Reported twice and not faults. Copy these under the fault list in `FAULTS.md`.
+
+- An open plain box among presents being wrapped is part of the scene, unless the brief calls it the parcel. (22 Dec 2026)
+- A prop that one size's approved crop cuts or leaves out. `BRIEF.md` now says what each size shows. (22 Dec 2026)
 
 ## Track record
 
@@ -82,7 +85,9 @@ Known faults are the ones already written down before the run, from Shresht, the
 |---|---|---|---|---|
 | 22 Dec 2026, first test | 11 photos from one client batch, 8 of them from before their fixes | 18: 10 of the 13 known, and 8 that weren't written down | 3: a grey slab in the floor, cupboard doors that make no sense, two shoes that don't match | 0 |
 | 22 Dec 2026, first test | 10 of our own sample ads from an earlier round, two with a wrong word planted | 8: 5 of the 7 known (both planted words among them), and 3 that weren't written down | 2: a dark button on a dark door, faint arrows. It also listed a sticky note at twice its real size as only "not sure" | 1: a blurred car badge |
+| 22 Dec 2026, first real job | 3 ads from one client batch, two sizes each, after the maker had fixed their photos and passed them | 9: the 1 known, and 8 that weren't written down (a chair back cut off at one end, a pen with two clips, a broken door moulding and more). 7 fixed, 2 left for Shresht | 0 | 5: two approved crops, a box in the scene, two letters that touch in approved type, a dim chair back |
+| 22 Dec 2026, the same ads after those fixes, a new checker | the same six pictures | 2, both known and left for Shresht. Nothing at any repaired spot | 0 | 6: the same five, and a person on a video call taken for a doctor |
 
-How to read it: most of the photo faults were already bans in the client file it was given, so those rows mostly show that it enforces rules. The 11 that weren't written down show that it also finds new ones.
+How to read it: most of the photo faults were already bans in the client file it was given, so those rows mostly show that it enforces rules. The 11 that weren't written down show that it also finds new ones. On the first real job it found eight more after the maker had called the ads fixed. Most of its false alarms there were things already approved that neither the brief nor the client file said, so write approvals down before the run.
 
 What the test changed: lines 1, 4 and 9 above now name what it missed. A button or an arrow that sinks into its ground can be measured, so those two belong to the measuring script: its button check fails that button at 1.0:1, and a check for drawn marks was added from those arrows. Run both, always. The script can't see a mug with two handles, and the checker walked past a pale arrow.
