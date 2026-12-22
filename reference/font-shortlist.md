@@ -4,7 +4,7 @@ Kept up to date by the daily type study. The best pairings so far, by mood. "Fig
 
 Fontshare families installed 14 Dec 2026 (Satoshi, General Sans, Clash Display, Cabinet Grotesk, Switzer; later the same day Clash Grotesk, Chillax, Zodiak, Boska, Gambetta, Sentient, Tanker, Bespoke Serif, Erode, Stardom, Pally, Supreme, Melodrama, Telma) are under ITF's Fontshare Free Font License, free for personal and commercial use. use_figma runs on Figma's servers and can't load them; set them through Figma in Chrome or the desktop app.
 
-Last updated 21 Dec 2026.
+Last updated 22 Dec 2026.
 
 | Mood | Headline | Text / subline | Numbers that worked | Where | Judged |
 |---|---|---|---|---|---|
@@ -21,6 +21,8 @@ Last updated 21 Dec 2026.
 | Bold DTC, one-word claim | DM Sans Bold, one giant word with two small lines at 36% | DM Sans Regular, lead phrase SemiBold | giant word 342 px on 900 px, tracking -5%; small lines -3%, spaced 28 px from the giant ink; one deep same-hue gradient; one ad a batch | Figma hosted | Tested 21 Dec: loud and friendly, the giant word lands first at phone size |
 | Drinks / food / gifting | Gloock Regular (one weight) | Hanken Grotesk Regular, lead phrase SemiBold | 203 px for 2 lines on 900 px, leading 92%, tracking -3% (no touching); one ink from the product; flat or calm ground only (L-40) | Figma hosted | Tested 19 Dec: richest, most magazine-like serif so far |
 | Food / bakery / home | Young Serif Regular (one weight) | Onest Regular, lead phrase SemiBold | 159 px for 2 lines on 900 px, leading 95%, tracking -3% ("ll" close, no touch); one ink from the product; serif concepts only (L-40) | Figma hosted | Tested 18 Dec: warmest, most food-like face so far, reads at phone size |
+| Coffee / food / gifting | Coustard Black (Regular and Black only) | Instrument Sans Regular, lead phrase SemiBold | 134 px for 2 lines on 900 px, leading 92%, tracking -1.5% (-3.5% touched); about 12 letters a line; deep brown same-hue gradient; serif concepts only (L-40) | Figma hosted | Tested 22 Dec: warm, roasty, craft-shop feel, reads at phone size |
+| Food / everyday DTC, over a full-frame texture photo | Rethink Sans ExtraBold | Rethink Sans Regular, lead phrase SemiBold | 199 px for 2 lines on 900 px, leading 90%, tracking -1.5% (-4% touched; the face is drawn tight); one same-hue gradient, or off-white on the photo | Figma hosted, also installed | Tested 22 Dec: dense and friendly, plain on white, needs the photo |
 | Comfort food / pizza / diner | Caprasimo Regular (one weight) | Instrument Sans Regular, lead phrase SemiBold | 144 px for 2 lines on 902 px, leading 92%, tracking -3% (ll close, no touch); one ink from the product; set the line in the space the food leaves | Figma hosted | Tested 20 Dec: warm and hungry, reads at phone size; diner, not premium |
 | Health / skincare, product strikes the copy | Hanken Grotesk Bold | Hanken Grotesk Regular, lead phrase SemiBold | 197 px for 2 lines on 901 px, leading 90%, tracking -4%; one deep same-hue gradient; the real balm stroke across the word it cures | Figma hosted | Tested 20 Dec: clean and clinical; the struck word stays guessable at phone size |
 | Tech / home | Geist SemiBold, line 2 stepped to the right edge | Geist Regular, lead phrase SemiBold | 171 px, leading 92%, tracking -3.5% (-6% touched); two meaningful colours, horizontal gradients | Figma hosted | Tested 15 Dec: calm, premium, reads at phone size; plain, so it needs the step or a photo |
