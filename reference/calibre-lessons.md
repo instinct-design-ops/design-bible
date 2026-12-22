@@ -4,6 +4,8 @@ Shresht, 14 Dec 2026: "the designs which you made for Caliber, those were really
 
 The three finished ads (9:16 and 4:5, sent 12 Dec 2026): the yoghurt man ("What's your energy breakthrough?"), the woman in a duvet at a night bus stop ("Constant fatigue?", the moon as the "o"), and the closed kit box with the phone on green marble ("Get an all-in-one preventative health doctor").
 
+**Since 22 Dec 2026** (Shresht): a photo with a person in it, even just a hand, always looks as if the latest iPhone took it (V-08). In point 2, hard light then means midday sun or direct phone flash, and "studio" in the last section is for photos without people.
+
 ## The thinking behind them
 
 1. **One idea you get without reading.** Fatigue is a woman wearing her duvet at a bus stop. Energy is a confident man eating the yoghurt that was holding him back. Every ad had an idea line before any layout (W-26).

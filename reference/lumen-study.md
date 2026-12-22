@@ -4,6 +4,8 @@ Shresht, 11 Dec 2026: "This is a really perfect project, from the visuals to typ
 
 Source: [Lumen: Meta/Instagram Ad Creatives](https://www.behance.net/gallery/256413651/Lumen-MetaInstagram-Ad-Creatives) by Emmanuel Alhassan (Behance, 29 Sep 2026). Sunscreen, 8 ads: seven 4:5 (1710 × 2137), two of them also in 9:16. Made in Photoshop and Figma. Every frame was looked at on 11 Dec. A reference to match (W-20), never an asset to copy.
 
+**Since 22 Dec 2026** (Shresht): a photo with a person in it, even just a hand, always looks as if the latest iPhone took it (V-08). Keep the feeling, the blue sky, the three planes and the type, and start from the phone prompt in [golden-tricks.md](golden-tricks.md) in plain midday sun.
+
 ## Why it works on the person scrolling
 
 1. **One feeling before one word.** Blue sky, hard sun, wet skin, a real laugh. The mood lands before the headline is read, and it is the mood the buyer wants to buy. The ad sells the day, not the tube.

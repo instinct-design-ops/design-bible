@@ -11,7 +11,7 @@ Read from the client's file, 20 Nov 2026. These are the brand's own constraints 
 - **LU-03** · CTA: black pill.
 - **LU-04** · Ground: cream.
 - **LU-05** · The "Lucori" wordmark appears on every ad.
-- **LU-06** · Imagery: humans only, warm everyday lifestyle, real skin, premium-stock look. No AI slop.
+- **LU-06** · Imagery: humans only, warm everyday lifestyle, real skin. No AI slop. The client's file also says "premium-stock look"; since 22 Dec 2026 every photo with a person looks as if the latest iPhone took it (design-bible.md V-08, from Shresht), so premium comes from the room, the light and the casting.
 - **LU-07** · Disclaimer microcopy sits at the bottom edge, per the MPS, on medical assets.
 
 ## From the rejected rounds (20-21 Nov 2026)

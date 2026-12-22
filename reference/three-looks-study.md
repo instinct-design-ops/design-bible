@@ -4,6 +4,8 @@ The study behind rule V-30. Shresht, 11 Dec 2026, on three Behance projects, rig
 
 What was studied: every image in his three picks, then about 640 Behance covers from some 50 searches, about 30 projects opened, and Pinterest's public pages. Nine projects picked. Visual references only, never assets to copy.
 
+**Since 22 Dec 2026** (Shresht): a photo with a person in it, even just a hand, always looks as if the latest iPhone took it (V-08). Looks 1 and 2 nearly always have a person or hands in them: keep the place, the colours and the push at the lens, and start from the phone prompt in [golden-tricks.md](golden-tricks.md). The prompt openings below are for photos without people, and cinematic ones.
+
 ## Look 1: wide-angle street
 
 His pick: [Nike Pegasus 40](https://www.behance.net/gallery/204301667/Nike-Pegasus-40) by Jorge Marrufo, a real shoot on film.

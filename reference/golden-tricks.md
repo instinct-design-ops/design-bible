@@ -4,7 +4,7 @@ Shresht, 11 Dec 2026, on the first two Golden Folder ads (Swelter, a hydration d
 
 So this page replaces the reference hunt for ads like these (Bible V-31). Read it, choose, sketch, build. Pictures of both ads: `~/Studio/golden-folder/previews/`.
 
-Two things changed on 22 Dec 2026, both from Shresht. An ad doesn't have to be a headline, a line and a button: pick the copy format first, in [ad-formats.md](ad-formats.md) (V-40). And a photo with people in it looks as if it came off the latest iPhone, unless a cinematic one is asked for (V-08).
+Two things changed on 22 Dec 2026, both from Shresht. An ad doesn't have to be a headline, a line and a button: pick the copy format first, in [ad-formats.md](ad-formats.md) (V-40). And every photo with a person in it, even just a hand, always looks as if it came off the latest iPhone, client ads included; only a cinematic photo asked for in those words is different (V-08).
 
 ## The ten tricks both ads share
 
@@ -39,15 +39,17 @@ More tricks, not yet tried in this style: a fade on the last line, a step from t
 
 ## The photo prompts, as fill-ins
 
-**A person in the photo, or only their hands: the phone prompt.** Shresht, 22 Dec 2026: "for photos that include people, those visuals should always be generated as if they were clicked from the latest iPhone, unless it's mentioned that the photo has to be cinematic or from a cinematic camera lens."
+**A person in the photo, or only their hands: the phone prompt, always.** Shresht, 22 Dec 2026: "Every photo containing an individual or a person should always look like the photo was clicked from an iPhone, a latest iPhone." The one exception, earlier the same day: "unless it's mentioned that the photo has to be cinematic or from a cinematic camera lens."
 
 > A candid photo taken on an iPhone 18 Pro with the main camera, held by a friend standing [two metres] away, straight out of the camera with no filter and no editing, vertical 3:4.
 > [Who: age, looks, hair, one or two small details. What they wear.] [What they are doing.] [The product: colour and material, completely plain, its size in cm, where it is.]
 > FRAMING: [where the person is and how big]. The [left / top] [N] percent is only [a plain wall], nothing else in it.
-> LIGHT: [soft flat daylight from a window / flat grey daylight outside / one lamp / hard direct phone flash]. PLACE: [an ordinary room or street] with [two or three real bits of clutter].
+> LIGHT: [soft flat daylight from a window / flat grey daylight outside / plain midday sun / one lamp / hard direct phone flash]. PLACE: [an ordinary room or street] with [two or three real bits of clutter].
 > Real skin with pores, fine hairs and a little shine, natural colours, everything sharp from front to back with no background blur, slight wide-angle phone look, a hint of noise in the shadows. [The product] is the only strong colour. No text, letters, numbers, labels or logos anywhere.
 
-Name whichever iPhone is newest (18 Pro in Dec 2026). The tricks above still hold: one loud colour, one feeling, something you can touch, one odd thing, empty space in percentages. Only the light and the lens change.
+Name whichever iPhone is newest (18 Pro in Dec 2026). The tricks above still hold: one loud colour, one feeling, something you can touch, one odd thing, empty space in percentages. Only the light and the lens change. For the wide looks (V-29, V-30), write "with the ultra-wide camera, held low" instead of the main camera (not tried yet).
+
+**Before it goes on, ask: would I believe a friend sent me this?** It fails when the background is blurred, the light comes from a studio or from two sides, the skin is smooth, there is film grain or a colour grade, or the person is posing for a campaign.
 
 **No people, or a cinematic photo asked for: the campaign prompt.**
 

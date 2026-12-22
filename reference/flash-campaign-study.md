@@ -4,6 +4,8 @@ The full study behind rule V-29. Shresht, 11 Dec 2026, on Nathanael Santiago's [
 
 What was studied: the whole project, plus ten like it picked from about 840 Behance covers. Visual references only, never assets to copy.
 
+**Since 22 Dec 2026** (Shresht): a photo with a person in it, even just a hand, always looks as if the latest iPhone took it (V-08). Keep this page's place, clothes, verb and strange thing, and start from the phone prompt in [golden-tricks.md](golden-tricks.md) with hard direct phone flash. The prompt opening below is for photos without people, and cinematic ones.
+
 ## What makes it work
 
 1. **One idea casts everything.** Three Amazon animals become three people. Jaguar: magenta with leopard print. Caiman: olive and forest green. Squirrel: orange and sky blue.

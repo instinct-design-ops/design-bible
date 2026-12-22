@@ -88,7 +88,7 @@ A giant product is a common trick in other people's ads. Ours keep true sizes (V
 
 ## Photos for these ads
 
-- **With people in it: as if taken on the latest iPhone** (V-08). Soft flat daylight, one lamp or direct flash, everything in focus, a slightly wide view, real skin, an ordinary home or street with its clutter. Cinematic only when it is asked for. The prompt to fill in is in [golden-tricks.md](golden-tricks.md).
+- **With a person in it, even just a hand: always as if taken on the latest iPhone** (V-08). Soft flat daylight, one lamp or direct flash, everything in focus, a slightly wide view, real skin, an ordinary home or street with its clutter. Cinematic only when it is asked for. The prompt to fill in is in [golden-tricks.md](golden-tricks.md).
 - **The product is the only strong colour**, big and sharp, usually in a hand.
 - **The background is a real place**, or one quiet wall the words can sit on. In a phone photo a plain wall beats a fade.
 - **Writing in the photo is really written:** soaked into the tape, pressed into the page, scratched into the mud. A font laid on top shows at once.

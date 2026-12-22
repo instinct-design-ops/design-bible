@@ -4,6 +4,30 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## The last lines that asked for another camera (replaced 22 Dec 2026, evening)
+
+Replaced under the same codes in design-bible.md, own-brand/linkedin.md and clients/lucori.md, on Shresht's words that evening: "Every photo containing an individual or a person should always look like the photo was clicked from an iPhone, a latest iPhone." V-28, V-29 and V-30 each gained a line pointing to V-08. The old wording of each changed line:
+
+**V-08**, now: every photo with a person in it, always; the exception is a cinematic photo asked for in those words, or a reference to match exactly.
+
+> **Every generated photo with people in it, on every job, looks as if it was taken on the latest iPhone**, unless the brief or Shresht asks for a cinematic photo or a cinema lens (then V-26).
+
+**G-13**, now: the latest iPhone when a person is in it.
+
+> - Ask for a real shoot in the prompt, like an actual person behind the camera: a point-and-shoot with its own flash or hard sun, a plain wall, a confident person with real skin, nothing moody or cinematic.
+
+**V-33**, now: no film grain when a person is in the photo.
+
+> then make it beautiful: one quiet wall, hard warm sun or a real flash, film grain, a close face, nothing else on the table.
+
+**B-06**, now: people always in the phone look, the campaign look only for scenes without people.
+
+> people, where used, look real to life (V-08) in the campaign look (V-26, V-27), and the generator is asked before each render (G-01).
+
+**LU-06**, now: the phone look, with premium coming from the room, the light and the casting.
+
+> - **LU-06** · Imagery: humans only, warm everyday lifestyle, real skin, premium-stock look. No AI slop.
+
 ## The phone look for people, Nano Banana 3 and copy formats (replaced 22 Dec 2026)
 
 Replaced under the same codes in design-bible.md, on Shresht's words that day: "The images that you create should always be from Nano Banana 3 if it's free, and for photos that include people, those visuals should always be generated as if they were clicked from the latest iPhone, unless it's mentioned that the photo has to be cinematic or from a cinematic camera lens", and "the format doesn't always have to be one heading, one subline and one CTA". New beside them: V-40. The old wording of each changed line:

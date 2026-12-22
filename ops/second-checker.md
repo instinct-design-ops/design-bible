@@ -18,7 +18,7 @@ A new Claude agent on Opus, started fresh each time. Never a fork of the chat th
 Put everything it needs in one empty folder, and nothing else:
 
 - the pictures at full size, renamed plainly (`01-4x5.png`), because file and folder names like "before fixes" give the answers away;
-- `BRIEF.md`: the five lines per ad (W-31) and the exact copy, and what each size shows when one is cropped tighter than the other;
+- `BRIEF.md`: the five lines per ad (W-31) and the exact copy, what each size shows when one is cropped tighter than the other, and which photos are meant to be cinematic or are the client's own;
 - `CLIENT.md`: the client's file with its bans, product card and claims card (W-10, W-11);
 - `FAULTS.md`: the fault list below.
 
@@ -39,6 +39,7 @@ Hard faults only: something is wrong, not something it would do differently.
 9. **Phone size.** A line, logo, button or arrow that can't be made out when the ad is 360 px wide.
 10. **Real brands.** Any mark that looks like a real company's, on clothes, shoes, devices or packs.
 11. **The set.** Two ads with the same person, room or picture; the same fault on an ad's other size or version.
+12. **The camera.** A photo with a person in it, even just a hand, that doesn't look like the latest iPhone took it (V-08): a blurred background, studio or film light, smoothed skin, film grain. Not a fault when `BRIEF.md` says the photo is meant to be cinematic or is the client's own.
 
 Not faults: mood, taste, colour or font choice, "could be bigger", "I would try". Those are Shresht's.
 
