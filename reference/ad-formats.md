@@ -37,7 +37,7 @@ A headline, a line and a button is still one of them, and the right one when a t
 
 | Format | Use it when | How to build it |
 |---|---|---|
-| **Side by side test** | it beats the usual way | Same thing, same day, same light, same camera. Both halves fair: same cut, same size, nothing helped along. Label each half on the spot, say when it started and what day it is now. No winner badge, the eye decides. Ours: Pitwell |
+| **Side by side test** | it beats the usual way | Same thing, same day, same light, same camera. Both halves fair: same cut, same size, nothing helped along. The wrap covers all of the losing half, and the winner looks its age too, or people say it was cut a minute ago. Label each half on the spot, say when it started and what day it is now. No winner badge, the eye decides. Ours: Pitwell |
 | **Tested a few, one left** | a crowded shelf | Real objects in a row on one surface, the result in handwriting, the winner ringed by hand. Only when the test really happened |
 | **Log, diary or calendar** | sleep, habits, anything you can count | The same page before and after. The empty part is the result, so nothing is claimed. Real handwriting. Ours: Drowsel |
 | **A sum to check** | doubt about the price | Two or three lines that add up, against one thing people pay for already |
@@ -118,7 +118,7 @@ More on this in [ad-psychology.md](ad-psychology.md).
 
 ## Check before it counts
 
-1. Cover the logo: would a stranger know what it is for? Cover the words: would anyone still stop?
+1. Cover the logo: would a stranger know what it is for? Cover the words: would anyone still stop? The line that says what it is, is never the hardest one to find: of nine complaints from simulated people about 29 of our ads, not knowing what was sold was the only one that went with fewer of them stopping (22 Dec 2026, a hint, not proof).
 2. The test is fair, the sum is right, and every label points at the right thing.
 3. Read every written word and number out of the exported picture.
 4. Shrink it to 360 px wide: notes, arrows and labels still read.

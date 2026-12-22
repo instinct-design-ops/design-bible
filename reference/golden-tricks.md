@@ -129,6 +129,11 @@ One line per ad: they think / you see / you read / so you feel / the odd bit / t
 - One loud colour, one light, one feeling, one headline trick. If there are two of anything, take one away.
 - No drop shadow on any layer, nothing stacked over the letters, white copy at least 4.5:1 against the lightest ground behind it (L-59).
 - Every word readable, nothing on a person except a head over the headline on purpose, all inside the safe area, button label centred by measuring.
+- **The world behaves.** Steam comes only from something hot and wet, spray only where water hits something, food has the colour its name says, dirt looks like dirt and not like peeling paint, a race number has a number on it.
+- **The product can keep the promise.** Ask if that kind of product can do it at all. A deodorant without aluminium doesn't stop sweat, so it can't say "dry".
+- **Nothing shows through a cut-out.** Where a head stands in front of letters, zoom in on the ears, the hair and the fingers. A thing that stands in for a letter or an apostrophe sits exactly where that letter would.
+
+The last three come from 22 Dec 2026: 156 simulated people per ad (G-11) went over 29 of our own finished ads and pointed at eight real faults that had slipped through our own checks. Each was then confirmed at full size.
 
 ## When references still come first
 
