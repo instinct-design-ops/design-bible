@@ -30,7 +30,7 @@ Hard faults only: something is wrong, not something it would do differently.
 
 1. **People.** Count eyes, glasses, hands, fingers, arms and legs. Both eyes level and looking the same way. Nothing worn or held twice; pairs match (shoes, earrings, gloves). Nothing stray in the hair.
 2. **The product.** The right one, whole, closed unless the client's files show it open (V-34), nothing added, printed words spelled right.
-3. **Size.** The product and its pack against the size in the client file; everything else against a hand, a door, a chair.
+3. **Size.** The product and its pack against the size in the client file; everything else against a hand, a head, a door, a chair.
 4. **Objects.** Each one whole, joined and usable: a tap pours into a basin, a chair has its legs, a cup has a handle that joins. Nothing melts into its neighbour or floats (Q-17, Q-18). Then the room itself: a slab in the floor, a door or a panel that belongs to nothing. Things that stand on a floor or table have a shadow where they touch it, and writing in a photo is no thicker than the pen, pencil or marker in the picture can draw.
 5. **Words.** Read every letter off the picture first, then compare with the given copy: missing, added, changed or cut words. Words we made up on screens and props count too.
 6. **Claims.** A price, number or promise that isn't in the claims card, or that is missing its disclaimer.
