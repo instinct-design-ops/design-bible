@@ -79,6 +79,23 @@ Open the picture in Flow, press Edit: "Keep this exact photo, with the same fram
 
 To repair a finished photo: one fault per edit, and start with what is wrong now ("Right now the shoes look pasted on, because there is almost no shadow where they meet the floor"). Two repairs in one prompt barely changed either of them (22 Dec 2026). Then lay only the repaired part into the finished photo, so the rest of the ad stays exactly as it was.
 
+Tools for it in `~/Studio/golden-folder/tools/`: `lay_in.py` lines the new picture up with the old one, matches the colour and lays in only the box you name; `heal.py` repairs small spots; `gemini_clean.py` takes the sparkle out of a free Gemini picture.
+
+What 27 changed photos in one night taught (23 Dec 2026):
+
+- **A small change needs a close crop.** Asked for in the whole photo, small things came back unchanged. Cut out the part and some room around it (3:4), have that changed, lay it back in.
+- **Never edit an edit twice.** Every round adds a fine maze pattern to smooth surfaces, seen at 100%. Take each part from its earliest good picture, and put the photo's own grain over whatever you lay in.
+- **Three tries is enough.** Some things Gemini won't change: a shadow that must move, folds in a surface. After the third picture, do it by hand in code.
+- **A shadow that has to move:** paint it. Darken only the sunlit parts to the shade measured on the same ground, with an edge as soft as the real one.
+- **Dried mud lies flat.** Folds, curled edges and red chips read as peeling paint. Flat dust with small splashes thrown up from the wheel reads as mud.
+- **Ground made bigger** from its own stones: big pieces, cut between the stones, never the same piece twice nearby, smaller and darker further away. A level line where two grounds meet is seen at once.
+- **Water.** Looks real: thin trails, a wet shine, small drops. Looks fake: drops on both earlobes (earrings), long strings from the chin (gel), black shiny patches on wool (oil).
+- **A wet or muddy shirt:** ask for loose, thick cotton, or it looks painted onto the muscles.
+- **Things follow from each other.** Someone who wears the earplugs holds an empty case. A dog that sleeps in somebody's shade lies in it with its head too.
+- **Room for the foot.** A bottle on the ground needs space under it in the prompt, or the crop cuts it off.
+- **A repair that looks pasted on is worse than the small fault.** Put old and new side by side at real size before you keep it.
+- **Count fingers on every new photo**, also when the hand looks good: one had three and a thumb.
+
 ## Words the product makes itself
 
 For cleaners, polish, steam, foam, dust: the letters are the clean part. How Suddery was made:
