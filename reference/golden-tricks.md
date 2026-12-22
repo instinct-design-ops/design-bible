@@ -94,6 +94,7 @@ What 27 changed photos in one night taught (23 Dec 2026):
 - **Things follow from each other.** Someone who wears the earplugs holds an empty case. A dog that sleeps in somebody's shade lies in it with its head too.
 - **Room for the foot.** A bottle on the ground needs space under it in the prompt, or the crop cuts it off.
 - **A repair that looks pasted on is worse than the small fault.** Put old and new side by side at real size before you keep it.
+- **Take out only the wrong bit.** A hole in a jumper looked like a mouth because of one thread: taking the thread out worked, putting another hole over it left a dark ring. For cloth, lay in the same cloth from the first photo, darkened to match; filters turned a sleeve black.
 - **Count fingers on every new photo**, also when the hand looks good: one had three and a thumb.
 
 ## Words the product makes itself
