@@ -51,10 +51,10 @@ Name whichever iPhone is newest (18 Pro in Dec 2026). The tricks above still hol
 
 **Before it goes on, ask: would I believe a friend sent me this?** It fails when the background is blurred, the light comes from a studio or from two sides, a doorway or corner is solid black (a phone shows what is in there, grey and a little noisy), the skin is smooth, there is film grain or a colour grade, or the person is posing for a campaign.
 
-**Checked blind, 22 Dec 2026.** A fresh Claude that wasn't told what was what got four photos made with this prompt and two older campaign ones. All four were taken for phone photos, both campaign ones for a professional camera. What helped: the wall behind as sharp as the person, lines that lean a little from the wide lens, a foot or a tail cut off by the edge, an ordinary light switch or cable in view. What still gave ours away, each with the line to add when it fits (the lines are not tried yet):
+**Checked blind, 22 Dec 2026.** A fresh Claude that wasn't told what was what got four photos made with this prompt and two older campaign ones. All four were taken for phone photos, both campaign ones for a professional camera. What helped: the wall behind as sharp as the person, lines that lean a little from the wide lens, a foot or a tail cut off by the edge, an ordinary light switch or cable in view. What still gave ours away, each with the line to add when it fits (the first two were tried on a finished photo the same evening, the other three not yet):
 
-- A child, or a face lit from the side, with skin too smooth and shiny: "matte skin with uneven colour and tiny marks, no glossy highlights".
-- Things standing on a floor or table that look stuck on: "a thin dark shadow where each one touches the floor".
+- A child, or a face lit from the side, with skin too smooth and shiny: "matte skin with uneven colour and tiny marks, no glossy highlights". On a photo that is already made, asking for real skin changed almost nothing. Naming the shine and where it sits did it: "there is a bright white shiny spot on her cheek, and shine on her nose and knee. Take all of that shine away."
+- Things standing on a floor or table that look stuck on: "a thin dark shadow where each one touches the floor". As an edit it came out the right shape on the right side, but faint. Deepen that shadow in code, about twice as dark. Never draw one yourself: it looks like a drop shadow, which we don't use (L-59).
 - Flash that lights the whole room the same: "the flash fades fast, so the room behind is darker, with a hard shadow right behind them".
 - Hair or water frozen in mid-air: "a little smeared by the movement".
 - A pose that is too neat: a little off centre, one thing crooked, caught halfway through doing it.
@@ -75,6 +75,8 @@ Name whichever iPhone is newest (18 Pro in Dec 2026). The tricks above still hol
 
 Open the picture in Flow, press Edit: "Keep this exact photo, with the same framing, light and [everything that matters]. Change only [one thing]." The rest stays where it was, so the layout on top still fits. Use it to take clutter away, empty a page or a wall for writing, or make a test fair (both avocado halves got their stone back). One change at a time, and check it still says 0 credits.
 
+To repair a finished photo: one fault per edit, and start with what is wrong now ("Right now the shoes look pasted on, because there is almost no shadow where they meet the floor"). Two repairs in one prompt barely changed either of them (22 Dec 2026). Then lay only the repaired part into the finished photo, so the rest of the ad stays exactly as it was.
+
 ## Words the product makes itself
 
 For cleaners, polish, steam, foam, dust: the letters are the clean part. How Suddery was made:
@@ -94,9 +96,10 @@ For notebooks, tape, walls, cardboard. A handwriting font on top of a photo show
 3. Flow: "Keep this exact photo [name everything]. The [blue] handwriting keeps exactly the same words and numbers, in the same places and at the same size: [list every one]. Change only how it is written: it is now real handwriting in [blue ballpoint, a thin line, exactly as thin as the pen in the photo writes, each digit drawn a little differently, uneven pressure, the paper showing through the ink / thick black marker on masking tape, the ink soaking slightly into the crinkled paper]. Nothing else is written anywhere."
 4. Line the result up with the first photo and bring back only the written part, so everything else stays untouched. Keep the typed words hidden in Figma, for changes.
 5. Read every word and number again, one by one.
-6. Check the line against the pen in the photo. We first asked for "thick and bold" ballpoint, and it came out several times thicker than a ballpoint can write, so it read as a brush font (22 Dec 2026). When it must be bold enough for a phone, put a felt-tip or a marker in the hand, or write bigger; never a thick ballpoint line.
+6. Match the line to the tool in the photo, for every tool in it. A ballpoint draws about 0.5 mm, a pencil 0.7, a felt-tip 1 to 2. On 22 Dec 2026 we had this wrong twice in one day: a "thick and bold" ballpoint that read as a brush font, and pencil letters on a wall as thick as a marker. When the words must be readable on a phone, change the tool, not the line. One free edit swapped the ballpoint for a blue felt-tip in the same fingers and rewrote the page to match: "one even, solid blue line about one and a half millimetres thick with round ends, no brush strokes, no thick and thin".
+7. Flow still draws that line a little too thick and too even. Thin it in code (5 to 7 px on a 1080 px ad came to about 1.7 mm on that notebook) and give each digit its own small wobble, so no two are the same. Keep the paper clean around the strokes: a light ring around them gives it away.
 
-Flow refuses pictures that show a child. Leave it there: draw that writing in code, in several fine pencil passes with the wall's own texture in them.
+Flow refuses uploaded pictures that show a child (it does edit one it made itself). Leave it there and draw that writing in code: trace each letter as strokes by hand, then three thin, grainy pencil passes per stroke, a little apart, with the wall's own texture in them. Pencil on a wall is grey, about 40% as bright as the wall around it (measure a pencil line that is already in the photo). One thick pass, or a near-black one, looks like a marker.
 
 ## Making the next one different
 
