@@ -4,17 +4,19 @@ Shresht, 11 Dec 2026, on the first two Golden Folder ads (Swelter, a hydration d
 
 So this page replaces the reference hunt for ads like these (Bible V-31). Read it, choose, sketch, build. Pictures of both ads: `~/Studio/golden-folder/previews/`.
 
+Two things changed on 22 Dec 2026, both from Shresht. An ad doesn't have to be a headline, a line and a button: pick the copy format first, in [ad-formats.md](ad-formats.md) (V-40). And a photo with people in it looks as if it came off the latest iPhone, unless a cinematic one is asked for (V-08).
+
 ## The ten tricks both ads share
 
 1. **The headline and the photo finish each other.** Take a line people already say or feel, then photograph it for real. "Like water off a duck's back" is a man really holding a duck. "Made for the melt" is a face really dripping. Write the headline first. If the photo would go with any other headline, it's the wrong photo.
 2. **One loud colour, and the product owns it.** The only orange thing is the can; the only magenta thing is the jacket. Everything else stays in two quiet families (blue sky and white; black and dark green).
-3. **One hard light.** A high noon sun, or a single flash near the lens with the place two stops darker. Never soft, even or two-sided.
+3. **One hard light.** A high noon sun, or a single flash near the lens with the place two stops darker. Never soft, even or two-sided. (In a phone photo of people, plain window light, flat daylight or one lamp is right too.)
 4. **One big feeling on one striking face.** Eyes-shut laughing, or a flat stare into the lens. Nothing in between. Cast by details nobody forgets: a bleached buzz cut, freckles and a gap tooth; wet slicked hair and a little grey at the temple.
 5. **Something wet, cold or rough you can almost touch.** Sweat, cold drops on the can, rain frozen in the air. It does the selling before anyone reads.
 6. **One odd thing, played straight.** The duck. Nobody in the picture finds it funny.
 7. **The empty space is ordered in the prompt, in percentages.** "The whole left 45 percent and the whole top third are only empty clear sky." "The bottom 40 percent is only black, still, empty water." The copy then sits straight on the photo: no panel, no box, no band. At most a soft dark fade, edge to edge, 45% at its darkest.
 8. **The headline is the second hero, with one trick and no more.** Two lines, about 82% of the frame wide (877-886 px of 1080). The voice matches the light: thin and airy in the sun, heavy and tight in the dark. The trick has to come from this product (L-60): write one sentence saying why the letters look like that, try about six type ideas on the real photo, and build the one that wouldn't work on another product.
-9. **Everything else goes quiet.** One subline with the benefit half one weight heavier, a white pill, a logo. Nothing else on the ad. A thin headline still gets one point of emphasis: a shape behind a word or a weight jump (L-66).
+9. **Everything else goes quiet.** One subline with the benefit half one weight heavier, a white pill, a logo. Nothing else on the ad. (That is the headline format; the others carry their own words.) A thin headline still gets one point of emphasis: a shape behind a word or a weight jump (L-66).
 10. **The finish is real.** Never set a wordmark or small text onto the product in the photo (Q-19, 14 Dec 2026: "It's not even looking real"); the product stays as the photo made it. Check every letter of the copy against the photo behind it, and move the copy or recrop if one crosses a shadow or edge (Q-20). Nothing lies over the letters: no drops, grain or blend mode, and no drop shadow on anything (L-59). Cut-out hair keeps its fuzz. The film grain is in the photo, under the type.
 
 ## The two headline tricks, with numbers (1080 x 1350)
@@ -35,7 +37,19 @@ Both stop at y 1262 and stay inside x 70-1010.
 
 More tricks, not yet tried in this style: a fade on the last line, a step from the left edge to the right, two tones, an italic turn (L-58); or the headline broken into pieces around the person, or run edge to edge. Never a block of copy on a flat panel.
 
-## The photo prompt, as a fill-in
+## The photo prompts, as fill-ins
+
+**A person in the photo, or only their hands: the phone prompt.** Shresht, 22 Dec 2026: "for photos that include people, those visuals should always be generated as if they were clicked from the latest iPhone, unless it's mentioned that the photo has to be cinematic or from a cinematic camera lens."
+
+> A candid photo taken on an iPhone 18 Pro with the main camera, held by a friend standing [two metres] away, straight out of the camera with no filter and no editing, vertical 3:4.
+> [Who: age, looks, hair, one or two small details. What they wear.] [What they are doing.] [The product: colour and material, completely plain, its size in cm, where it is.]
+> FRAMING: [where the person is and how big]. The [left / top] [N] percent is only [a plain wall], nothing else in it.
+> LIGHT: [soft flat daylight from a window / flat grey daylight outside / one lamp / hard direct phone flash]. PLACE: [an ordinary room or street] with [two or three real bits of clutter].
+> Real skin with pores, fine hairs and a little shine, natural colours, everything sharp from front to back with no background blur, slight wide-angle phone look, a hint of noise in the shadows. [The product] is the only strong colour. No text, letters, numbers, labels or logos anywhere.
+
+Name whichever iPhone is newest (18 Pro in Dec 2026). The tricks above still hold: one loud colour, one feeling, something you can touch, one odd thing, empty space in percentages. Only the light and the lens change.
+
+**No people, or a cinematic photo asked for: the campaign prompt.**
 
 > High-end [summer / outdoor / night] campaign photograph, vertical 3:4, [28 or 35] mm lens, everything in focus, camera [low, looking slightly up / just above the water].
 > A strikingly [beautiful / handsome] [who, age, skin] with [two or three unforgettable details] [one big feeling] and [what the hands do with the product]. [Sweat, rain or texture] on real skin, visible pores. Wears [one plain thing].
@@ -45,7 +59,33 @@ More tricks, not yet tried in this style: a fade on the last line, a step from t
 > LIGHT: [one hard light and where it comes from], [one crisp shadow].
 > Tack sharp, rich true colour, fine film grain, editorial advertising quality, no retouching glow. No text, letters, numbers, logos or watermark anywhere.
 
-In Flow (Nano Banana 3, 3:4, 2K, two pictures, free). Never a slash in the prompt: "f/8" opened Flow's search. Ask for the head lower and the empty space bigger than needed, because 4:5 crops a little. The wordmark goes on the product afterwards, as real type.
+**Where:** Flow with Nano Banana 3 (3:4, 2K, Thinking High, two pictures), only while it says 0 credits. Never a slash in the prompt: "f/8" opened Flow's search. Ask for the head lower and the empty space bigger than needed, because 4:5 crops a little. The product stays plain (trick 10).
+
+## Change one thing in a photo, free
+
+Open the picture in Flow, press Edit: "Keep this exact photo, with the same framing, light and [everything that matters]. Change only [one thing]." The rest stays where it was, so the layout on top still fits. Use it to take clutter away, empty a page or a wall for writing, or make a test fair (both avocado halves got their stone back). One change at a time, and check it still says 0 credits.
+
+## Words the product makes itself
+
+For cleaners, polish, steam, foam, dust: the letters are the clean part. How Suddery was made:
+
+1. Photograph the dirty thing with the hand and the product placed where the last letter will end.
+2. Make its clean twin with a free edit (change only the dirt).
+3. Draw the letters as thick hand strokes and let the clean photo show through them: `~/Studio/golden-folder/tools/wipe_letters.py`. One to three words, thick as the tool that wiped them, the last stroke running into the hand. Leave clear air round the sponge, or it reads as another letter.
+4. Send that picture back to Flow: "Keep this exact photo [name everything]. The [red] strokes keep exactly their positions, shapes, thickness and proportions. Change only what they are made of: they are not painted on, they are [the clean wet paint] showing where [the sponge] has just wiped [the mud] away." Then the edges: soft and uneven, a thin lip of pushed-aside dirt, fine streaks along each wipe, small wet highlights, a few drips from the lower ends. "No outline, no shadow around the strokes, no extra marks, no other words."
+5. Check: every letter in its place, 3:1 or more against the dirt at its weakest spot (deepen the colour inside the letters only), nothing else written.
+
+## Real handwriting in a photo
+
+For notebooks, tape, walls, cardboard. A handwriting font on top of a photo shows at once.
+
+1. The photo comes first, with the page, tape or wall empty.
+2. Set the words in Figma in a handwriting font until spelling, size and places are right. Put them on the full-size photo as a flat picture.
+3. Flow: "Keep this exact photo [name everything]. The [blue] handwriting keeps exactly the same words and numbers, in the same places and at the same size: [list every one]. Change only how it is written: it is now real handwriting in [blue ballpoint, thick and bold, each digit drawn a little differently, uneven pressure, the paper showing through the ink / thick black marker on masking tape, the ink soaking slightly into the crinkled paper]. Nothing else is written anywhere."
+4. Line the result up with the first photo and bring back only the written part, so everything else stays untouched. Keep the typed words hidden in Figma, for changes.
+5. Read every word and number again, one by one.
+
+Flow refuses pictures that show a child. Leave it there: draw that writing in code, in several fine pencil passes with the wall's own texture in them.
 
 ## Making the next one different
 
@@ -69,7 +109,7 @@ One line per ad: they think / you see / you read / so you feel / the odd bit / t
 ## Check before it counts as done
 
 - Cover the headline: is the photo still worth stopping for? Cover the photo: is the line still worth reading?
-- Shrink to 20%: the headline and the product still read.
+- Shrink to 20%: the headline and the product still read. For any other format, use the checks at the end of [ad-formats.md](ad-formats.md).
 - One loud colour, one light, one feeling, one headline trick. If there are two of anything, take one away.
 - No drop shadow on any layer, nothing stacked over the letters, white copy at least 4.5:1 against the lightest ground behind it (L-59).
 - Every word readable, nothing on a person except a head over the headline on purpose, all inside the safe area, button label centred by measuring.

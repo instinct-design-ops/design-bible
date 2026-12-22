@@ -4,6 +4,76 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## The phone look for people, Nano Banana 3 and copy formats (replaced 22 Dec 2026)
+
+Replaced under the same codes in design-bible.md, on Shresht's words that day: "The images that you create should always be from Nano Banana 3 if it's free, and for photos that include people, those visuals should always be generated as if they were clicked from the latest iPhone, unless it's mentioned that the photo has to be cinematic or from a cinematic camera lens", and "the format doesn't always have to be one heading, one subline and one CTA". New beside them: V-40. The old wording of each changed line:
+
+**W-25**, now: any copy format.
+
+> - **W-25** · 11 Dec 2026, from Shresht; 18 Dec 2026, his yes. The **Golden Folder** is a Figma file of our own finished ads, two new ones every day without his approval, made from the Inspo Vault (W-24) and the type and style studies.
+
+**G-01**, now: Nano Banana 3 whenever it is free.
+
+> - **G-01** · 11 Dec 2026, from Shresht. Ask before every generation. Before generating any visual, ask Shresht which generator to use (Magnific, Gemini or a free option for client jobs; Gemini or a free option for his own work) through Studio Desk (W-09), and wait for the answer.
+
+> The ask names the options with rough cost and why one fits, says on a client job which of the client's own photos were looked at and why none fits (G-14), then stops.
+
+**G-03**, now: Flow with Nano Banana 3 first.
+
+> - The Gemini desktop app on the MacBook: free on his account, every Gemini model with a switcher. Use it first for own work on the Mac.
+
+> free for his own work: the default on the PC, the fallback on the Mac. Erase the sparkle before use on both (G-07).
+
+**G-04**, now: our own lettering may be made real.
+
+> Copy, CTA, logo, captions, phone UI and chat bubbles are added afterwards in Figma or code; copy, CTA and logo stay editable Figma layers.
+
+**G-09**, now: Nano Banana 3 first.
+
+> Own-work visuals have three routes: Gemini on his account (the Mac app first, or Gemini Pro in his Chrome; both free),
+
+**Q-07**, now: notes and labels where we write the words.
+
+> - An ad carries the brief's copy, the logo, and graphic devices with no words on them.
+
+**Q-16**, now: phone look with people.
+
+> looks real: the campaign look (V-26, V-27), phone-shot only in UGC-style ads (V-16).
+
+**V-07**, now: what still needs a yes.
+
+> Suggest, never use without Shresht's yes: native or unpolished looks (including designed copies of non-ad formats),
+
+**V-08**, now: every photo with people looks like the latest iPhone.
+
+> - **V-08** · 29 Nov 2026, from Shresht. Imagery standard: no AI slop. Scenes look built, not generated. People are welcome where the ad needs a human touch, a hand holding the product or a whole person, and look real to life. In UGC-style ads (V-26 covers the rest) a full person with a face is rendered as an iPhone capture: candid framing, natural window light or direct phone flash, real skin (pores, fine hairs, sheen), flyaway hair, slight shadow noise, no artificial bokeh, no retouched glow. A UGC render that still looks fake is re-made in that look, within the G-02 budget. On client jobs the client's own photos come first (G-14); for apparel and wearables, ask for them.
+
+**V-16**, now: UGC-style goes a step rougher.
+
+> In UGC-style ads (campaign and brand ads follow V-26) every photo reads as a phone snapshot:
+
+**V-23**, now: only when the copy is given.
+
+> - **V-23** · 8 Dec 2026, from Shresht. The ad carries only the copy it was given:
+
+**V-26**, now: campaign look without people, or when cinematic is asked for.
+
+> The campaign look is the standard for every ad visual, every client (only UGC-style ads use the iPhone look, V-08 and V-16). Before any image prompt,
+
+> - one hard, warm, named light with a crisp shadow;
+
+> A visual that is gloomy, flat-lit, beige or grey,
+
+**V-27**, now: the same split.
+
+> Photos look found in their place and people, but shot like a campaign.
+
+> - **Picture:** tack sharp, one hard bright light, rich true colour.
+
+**V-32**, now: the same split.
+
+> and ask for a real camera (35mm film, flash, pores, grain), not a "campaign".
+
 ## Fifteen rules changed after a review of how our batches run (replaced 22 Dec 2026)
 
 Replaced under the same codes in design-bible.md, with Shresht's yes ("Yes, add all picks"). W-16, Q-02 and G-10 only gained text. The old wording of each, whole rule or changed line:

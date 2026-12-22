@@ -2,6 +2,8 @@
 
 The full study behind rule V-26. Shresht, 11 Dec 2026, on Frontline Growth's three portfolio boards: "They look really campaign-style, really good. The feel, warmth, texture, everything, placement to shots, back shots, angles, everything is up to the point ... this is the best quality that I've ever seen."
 
+**What it is for since 22 Dec 2026** (Shresht): photos without people, and photos with people when a cinematic one is asked for. Every other photo with a person in it looks as if the latest iPhone took it (V-08; the prompt is in [golden-tricks.md](golden-tricks.md)). What this page says about size, crop, empty space, one loud colour, different places and good-looking people counts for both; the light and the lens are what change.
+
 What was studied: every ad on the three boards, 272 in all. Necessary Good (skincare, 124), Oxford Online Pharmacy (weight, hair and ED care, 69) and JERMS (gut powder, 79). Visual references only, never assets to copy.
 
 ## What makes them look like a campaign
