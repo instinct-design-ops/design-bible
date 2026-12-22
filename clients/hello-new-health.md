@@ -20,8 +20,35 @@ Client rules for Hello New Health, a Roveir (RV agency) client since Creative Ba
 - **HN-08** · 16 Dec 2026, from the client's first revision round, widened 17 Dec 2026 by the agency (Ryan: "remove the pet on all statics and replace it with a young woman or whatever fits the verbiage the best"). Cast towards the middle of the age range. No pets in any ad, as subject or extra: the person who replaces one is chosen to fit the ad's copy.
 - **HN-09** · 17 Dec 2026, from the client's revision round. Every ad carries the weight-loss starting price ("Weight loss starting at / $89 / a month forever") between the subline and the CTA, the $89 in the orange gradient (HN-02). All ads are weight-loss ads now: the agency turned the NAD+/B12 vitality ad into a GLP-1 weight-loss ad (16 Dec), so no vitality wording stays (C-03).
 
+## Product card (W-10)
+
+Filled in 22 Dec 2026 from the site and the shipped ads. Anything marked "ask" waits for the client's answer; never fill it with a guess.
+
+| What | What it looks like | True size | Printed on it | Never shown |
+|---|---|---|---|---|
+| The delivery parcel, the only product these ads show | Not confirmed: ask for a photo of a real one. The site's picture is a flat mailer with orange sides and a cream lid; the Batch #1 ads show a plain brown card box | Not published: ask. Until then about the size of a phone box (HN-05), an estimate | Site picture: an orange truck icon. Batch #1, 02 V1 only: the HelloNew logo | The medicine in any form, vials, pens, syringes (HN-04) |
+
 ## Claims register (W-11)
 
-| Claim | Source | Status | Last verified |
+| Claim | Source | Status | Last checked |
 |---|---|---|---|
-| Weight loss starting at $89 a month forever | Client's revision note (16 Dec 2026), on every ad by their request | Shipped 17 Dec on the client's word; not yet checked on the live site, check before the next batch | - |
+| Weight loss starting at $89 a month | Client's revision note, 16 Dec 2026, on every ad; site | Live, as the site's lowest price | 22 Dec 2026 |
+| "forever" after the price | Client's revision note, 16 Dec 2026 | Unverified: ask before the next batch | 22 Dec 2026 |
+| Free shipping, delivered free, "You don't pay for shipping." | Approved copy; site "Free expedited shipping" | Live | 22 Dec 2026 |
+| "Always" after "Ships free." | Approved copy | Unverified: ask before the next batch | 22 Dec 2026 |
+| Doctor-prescribed, real doctors | Approved copy; site "Doctor-Prescribed Weight Loss, Delivered to Your Door" | Live | 22 Dec 2026 |
+| Clinician-guided, clinician-approved, licensed clinician review | Approved copy; site "a licensed clinician guides every step" | Live | 22 Dec 2026 |
+| Physician or doctor as the one who guides, leads or supervises | Approved copy | Unverified: ask before the next batch | 22 Dec 2026 |
+| No insurance needed, no coverage needed | Approved copy; site "No insurance needed" | Live | 22 Dec 2026 |
+| No waiting room, no line, no wait | Approved copy; site "No Insurance or Clinic Visits", "100% online evaluation" | Live in meaning | 22 Dec 2026 |
+| Real pharmacies | Approved copy; site "Dispensed by state-licensed U.S. pharmacies" | Live | 22 Dec 2026 |
+| 2 minutes to start | Approved copy; site "Takes 2 minutes" | Live | 22 Dec 2026 |
+| Energy, recovery or anti-ageing results; any amount of weight lost | None | Blocked (HN-03, HN-04) | 22 Dec 2026 |
+
+Every ad carries "Prescription only if medically appropriate after provider evaluation. Results vary."
+
+## Open questions
+
+- What does the real parcel look like, and how big is it?
+- "forever", "Always" and "physician": is there a page or document behind each?
+- Do the 4:5 ads also run in square placements (Q-02)?

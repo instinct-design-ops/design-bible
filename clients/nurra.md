@@ -22,15 +22,28 @@ Client rules for Nurra Health, a Roveir (RV agency) client since Creative Batch 
   3. "Push the disclaimer out of the way as much as possible": the footer strip (NU-07, L-56); on 9:16 the disclaimer stays under the logo.
   4. Follow the MPS visual notes to the letter: on 09 he asked to "swap image of this guy for a phone" because the MPS puts the patient quote on the phone screen ("make sure you're paying close attention to the MPS"). Built in Figma: a phone with the quote as real text in a message bubble, a plain avatar and no names, times or app words (V-23, G-04), on a midnight-navy ground. Quote text stays out of the 9:16 Reels icon column.
 
+## Product card (W-10)
+
+Filled in 22 Dec 2026.
+
+| What | What it looks like | True size | Printed on it | Never shown |
+|---|---|---|---|---|
+| A service: care navigators who call the practice's patients. Nothing physical is sold | Shown through people, a phone, or type over a pattern (NU-06, NU-08) | None to give. Phones, laptops and furniture stay true to life (V-32) | Screens: only words the approved copy gives them (NU-08, point 4) | Lab coats, syringes, medicines, vials, medical devices, a chatbot (NU-03) |
+
 ## Claims register (W-11)
 
-| Claim | Source | Status |
-|---|---|---|
-| 150 enrolled patients, $150K a year in new revenue | MPS ad 02; also on the site | Approved, always with "Estimate based on Medicare care-management rates. Actual revenue depends on your eligible patients." The site also shows $250K from 250 patients: use only the MPS figure. |
-| $600K in new yearly revenue in 8 months; no new hires; 96% monthly retention; 38% of eligible patients enrolled; 95 patient NPS | MPS ad 03 (one partner group) | Approved, always with "Results from one partner group. Individual results vary." Never name the group. |
-| No cost to most patients | MPS, site | Approved |
-| Live in 30 days | MPS ad 06 | Approved, always with "Timeline depends on EHR access." |
-| 4X faster gap closure | CRD mood board only | Not in the MPS: do not use |
+| Claim | Source | Status | Last checked |
+|---|---|---|---|
+| 150 enrolled patients, $150K a year in new revenue | MPS ad 02; site | Live, always with "Estimate based on Medicare care-management rates. Actual revenue depends on your eligible patients." The site also shows $250K from 250 patients: use only the MPS figure. | 22 Dec 2026 |
+| $600K in new yearly revenue in 8 months; 96% monthly retention; 38% of eligible patients enrolled; 95 patient NPS | MPS ads 03 and 09 (one partner group); site | Live, always with "Results from one partner group. Individual results vary." Never name the group. | 22 Dec 2026 |
+| No new hires; zero new work for your staff | MPS ads 03 and 04; site "No new staff", "no workflow changes for your staff" | Live in meaning | 22 Dec 2026 |
+| No cost to most patients | MPS; site | Live | 22 Dec 2026 |
+| No new software | MPS; site | Live | 22 Dec 2026 |
+| No upfront cost, no setup fee, paid only when your practice bills | MPS ad 10; the site's FQHC and value-based-care pages | Live there, not on the ads' landing page | 22 Dec 2026 |
+| Patient quote: "I feel very spoiled having you. My own personal person." | MPS ad 09; site | Live, always with "Patient testimonial. Individual experiences vary." | 22 Dec 2026 |
+| Live in 30 days | MPS ad 06 | Unverified: ask before the next batch. Approved for Batch #1, always with "Timeline depends on EHR access." | 22 Dec 2026 |
+| Your part: a 10-minute kickoff | MPS ad 06 | Unverified: ask before the next batch | 22 Dec 2026 |
+| 4X faster gap closure | CRD mood board | Not in the MPS: do not use | 22 Dec 2026 |
 
 ## Sizes and safe zones
 
@@ -40,3 +53,4 @@ Client rules for Nurra Health, a Roveir (RV agency) client since Creative Batch 
 
 - May the photos on the client's site be reused in ads?
 - On 9:16 the full copy stack does not fit in y 270-1248 with the logo line at the bottom, so the first draft puts the logo line at the top of the safe zone. Waiting on his verdict (W-16).
+- Do the 4:5 ads also run in square placements (Q-02)?

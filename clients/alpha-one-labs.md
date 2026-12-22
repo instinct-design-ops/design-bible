@@ -2,7 +2,7 @@
 
 Client rules in force for Alpha One Labs, a Roveir (RV agency) client. Read this file together with design-bible.md before any Alpha One work. Where this file and design-bible.md overlap, this file is the more specific one and wins for Alpha One. Replaced versions are in history/superseded-rules.md. The review rounds behind these rules are history/rejected-directions.md entries 4 to 7.
 
-Alpha One Labs is a research-use-only brand, so design-bible.md R-01 to R-03 apply: no humans or hands, empty or 10%-powder vials, blank white labels.
+Alpha One Labs is a research-use-only brand, so design-bible.md R-01 to R-03 apply: no humans or hands, empty or 10%-powder vials, blank white labels. Checked 22 Dec 2026: the client's site now also offers care by prescription. Before the next batch, ask which of the two it is for; R-01 to R-03 are written for the research-only line.
 
 ## Brand
 
@@ -20,17 +20,26 @@ Alpha One Labs is a research-use-only brand, so design-bible.md R-01 to R-03 app
 ## Product
 
 - **AO-06** · 21 and 23 Nov 2026. Vials carry plain blank white labels, never branded or with added text. A vial is empty or holds fine sand-like powder filling about 10% from the bottom. Put this in every render prompt and check every vial image for a fill line.
-- **AO-07** · 22 Nov 2026. Scale anchors: not locked yet. On the next batch, lock one verbatim real-world-size sentence per product, from the client's own specs or live site, never estimated. Inject it into every render prompt and QC the rendered product ratio against it (design-bible.md W-10).
+- **AO-07** · 22 Nov 2026; filled in 22 Dec 2026 from alpha1labs.net. Product card (design-bible.md W-10). The size goes into every render prompt word for word, and QC checks the rendered product against it. The vial's height and width aren't published: ask, never estimate.
 
-| Product | Size sentence (verbatim) | Source | Locked on |
+| Product | What it looks like | Size, word for word | Printed on it | In our ads |
+|---|---|---|---|---|
+| AOD-9604, 5 mg | Small clear glass vial, red flip cap, silver crimp, white powder at the bottom; a white carton beside it | "3mL (Injectable)" | White label: wolf and DNA logo, name, strength, two research-only lines | Blank white label; empty, or powder to about 10% (AO-06) |
+| BPC-157, 10 mg | The same vial and carton | "a 3mL multi-dose vial" | The same, with its own name | The same |
+| Semaglutide + B12 | The same vial and carton, clear liquid | "1mL - 5mL Multi-Dose Vial": it varies, so ask which one | The same, with its own name | The same; the liquid is never shown (R-02) |
+
+The site lists more products. Add a row for each one a batch names, before its first photo.
+
+- **AO-08** · 22 Nov 2026; filled in 22 Dec 2026. Claims register (design-bible.md W-11): what the live site backs. Before the next batch, match each fact in the approved copy to a row here, and add a row for any that has none.
+
+| Claim | Source | Status | Last checked |
 |---|---|---|---|
-| *(none locked yet)* | | | |
-
-- **AO-08** · 22 Nov 2026. Claims register: starts on the next batch. Re-verify every claim against the client's live site before use, and refuse non-live claims (design-bible.md W-11).
-
-| Claim | Source (MPS / client site / Shresht) | Status (live / unverified / blocked) | Last verified |
-|---|---|---|---|
-| *(none yet)* | | | |
+| 99% purity or more, checked by HPLC and mass spectrometry | Product pages of AOD-9604 and BPC-157 | Live for those two. Check the product's own page for any other | 22 Dec 2026 |
+| Third-party tested | The same two product pages | Live only for a product and batch that has papers, by the site's own FAQ: ask for the certificate first | 22 Dec 2026 |
+| Certificate of analysis | Site FAQ "made available for applicable products after purchase" | Live in those words, never as "in every box" | 22 Dec 2026 |
+| Ships from the USA | Home page | Live | 22 Dec 2026 |
+| Veteran owned | Home page | Live | 22 Dec 2026 |
+| Any effect on the body, any dose or use | None for the research-only line | Blocked in research-only ads (R-01) | 22 Dec 2026 |
 
 ## Direction
 

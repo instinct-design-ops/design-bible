@@ -4,6 +4,74 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## Fifteen rules changed after a review of how our batches run (replaced 22 Dec 2026)
+
+Replaced under the same codes in design-bible.md, with Shresht's yes ("Yes, add all picks"). W-16, Q-02 and G-10 only gained text. The old wording of each, whole rule or changed line:
+
+**W-04**, now: the build order.
+
+> - **W-04** · 10 Dec 2026. Batch anatomy: one Figma file per client ("Client x Rv"), one page or section per batch. Frame name = MPS Asset ID exactly, plus the ratio (9x16 or 1x1). Every concept ships as V1 and V2, each in both ratios. For RV agency clients the delivered file is the client's design file in his work Figma account (W-22).
+
+**W-07**, now: a story that isn't built yet.
+
+> goes on its resizes in the same pass, unasked, and the reply says so. A resize keeps
+
+**W-10**, now: the product card.
+
+> - **W-10** · 22 Nov 2026. Scale anchors: each product gets a lock entry in its client file with one verbatim real-world-size sentence from the client's own specs or site, injected into every render prompt. QC measures the rendered ratio against it.
+
+**W-11**, now: the claims card.
+
+> - **W-11** · 22 Nov 2026. Claims register: every factual claim used in a client's ads is a row in its client file (claim, source, status live / unverified / blocked, last verified). Re-verify against the client's live site before use, and refuse non-live claims.
+
+**G-01**, now: the client's real photos come first (G-14).
+
+> The ask names the options with rough cost and why one fits, then stops.
+
+**G-02**, now: plain areas only.
+
+> - Every generator: never 4K. Render at 2K; upscale the chosen render only when a crop truly needs more pixels.
+
+**G-04**, now: screens rendered sharp and blank.
+
+> - **G-04** · 30 Nov 2026, from Shresht. Renders are visual only: product, scene, background. Never text, logos, buttons or UI. Every image prompt says no text, letters, numbers or logos anywhere, and any screen in the shot is out of focus. Copy, CTA, logo, captions, phone UI and chat bubbles are added afterwards in Figma or code; copy, CTA and logo stay editable Figma layers. Check every render at full size for stray letters and real-brand logos and clean them locally (G-06) before use. Applies to every ad, post, carousel and resize. Only exception: the tablet imprint (V-25) and a label a product truly needs (Q-19).
+
+**G-12**, now: what Figma fixes and what needs a new photo.
+
+> - **G-12** · 10 Dec 2026, from Shresht. Magnific credit cap. Within a task he has said yes to (G-08), each visual gets one Magnific generation of two images, at 2K (G-02), never a set of four. Pick the better one and make the small fixes in Figma: its AI image tools (Erase object, Expand image, Edit image, Remove background, Boost resolution), crop, scale, masks, colour and light adjustments, and local cleanup (G-06). A stray object, a wrong hand, a colour cast, a crop that needs room or a missing edge is a Figma fix, not a re-roll. Only when neither image can be fixed into the brief (wrong subject or scene, a face Figma can't save), ask him before spending more credits: one line naming the ad, what Figma can't fix and the rough cost, with the two renders attached (in chat, or Studio Desk when he's away), then wait. The ask covers re-rolls, new visuals and Magnific's own edit, expand, relight and upscale tools alike. Log each ad's Magnific image count in its Studio Desk row (W-09). **Addendum, 18 Dec 2026, from Shresht:** "For stuff like extending or removing, you can use Figma's inbuilt tools. You only use [Magnific] for image generation. That's it." Magnific is for generating images only. Extending a photo for copy room, removing an object, erasing, masks for a cut-out and edits all happen in Figma (Expand image, Erase object, Edit image, Remove background), done in his signed-in Figma in Chrome when the Plugin API can't reach the tool. Never Magnific's expand, retouch, erase, replace or segment tools, and never offer them as the fix. Before any photo goes to him, lay the copy stack over it in every ratio and measure the room; when the subject sits too high, expand it in Figma, don't re-roll.
+
+**G-13**, now: the second checker looks first (Q-22).
+
+> throw out any that look generated, show him the rest bare with one pick per ad, and stop.
+
+**Q-16**, now: crooked eyes mean a new photo.
+
+> - Every face: both eyes level, the same size and looking the same way. Fix a crossed or crooked gaze with a masked retouch of the eyes only, blended back over the untouched photo (and its cut-out), in every ratio that uses it.
+
+**Q-17**, now: a fused product means a new photo.
+
+> Fix one in Figma first (Edit with prompt, G-12), and check again after any image edit,
+
+**Q-21**, now: where Figma may still fix a glitch.
+
+> a glitch in the scene means remaking it from real references, never patching it).
+
+**L-56**, now: a 4:5 that also runs in square placements.
+
+> - 4:5 and 1:1: every client.
+
+**V-08**, now: real photos on every client job (G-14).
+
+> For apparel and wearables on client jobs, ask for client photos first.
+
+**V-26**, now: references described, not attached.
+
+> Attach one or two of those references to the prompt as light and camera only, then aim about 10% past them: no copy on people (L-55), nothing but the given copy (V-23), light and shadow shot in one take.
+
+**reference/campaign-look.md, the prompt recipe**, now: references described, not attached.
+
+> Attach one or two of the reference ads as "camera, lens, light and finish only; do not copy text, product or person", then write, in this order:
+
 ## W-23: white canvas, white sections (replaced 16 Dec 2026)
 
 Replaced by W-23 in design-bible.md: Figma's own dark defaults, canvas #1E1E1E and sections #444444 (Shresht: "the default, which is what a designer usually gets"). The old wording:

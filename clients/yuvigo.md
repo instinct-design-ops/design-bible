@@ -26,15 +26,30 @@ Client rules for YUVIGO, a Roveir (RV agency) client since Creative Batch #1 (BF
 - **YU-12** · 11 Dec 2026, shipped (W-22) on Shresht's "ship it". All 20 Batch #2 frames (01-10, 1x1 and 9x16, V1) are now in the agency's Yuvigo design file in his work Figma account (Client Ad Creatives), on a new page "Batch 2". The Batch 1 page stays empty. Each ad has its own section, "NN · Asset ID", with the 1x1 at 80,120 and the 9x16 at 1240,120; 01-05 run along the top row and 06-10 along the second. Hidden backup photos were left out; the hidden Q-03 safe-zone layers went across. Every frame's structure matches the personal file exactly, all 23 images load, and no fonts are missing. The cover's logo frame is still empty, as the file came, because only the one-colour white mark is on hand. Later changes go into that file (W-22).
 - **YU-13** · 11 Dec 2026, round 8, from Shresht's Figma comments and message, re-shipped 11 Dec on his "Yes, replace them": the ten round-7 sections on the agency file's "Batch 2" page were replaced, same names and places; all 20 frames match the personal file. Disclaimer: replaces YU-09. All 20 frames carry a white strip at the very bottom, 84 px high, with faint grain; the disclaimer, verbatim, is Plus Jakarta Sans Regular 14, centred, plum #2A1840 at 80%, 32 px from the sides and 16 px from the bottom. Prices shrunk in YU-10 are back to 128 (1:1) and 156 (9:16), and the 02/08 stacks have looser gaps. Pills (V-25): 01 and 08 one tablet, 06 and 09 three, 02 four, all imprinted GLP-1. 04: "Instead of "drop," we need to show a vial": a vial in both ratios. His own 04 copy ("GLP-1s Care / Holiday Pricing.", "Semaglutide & Tirzepatide, physician-led", no eyebrow) replaces the MPS lines; keep it. Cleared from behind copy (Q-18): the 01 1:1 gift box, the 03 9:16 left candle, a 09 1:1 tablet. Each edited photo keeps a hidden "before round-8" layer.
 
+## Product card (W-10)
+
+Filled in 22 Dec 2026 from the client's order shop, whose pack pictures are computer-made, so the real packs may differ. Anything marked "ask" waits for the client's answer; never fill it with a guess.
+
+| Product | What it looks like | True size | Printed on it | In the ads |
+|---|---|---|---|---|
+| Oral semaglutide and oral tirzepatide (the shop calls both "Sublingual") | Clear glass dropper bottle, black ribbed collar, black rubber bulb, white label | Not published: ask | The product's name in black, "RX ONLY" small in gold | Shown only where the copy says drops (YU-01); no label words (G-04) |
+| Injectable semaglutide and injectable tirzepatide | Clear glass vial, brushed silver cap, off-white label | Not published: ask | The same two lines | The Batch #1 and #2 vial has a lavender-purple cap and a blank label. Ask which cap is right before the next batch |
+| Tablets | Not sold | - | - | Only on Shresht's word (YU-06), one to four, each imprinted GLP-1 (V-25), never beside a vial (YU-08) |
+
 ## Claims register (W-11)
 
-| Claim | Source | Status |
-|---|---|---|
-| From $37/week* with code ORDERNOW25 ($25 OFF), valid through Jan 15, 2027 | Batch #2 MPS (approved 9 Dec 2026); site banner "Use Code: ordernow25, Valid from Dec 1st 2026 to Jan 15 2027" | Approved, always with the MPS disclaimer |
-| Oral Semaglutide $37/wk*, Inj. Semaglutide $39/wk*, Oral Tirzepatide $48/wk*, Inj. Tirzepatide $57/wk* | Batch #2 MPS | Approved, with the asterisk and disclaimer |
-| Physician evaluation included, US shipping included, month-to-month, no long-term commitment, injectable or oral, 100% online | Batch #2 MPS | Approved |
-| Licensed US providers, LegitScript certified, 503A pharmacies, HSA/FSA accepted | Batch #1 brief p7 | Approved in Batch #1; use only where an MPS line says it |
-| Weight-loss percentages, the site's calculator, "Lost 38 lbs", "99.2% satisfaction" | Site only | Blocked (YU-04) |
+| Claim | Source | Status | Last checked |
+|---|---|---|---|
+| Code ORDERNOW25, valid through Jan 15, 2027 | Batch #2 MPS (approved 9 Dec 2026); site banner "Use Code: ordernow25, Valid from Dec 1st 2026 to Jan 15 2027" | Live, always with the MPS disclaimer | 22 Dec 2026 |
+| $25 OFF with the code | Batch #2 MPS | Unverified: ask before the next batch | 22 Dec 2026 |
+| From $37/week*; Oral Semaglutide $37/wk*, Inj. Semaglutide $39/wk*, Oral Tirzepatide $48/wk*, Inj. Tirzepatide $57/wk* | Batch #2 MPS | Unverified: approved for Batch #2 with the asterisk and disclaimer. Ask which dose each weekly price is for | 22 Dec 2026 |
+| Physician evaluation included | Batch #2 MPS; site "Physician Evaluation", by "a licensed U.S. physician" | Live | 22 Dec 2026 |
+| US shipping included | Batch #2 MPS; shop "Shipping & clinical support included" | Live | 22 Dec 2026 |
+| Month-to-month, no long-term commitment | Batch #2 MPS; shop "Change or cancel anytime" | Live in meaning | 22 Dec 2026 |
+| Injectable or oral | Batch #2 MPS; shop | Live | 22 Dec 2026 |
+| 100% online, no waiting room | Batch #2 MPS; site "No in-person appointment or doctor waiting room" | Live in meaning. A lab test follows within 60 to 90 days, so never "nothing in person" | 22 Dec 2026 |
+| Licensed US providers, LegitScript certified, 503A pharmacies, HSA/FSA accepted | Batch #1 brief p7; site | Live. Use only where an MPS line says it | 22 Dec 2026 |
+| Weight-loss percentages, the site's calculator, "Lost 38 lbs", "99.2% satisfaction" | Site only | Blocked (YU-04) | 22 Dec 2026 |
 
 ## Sizes and safe zones
 

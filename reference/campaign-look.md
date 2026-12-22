@@ -34,7 +34,7 @@ What was studied: every ad on the three boards, 272 in all. Necessary Good (skin
 
 ## The prompt recipe
 
-Attach one or two of the reference ads as "camera, lens, light and finish only; do not copy text, product or person", then write, in this order:
+Look at one or two of the reference ads and put what makes them work into your own words: light, lens, camera height and distance, colour, grain. Don't attach them. Attach only the client's own product photo, or a reference Shresht says to match (V-26, W-20). Then write, in this order:
 
 1. FRAME: ratio, and which part stays empty ("the whole upper half is only calm, empty, dark green wall").
 2. SUBJECT: a random stranger, different from every other ad in the batch: age, ethnicity, build, hair colour, really good-looking with real skin and one or two small human details (V-27 addendum), clothes by fabric, the exact expression and why.
