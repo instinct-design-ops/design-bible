@@ -49,7 +49,15 @@ More tricks, not yet tried in this style: a fade on the last line, a step from t
 
 Name whichever iPhone is newest (18 Pro in Dec 2026). The tricks above still hold: one loud colour, one feeling, something you can touch, one odd thing, empty space in percentages. Only the light and the lens change. For the wide looks (V-29, V-30), write "with the ultra-wide camera, held low" instead of the main camera (not tried yet).
 
-**Before it goes on, ask: would I believe a friend sent me this?** It fails when the background is blurred, the light comes from a studio or from two sides, the skin is smooth, there is film grain or a colour grade, or the person is posing for a campaign.
+**Before it goes on, ask: would I believe a friend sent me this?** It fails when the background is blurred, the light comes from a studio or from two sides, a doorway or corner is solid black (a phone shows what is in there, grey and a little noisy), the skin is smooth, there is film grain or a colour grade, or the person is posing for a campaign.
+
+**Checked blind, 22 Dec 2026.** A fresh Claude that wasn't told what was what got four photos made with this prompt and two older campaign ones. All four were taken for phone photos, both campaign ones for a professional camera. What helped: the wall behind as sharp as the person, lines that lean a little from the wide lens, a foot or a tail cut off by the edge, an ordinary light switch or cable in view. What still gave ours away, each with the line to add when it fits (the lines are not tried yet):
+
+- A child, or a face lit from the side, with skin too smooth and shiny: "matte skin with uneven colour and tiny marks, no glossy highlights".
+- Things standing on a floor or table that look stuck on: "a thin dark shadow where each one touches the floor".
+- Flash that lights the whole room the same: "the flash fades fast, so the room behind is darker, with a hard shadow right behind them".
+- Hair or water frozen in mid-air: "a little smeared by the movement".
+- A pose that is too neat: a little off centre, one thing crooked, caught halfway through doing it.
 
 **No people, or a cinematic photo asked for: the campaign prompt.**
 
@@ -83,9 +91,10 @@ For notebooks, tape, walls, cardboard. A handwriting font on top of a photo show
 
 1. The photo comes first, with the page, tape or wall empty.
 2. Set the words in Figma in a handwriting font until spelling, size and places are right. Put them on the full-size photo as a flat picture.
-3. Flow: "Keep this exact photo [name everything]. The [blue] handwriting keeps exactly the same words and numbers, in the same places and at the same size: [list every one]. Change only how it is written: it is now real handwriting in [blue ballpoint, thick and bold, each digit drawn a little differently, uneven pressure, the paper showing through the ink / thick black marker on masking tape, the ink soaking slightly into the crinkled paper]. Nothing else is written anywhere."
+3. Flow: "Keep this exact photo [name everything]. The [blue] handwriting keeps exactly the same words and numbers, in the same places and at the same size: [list every one]. Change only how it is written: it is now real handwriting in [blue ballpoint, a thin line, exactly as thin as the pen in the photo writes, each digit drawn a little differently, uneven pressure, the paper showing through the ink / thick black marker on masking tape, the ink soaking slightly into the crinkled paper]. Nothing else is written anywhere."
 4. Line the result up with the first photo and bring back only the written part, so everything else stays untouched. Keep the typed words hidden in Figma, for changes.
 5. Read every word and number again, one by one.
+6. Check the line against the pen in the photo. We first asked for "thick and bold" ballpoint, and it came out several times thicker than a ballpoint can write, so it read as a brush font (22 Dec 2026). When it must be bold enough for a phone, put a felt-tip or a marker in the hand, or write bigger; never a thick ballpoint line.
 
 Flow refuses pictures that show a child. Leave it there: draw that writing in code, in several fine pencil passes with the wall's own texture in them.
 
