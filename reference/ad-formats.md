@@ -118,7 +118,7 @@ More on this in [ad-psychology.md](ad-psychology.md).
 
 ## Check before it counts
 
-1. Cover the logo: would a stranger know what it is for? Cover the words: would anyone still stop? The line that says what it is, is never the hardest one to find: of nine complaints from simulated people about 29 of our ads, not knowing what was sold was the only one that went with fewer of them stopping (22 Dec 2026, a hint, not proof).
+1. Cover the logo: would a stranger know what it is for? Cover the words: would anyone still stop? The line that says what it is, is never the hardest one to find: of nine complaints from simulated people about 29 of our ads, only two went with fewer of them stopping: not knowing what was sold, and the wrong season (22 Dec 2026, a hint, not proof).
 2. The test is fair, the sum is right, and every label points at the right thing.
 3. Read every written word and number out of the exported picture.
 4. Shrink it to 360 px wide: notes, arrows and labels still read.
