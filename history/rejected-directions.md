@@ -96,3 +96,10 @@ His notes (9 Figma comments) and the rule each one leaves:
 ## 5 Dec 2026 - Game reel look
 
 - Procedural low-poly characters built in Blender from code: "i dont think the animation is matching the style, its so cheap". Then CC0 PS2-style game models on mocap idle loops: "still the animation is way odd than the one in the reference". The reference's look is AI-made (prompted stills then image-to-video), so the Flow route was chosen (B-20).
+
+## 22 Dec 2026 - Test ad for an agency, round 1
+
+What was made: a winter balm ad on the brand's own product photo, a two-colour headline on a cream top, a brown curve at the foot, a white button. It had passed the measuring script and the second checker.
+
+- His note: "I didn't like the ads ... it should do a redo and remake the ads according to the new files which are there, and the design should feel a bit better though. It's not looking really nice now."
+- Rule it left: no faults is not the same as good (W-26, point 5). The redo started from a new idea and a stronger photo of the brand's own, found by going through its whole site (G-14).
