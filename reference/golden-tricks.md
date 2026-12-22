@@ -88,7 +88,7 @@ What 27 changed photos in one night taught (23 Dec 2026):
 - **Three tries is enough.** Some things Gemini won't change: a shadow that must move, folds in a surface. After the third picture, do it by hand in code.
 - **A shadow that has to move:** paint it. Darken only the sunlit parts to the shade measured on the same ground, with an edge as soft as the real one.
 - **Dried mud lies flat.** Folds, curled edges and red chips read as peeling paint. Flat dust with small splashes thrown up from the wheel reads as mud.
-- **Ground made bigger** from its own stones: big pieces, cut between the stones, never the same piece twice nearby, smaller and darker further away. A level line where two grounds meet is seen at once.
+- **Ground made bigger** from its own stones: big pieces, cut between the stones, never the same piece twice nearby, smaller and darker further away. A level line where two grounds meet is seen at once. Leave striking stones out of the copying: one yellow stone came back six times, and that gives it away. Turn each piece a little, and borrow stones from a second picture.
 - **Water.** Looks real: thin trails, a wet shine, small drops. Looks fake: drops on both earlobes (earrings), long strings from the chin (gel), black shiny patches on wool (oil).
 - **A wet or muddy shirt:** ask for loose, thick cotton, or it looks painted onto the muscles.
 - **Things follow from each other.** Someone who wears the earplugs holds an empty case. A dog that sleeps in somebody's shade lies in it with its head too.
