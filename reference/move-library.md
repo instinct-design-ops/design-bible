@@ -72,6 +72,7 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | The subject's head splits the copy into two zones: the headline and a narrow subline in the open sky above and beside her head, the button and logo on one row along the plain dark ground below (a tent's lower flap) | 19 Dec 2026 | Dawnley (Golden Folder) | Awaiting review |
 | Stepped headline: line 1 starts on the left margin, line 2 is set flush to the right margin, both in the empty night above the subject; the subline, button and logo drop into the dark column beside his shoulder, level with his face (a Z reading path round the subject) | 20 Dec 2026 | Gorsley (Golden Folder) | Awaiting review |
 | Only the animal's ears rise in front of the last word of the headline (ears-only cut-out over the punchline, the rest of the subject below the copy), left copy column on the plain wall beside it | 21 Dec 2026 | Mewlin (Golden Folder) | Awaiting review |
+| A real thing from the photo stands in for a punctuation mark (a flying bee as the apostrophe in "bee's"), on its own layer, clear of every letter; the line above has no hanging letters | 22 Dec 2026 | Combley (Golden Folder) | Awaiting review |
 
 ## Untried
 
