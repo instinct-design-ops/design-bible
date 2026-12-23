@@ -69,6 +69,7 @@ Not faults: mood, taste, colour or font choice, "could be bigger", "I would try"
 - Look at every finding at 100% before touching anything. True: fix it by G-12. False: write one line in the batch's BRIEF.md saying why.
 - The same false finding twice goes under "Known false alarms" below, so the next checker is told.
 - "No hard faults" is never the reason an ad ships.
+- Measure its doubts too. "Could not check" and "I don't count it as a fault" held two real ones on 23 Dec 2026.
 - Tell Shresht in one line: how many it found, how many were real, what was fixed.
 
 ## Known false alarms
@@ -90,6 +91,7 @@ Known faults are the ones already written down before the run, from Shresht, the
 | 22 Dec 2026, the same ads after those fixes, a new checker | the same six pictures | 2, both known and left for Shresht. Nothing at any repaired spot | 0 | 6: the same five, and a person on a video call taken for a doctor |
 | 23 Dec 2026, new photos for 28 of our own sample ads | the bare photos, four looks, each by a new checker, only the changed ones again | 74, all fixed | none were known | 67, most of them things already decided |
 | 23 Dec 2026, the same 28 as finished ads | all 28 once, then the six that were reworked after a test | 13, all fixed. One was the maker's own repair: the same moth hole pasted in twice, with smeared wool around it | none were known | 20 |
+| 23 Dec 2026, one new photo for one of those ads | the bare photo, then the same photo made again, each by a new checker | 6, all fixed. First look: one strip of oak used four times in the table (the same knot three times), a knob seen from the front in a picture from straight above, a smeared patch, torn flecks beside a ring. Second look: "no hard faults", with two doubts that both turned out real when measured, a dummy a fifth too big and a light line that stops bluntly | none were known; the maker had looked at the wood at full size and passed it | 0 |
 
 How to read it: most of the photo faults were already bans in the client file it was given, so those rows mostly show that it enforces rules. The 11 that weren't written down show that it also finds new ones. On the first real job it found eight more after the maker had called the ads fixed. Most of its false alarms there were things already approved that neither the brief nor the client file said, so write approvals down before the run.
 

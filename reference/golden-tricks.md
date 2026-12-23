@@ -81,6 +81,12 @@ To repair a finished photo: one fault per edit, and start with what is wrong now
 
 Tools for it in `~/Studio/golden-folder/tools/`: `lay_in.py` lines the new picture up with the old one, matches the colour and lays in only the box you name; `heal.py` repairs small spots; `gemini_clean.py` takes the sparkle out of a free Gemini picture.
 
+**A new photo from a rough sketch (23 Dec 2026).** When things have to move, put the pieces of the old photo where you want them in code and ask Flow to turn that rough picture into one real photo, with everything in the same place and at the same size. Handwriting, product and props stayed within one pixel. Three things to do first:
+
+- **Leave the ground blurred.** Never fill a table, wall or floor by repeating or mirroring one clean piece: Flow keeps it, and the same knot shows up three times. Blur it to a plain placeholder that holds only its light and shade, say that it isn't finished, and ask for real boards that are all different.
+- **Redraw what the new camera would see.** A knob photographed from the front stays that way in a picture from straight above.
+- **Keep the ad above Flow's corner mark.** On a 1752 x 2336 picture it covers about x 1400-1520, y 1985-2105. Sketch the 4:5 so that it ends at y 1973 and nothing has to be repaired.
+
 What 27 changed photos in one night taught (23 Dec 2026):
 
 - **A small change needs a close crop.** Asked for in the whole photo, small things came back unchanged. Cut out the part and some room around it (3:4), have that changed, lay it back in.
