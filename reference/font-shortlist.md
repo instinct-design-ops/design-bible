@@ -33,7 +33,7 @@ Last updated 23 Dec 2026.
 | Loud claim / sale | Funnel Display Bold, each line on its own dark bar, stepped | Funnel Sans Regular, lead phrase SemiBold | 136 px, tracking -3% (-5% collided), bar padding 34/10 px, near-black horizontal gradient | Figma hosted | Tested 14 Dec (run 2): loud, readable; one ad a batch |
 | Bold DTC | Cabinet Grotesk ExtraBold | Satoshi Regular | not tried yet | Installed (Fontshare, free commercial) | To test in Figma in Chrome |
 | Playful | Clash Display Semibold | General Sans Regular | -4% made letters touch on Thawley | Installed (Fontshare, free commercial) | To test in Figma in Chrome |
-| Bold DTC | Satoshi Black | Satoshi Medium, lead phrase Bold; CTA Satoshi Medium | 221 px, -6%, leading 90% (Thawley, 14 Dec) | Installed (Fontshare) | In use on Thawley, 14 Dec |
+| Bold DTC | Satoshi Black | Satoshi Medium, lead phrase Bold; CTA Satoshi Medium | 221 px, -6% with the touching pairs (r-e, f-o, f-e, e-e, e-t) opened to about -4%, leading 90% (Thawley, 14 Dec, corrected 24 Dec) | Installed (Fontshare) | In use on Thawley, 14 Dec |
 
 ## Poppy display faces (specimen board, 14 Dec 2026)
 
