@@ -35,6 +35,8 @@ Two things changed on 22 Dec 2026, both from Shresht. An ad doesn't have to be a
 
 Both stop at y 1262 and stay inside x 70-1010.
 
+Two changes he made himself on 23 Dec 2026, to use from now on: the set-up line about half the size of the pay-off, greyer, 20 px above it (Lugsby, L-67 (5)); the name and its line on a strip in the product's loud colour (Cobbin, L-68).
+
 More tricks, not yet tried in this style: a fade on the last line, a step from the left edge to the right, two tones, an italic turn (L-58); or the headline broken into pieces around the person, or run edge to edge. Never a block of copy on a flat panel.
 
 ## The photo prompts, as fill-ins

@@ -73,8 +73,8 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | Stepped headline: line 1 starts on the left margin, line 2 is set flush to the right margin, both in the empty night above the subject; the subline, button and logo drop into the dark column beside his shoulder, level with his face (a Z reading path round the subject) | 20 Dec 2026 | Gorsley (Golden Folder) | Awaiting review |
 | Only the animal's ears rise in front of the last word of the headline (ears-only cut-out over the punchline, the rest of the subject below the copy), left copy column on the plain wall beside it | 21 Dec 2026 | Mewlin (Golden Folder) | Awaiting review |
 | A real thing from the photo stands in for a punctuation mark (a flying bee as the apostrophe in "bee's"), on its own layer, clear of every letter; the line above has no hanging letters | 22 Dec 2026 | Combley (Golden Folder) | Awaiting review |
-| Logo and the line that says what it is sit on the front edge of the shelf the product stands on, like a shop's shelf label; the only other words are handwritten on the product's tape | 23 Dec 2026 | Cobbin (Golden Folder) | Awaiting review |
-| The plan struck through by hand in the product's colour, the truth under it at the same width but far heavier, and the person's face right below showing what happened in between | 23 Dec 2026 | Lugsby (Golden Folder) | Awaiting review |
+| Logo and the line that says what it is sit on the front edge of the shelf the product stands on, like a shop's shelf label; the only other words are handwritten on the product's tape | 23 Dec 2026 | Cobbin (Golden Folder) | Changed by him the same day: name and line on an orange-to-yellow strip, the lid's colour (L-68) |
+| The plan struck through by hand in the product's colour, the truth under it at the same width but far heavier, and the person's face right below showing what happened in between | 23 Dec 2026 | Lugsby (Golden Folder) | Changed by him the same day: the struck line half the size, greyer, centred and closer (L-67) |
 
 ## Untried
 
