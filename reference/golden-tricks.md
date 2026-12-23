@@ -97,6 +97,17 @@ What 27 changed photos in one night taught (23 Dec 2026):
 - **Take out only the wrong bit.** A hole in a jumper looked like a mouth because of one thread: taking the thread out worked, putting another hole over it left a dark ring. For cloth, lay in the same cloth from the first photo, darkened to match; filters turned a sleeve black.
 - **Count fingers on every new photo**, also when the hand looks good: one had three and a thumb.
 
+What testing the old ad against the new one taught (23 Dec 2026). 28 of our ads got a new photo, and simulated people in 13 countries (G-11) chose between old and new. 20 new versions won at the first try. Eight were level or behind, and each had a reason we could see:
+
+- **A new photo can lose the part that carries the joke.** Someone fixes what was wrong and doesn't notice what got smaller. "The bee's knees" had cut knees and five bees instead of eight. "Smell the coffee" had the bag further from her nose and no steam. The hand-knit socks had come out smooth. The moth holes were small, the notebook was small. Before you swap a photo, write down the one thing that makes the ad work, and keep it at least as big as it was.
+- **Or it gives the joke away.** "It's red", wiped into a muddy car: red shone through the mud at the edge of the door, so there was nothing left to find out.
+- **When the photo no longer shows what the headline talks about, change the headline.** "Hot heels, on ice." lost once the ice bucket was gone, 58 to 65. "Ice bath in a tube." on the same photo won, 83 to 38.
+- **Keep the first photo and take out only the wrong bit.** That won for the socks and the coffee, after a whole new photo had lost. The three big moth holes came back from the first photo too.
+- **A label belongs right above the thing it names**, and a line someone is drawing ends at the tip of their pen.
+- **Copy a small thing inside a photo from that same photo** (a bee, a moth bite, a number), a little turned, and match it to the ground around it: measure a ring round its new place, not the whole picture. Never use the same one twice: a fresh checker spotted two moth holes with the same outline, one of them in smeared wool.
+- **Plain ground can be made longer** along its own grain, row by row, to give the words room: a table top, a sky, a shaded floor. Nothing has to be generated.
+- After the rework six of the eight won. Two stayed level, and both want something that only a new photo can give.
+
 ## Words the product makes itself
 
 For cleaners, polish, steam, foam, dust: the letters are the clean part. How Suddery was made:
@@ -147,7 +158,7 @@ One line per ad: they think / you see / you read / so you feel / the odd bit / t
 - One loud colour, one light, one feeling, one headline trick. If there are two of anything, take one away.
 - No drop shadow on any layer, nothing stacked over the letters, white copy at least 4.5:1 against the lightest ground behind it (L-59).
 - Every word readable, nothing on a person except a head over the headline on purpose, all inside the safe area, button label centred by measuring.
-- **The world behaves.** Steam comes only from something hot and wet, spray only where water hits something, food has the colour its name says, dirt looks like dirt and not like peeling paint, a race number has a number on it.
+- **The world behaves.** Steam comes only from something hot and wet (one thin wisp over coffee beans still warm from the roast is fine, and that ad lost when we took it out or made it too faint to see), spray only where water hits something, food has the colour its name says, dirt looks like dirt and not like peeling paint, a race number has a number on it.
 - **The product can keep the promise.** Ask if that kind of product can do it at all. A deodorant without aluminium doesn't stop sweat, so it can't say "dry". A pillow can't "never warm up", it can pull heat away. When a false line goes, another true reason to tap takes its place, such as who it's for: in our tester a plain description lost to the false line 0 to 8 and 1 to 7, and "for people who run hot" won 8 to 0 (23 Dec 2026).
 - **Nothing shows through a cut-out.** Where a head stands in front of letters, zoom in on the ears, the hair and the fingers. A thing that stands in for a letter or an apostrophe sits exactly where that letter would.
 
