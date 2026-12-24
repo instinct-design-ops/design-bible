@@ -75,6 +75,8 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | A real thing from the photo stands in for a punctuation mark (a flying bee as the apostrophe in "bee's"), on its own layer, clear of every letter; the line above has no hanging letters | 22 Dec 2026 | Combley (Golden Folder) | Awaiting review |
 | Logo and the line that says what it is sit on the front edge of the shelf the product stands on, like a shop's shelf label; the only other words are handwritten on the product's tape | 23 Dec 2026 | Cobbin (Golden Folder) | Changed by him the same day: name and line on an orange-to-yellow strip, the lid's colour (L-68) |
 | The plan struck through by hand in the product's colour, the truth under it at the same width but far heavier, and the person's face right below showing what happened in between | 23 Dec 2026 | Lugsby (Golden Folder) | Changed by him the same day: the struck line half the size, greyer, centred and closer (L-67) |
+| The key word sliced clean through on a slant, the lower half slid along: two live copies of the line, each under its own mask | 24 Dec 2026 | Whetlow (Golden Folder) | Awaiting review |
+| A missing poster as the ad: a taped sheet in the photo carries all the words, and the thing left behind sits under it | 24 Dec 2026 | Pairsley (Golden Folder) | Awaiting review |
 
 ## Untried
 
