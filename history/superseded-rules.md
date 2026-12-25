@@ -4,6 +4,12 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## W-17: invented brands on his website (replaced 25 Dec 2026)
+
+Replaced by the current W-17 in design-bible.md and the last line of B-27 in own-brand/rules.md: his portfolio website now shows real client ads only.
+
+- **W-17** · 29 Nov 2026, from Shresht. Ads for his own website, portfolio and sample libraries use invented brands, never real famous ones: an invented name set as type, no real logo or wordmark on the product (strip it in the render or ask Gemini for an unbranded product), and no product so iconic its shape names the brand. Client work keeps the client's brand.
+
 ## The last lines that asked for another camera (replaced 22 Dec 2026, evening)
 
 Replaced under the same codes in design-bible.md, own-brand/linkedin.md and clients/lucori.md, on Shresht's words that evening: "Every photo containing an individual or a person should always look like the photo was clicked from an iPhone, a latest iPhone." V-28, V-29 and V-30 each gained a line pointing to V-08. The old wording of each changed line:
