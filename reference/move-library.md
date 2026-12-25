@@ -77,6 +77,8 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | The plan struck through by hand in the product's colour, the truth under it at the same width but far heavier, and the person's face right below showing what happened in between | 23 Dec 2026 | Lugsby (Golden Folder) | Changed by him the same day: the struck line half the size, greyer, centred and closer (L-67) |
 | The key word sliced clean through on a slant, the lower half slid along: two live copies of the line, each under its own mask | 24 Dec 2026 | Whetlow (Golden Folder) | Awaiting review |
 | A missing poster as the ad: a taped sheet in the photo carries all the words, and the thing left behind sits under it | 24 Dec 2026 | Pairsley (Golden Folder) | Awaiting review |
+| The copy set as an optician's eye chart: each excuse smaller than the last, the truth the smallest line and the only one in the product's colour | 25 Dec 2026 | Squinley (Golden Folder) | Awaiting review |
+| Finds in a column like a museum drawer, a two-part label beside each: the name small, the joke big, worse on the way down, the whole product standing beside them | 25 Dec 2026 | Nookley (Golden Folder) | Awaiting review |
 
 ## Untried
 
