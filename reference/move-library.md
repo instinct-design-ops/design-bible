@@ -84,6 +84,9 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 
 Candidates for the next batches. Move a line into Used when it's built.
 
+- Words at the two ends of a real edge (kept from the 24 Dec 2026 layout research, Uber by Mother London): "from this to that" copy with the start and the result at each end of a line already in the photo (a strap, a hem, a road), no arrow drawn. Keep the words off skin and faces (L-55).
+- The product's surface fills the frame and one real tag or lid holds all the words (kept from the 24 Dec 2026 layout research, Tesco by BBH Dublin): bread crust, fabric or balm from edge to edge. Few words, set big enough for a phone (L-31), tag level (L-45), the pack still recognisable (Q-04).
+- The problem shown on the body beside the product (kept from the 21 Dec 2026 winning ads, Wild Gold Tallow, 284-day run): the season or the need lives in the photo itself, not in decor (V-18, V-39).
 - Saying made real on an offer static (kept from the 14 Dec 2026 winning ads, RYZE, 213-day run): the claim as heavy caps over one literal object on a flat ground (a single red balloon for "bloated belly"), pack in one corner, price in the other (V-31).
 - Product in front of its ingredient's source (kept from the 14 Dec 2026 winning ads, Pretty Farm Girl): the pack held up in front of the real place or animal the main ingredient comes from, so the scene explains the ingredient before the copy does.
 - Borrowed animal: the benefit cast as a real animal beside the person, played straight (bear for sleep, goat for joints), with the product pushed at the lens (V-29). One built (Mardle, Golden Folder); more to try.
