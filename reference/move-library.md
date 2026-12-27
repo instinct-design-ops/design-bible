@@ -79,6 +79,8 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | A missing poster as the ad: a taped sheet in the photo carries all the words, and the thing left behind sits under it | 24 Dec 2026 | Pairsley (Golden Folder) | Awaiting review |
 | The copy set as an optician's eye chart: each excuse smaller than the last, the truth the smallest line and the only one in the product's colour | 25 Dec 2026 | Squinley (Golden Folder) | Awaiting review |
 | Finds in a column like a museum drawer, a two-part label beside each: the name small, the joke big, worse on the way down, the whole product standing beside them | 25 Dec 2026 | Nookley (Golden Folder) | Awaiting review |
+| One photo cut by a floor line: the person upstairs, the words on the plain wall under the floor, where the neighbour would be | 27 Dec 2026 | Thudley (Golden Folder) | Awaiting review |
+| School sum: two amounts, a drawn line and a bigger answer, placed right above the thing in the photo that proves it | 27 Dec 2026 | Moltby (Golden Folder) | Awaiting review |
 
 ## Untried
 
