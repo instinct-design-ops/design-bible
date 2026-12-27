@@ -1,4 +1,4 @@
-# Shresht's own brand: rules B-01 to B-30
+# Shresht's own brand: rules B-01 to B-31
 
 For his own work only: Behance, LinkedIn, Instagram, his website, his videos and reels. Moved word for word from design-bible.md on 16 Dec 2026. The general rules there (copy, layout, QC) still apply. New own-brand rules go here and take the next free B number.
 
@@ -46,3 +46,9 @@ For his own work only: Behance, LinkedIn, Instagram, his website, his videos and
   - A part that scrolls inside the page (a phone mockup's feed) moves only with the cursor on it, and stands to the side, so a cursor resting in the middle never catches the page.
   - Give people things to try, such as an ad that switches between 4:5, 9:16 and 1:1. The line that says to click stands beside the controls, dark and large enough to be noticed.
   - A click is remembered: scrolling goes on from the item that was clicked, never from the first one again.
+
+- **B-31** · 28 Dec 2026, from Shresht, on the first Slow Month sitcom reel for @adheadache ("the tone is great"). **In an AI reel people talk fast and naturally, and when he plays a part it is really him.** "It needs to be a bit more fast, more natural ... Like The Office, they speak really naturally, and expressions are also really natural ... so it does not flag as AI."
+  - The speed is set when the voice is made. Describe ordinary quick talk ("words run together, never read out, no dramatic pauses, no acting"), never "slow" or "deadpan". Every clip gets one small real movement: a blink, a glance, a shrug.
+  - One long silence per reel, on the best joke. Everywhere else the next line comes at once, or a silent reaction shot fills the beat.
+  - His own face: "Just maintain 100% accuracy with my face ... please don't make me look fat ... I don't want to look like some South Indian artist, actor or something. Just me, real me." Start from his real head, not from a description. Match his skin to his own video, at most a tiny bit fairer. Edits after that touch colour only, never the shape of his face or body.
+  - Tell him plainly what is still a stand-in, such as a voice, or a smile that isn't in the video he sent.
