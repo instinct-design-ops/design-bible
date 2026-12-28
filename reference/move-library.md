@@ -81,6 +81,8 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | Finds in a column like a museum drawer, a two-part label beside each: the name small, the joke big, worse on the way down, the whole product standing beside them | 25 Dec 2026 | Nookley (Golden Folder) | Awaiting review |
 | One photo cut by a floor line: the person upstairs, the words on the plain wall under the floor, where the neighbour would be | 27 Dec 2026 | Thudley (Golden Folder) | Awaiting review |
 | School sum: two amounts, a drawn line and a bigger answer, placed right above the thing in the photo that proves it | 27 Dec 2026 | Moltby (Golden Folder) | Awaiting review |
+| Dates in chalk on the things themselves, like gravestones: each failed one has a start and an end, the product's has a start and an open dash | 28 Dec 2026 | Pondley (Golden Folder) | Awaiting review |
+| A letter to the culprit as the whole ad: a small polite greeting, short news lines twice its size, and the last line in the product's colour as the dare, with its writer sitting under it | 28 Dec 2026 | Holdsby (Golden Folder) | Awaiting review |
 
 ## Untried
 
