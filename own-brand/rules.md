@@ -1,4 +1,4 @@
-# Shresht's own brand: rules B-01 to B-31
+# Shresht's own brand: rules B-01 to B-32
 
 For his own work only: Behance, LinkedIn, Instagram, his website, his videos and reels. Moved word for word from design-bible.md on 16 Dec 2026. The general rules there (copy, layout, QC) still apply. New own-brand rules go here and take the next free B number.
 
@@ -54,3 +54,9 @@ For his own work only: Behance, LinkedIn, Instagram, his website, his videos and
   - His own skin tone, a bit brighter and less oily, never fairer (28 Dec 2026, after version 3: "My face looks way off, and you made me pale. My own tone is good"). His phone records HDR: take frames in Apple's own colours, or he is washed out before the edit starts. Put his video and the new version side by side at the same size before sending.
   - His voice recordings are reference only ("Don't use my recorded audio ... create on your own"). His lines in a video use the copied voice, and the AI label stays on.
   - Tell him plainly what is still a stand-in, such as a copied voice, or a smile that isn't in the video he sent.
+- **B-32** · 28 Dec 2026, from Shresht, on the Slow Month series for @adheadache. **The story runs first, the offer comes slowly.** The situation is "always" the same: "an office runs ads, but they have in-house designers, and they're not doing very great", and one man's ads do well. "We still need to push the ideology of ADHD, so people still kind of get confused, like how can a person run ads well with ADHD. With ADHD, but that's a disorder ... they stay along, like they tune in with us, and then we slowly soft launch services, fixes, DMs, comments for links to stuff."
+  - "I have ADHD." gets a confused answer every time and nobody explains it. Early reels sell nothing. The planned order (Claude's, sent to him the same evening): the mystery, small clues, something free in the DMs, then the offer.
+  - The joke is on the people who don't get it, never on ADHD or anyone who has it, and no line says ADHD makes ads better.
+  - "Make him look like the main character": centred when he speaks (B-21), the only one not in a hurry, and one colour in the room that only he wears.
+  - "The environment should feel like an office environment": somebody is working behind whoever speaks, in every shot.
+  - When he sketches a scene in his own words, keep his beat and rewrite the lines ("the script I described is pretty cringe, but you can create it in a much better way").
