@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 28 Dec 2026, about 10:30pm (nightly retro). From Shresht's notes on his sketch reels, just after midnight. New: B-33 (the message is "good ads", never "one ad would be enough"; one person, not a team; a reel runs about as long as its references). Added by Claude on the Mac.
 - 28 Dec 2026, about 7:10pm. From Shresht's direction for the Slow Month series. New: B-32 (the same office situation every time, "I have ADHD." left unexplained, the offer launched slowly at the end, the main man clearly the main man, a room that feels like a working office). Added by Claude on the Mac.
 - 28 Dec 2026, about 4:20pm. From Shresht's notes on version 3 of the Slow Month reel. Changed: B-31 (his real footage first, his own skin tone a bit brighter and less oily instead of "a tiny bit fairer", and his recordings are reference only, his lines use the copied voice). Added by Claude on the Mac.
 - 28 Dec 2026, about 12:00pm (Job B, weekly winning ads, own scan of the Meta Ad Library). research-feed.md: week of 28 Dec winning ads added, 5 long-running ads (Tasty Gains x2, RYZE, Grüns Nütrops, Create Wellness), one finding on headline swaps (supports V-03) and one correction to last week's Wild Gold Tallow ads. No rule changes.

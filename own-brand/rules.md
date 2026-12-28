@@ -1,4 +1,4 @@
-# Shresht's own brand: rules B-01 to B-32
+# Shresht's own brand: rules B-01 to B-33
 
 For his own work only: Behance, LinkedIn, Instagram, his website, his videos and reels. Moved word for word from design-bible.md on 16 Dec 2026. The general rules there (copy, layout, QC) still apply. New own-brand rules go here and take the next free B number.
 
@@ -60,3 +60,9 @@ For his own work only: Behance, LinkedIn, Instagram, his website, his videos and
   - "Make him look like the main character": centred when he speaks (B-21), the only one not in a hurry, and one colour in the room that only he wears.
   - "The environment should feel like an office environment": somebody is working behind whoever speaks, in every shot.
   - When he sketches a scene in his own words, keep his beat and rewrite the lines ("the script I described is pretty cringe, but you can create it in a much better way").
+
+- **B-33** · 28 Dec 2026, from Shresht, on what his sketch reels say. **The message is "good ads", said by somebody cool.** He gave it for the hero sketches and wants the same "call out message" on both Instagram pages. It holds for every reel, post and caption that sells his work.
+  - Never promise one ad: "don't include words like 'one ad would be enough.' No, you just need a good set of ads, or you just need a good ad designer, or you just need a good looking ad which makes people click ... but in a very cool way."
+  - One person, not a company: "we should not show that we are a team." No "our team" and no agency voice (B-12).
+  - The one who says it is doing well himself and mentions it in passing. Close on "DM" or "stay tuned". In Slow Month the slow launch decides when an offer appears (B-32).
+  - A reel made from references runs about as long as they do: "We're not gonna create really short reels." His three for the hero sketches ran 25 to 49 seconds. Count the seconds in the script, before any clip is made.
