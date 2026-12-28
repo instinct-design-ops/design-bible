@@ -2,6 +2,20 @@
 
 Dated finds from the layout research (Job A), the weekly winning-ads scan (Job B) and the daily trend intel (Job T, since 28 Nov 2026; its lasting moves go to trend-intel.md). Newest on top. Visual references only, never assets to copy. Moved from design-bible.md on 25 Nov 2026; new finds are added here, not to design-bible.md.
 
+## Week of 28 Dec 2026 - Winning ads
+
+Job B (fallback scan, Meta Ad Library, US). Five ads judged long-running by start date, none with the Library's low-impressions label. No published results, so sales are unknown. References only, never assets to copy.
+
+- 28 Dec 2026. Sell the treat and lift the guilt in one line: "Candy you don't have to feel bad about." in fat rounded letters as soft as the gummies, pouch dead centre below ([Tasty Gains](https://www.facebook.com/ads/library/?id=1385758076352787), 343 days). Supports L-60, L-26 and Q-04; its many-hue ground goes against V-11.
+- 28 Dec 2026. Name the private moment, then the price: "The fear of public restrooms ... gone", then $27 huge beside a struck-out $36 ([RYZE](https://www.facebook.com/ads/library/?id=1889984001678395), 291 days). Supports L-42; the phone with its own BUY button goes against V-23. Health claims stay theirs (W-11).
+- 28 Dec 2026. New headlines on a finished layout are mostly not new ads: RYZE ran about seven layouts with about ten headlines each; of 79 older statics still live, 40 have under 100 impressions and 18 have 100-999. Strong support for V-03: change the idea and the picture, not only the line.
+- 28 Dec 2026. Say the obvious thing the category should be embarrassed by: "Because creatine gummies should contain creatine", a glowing stack on black, no pack ([Tasty Gains](https://www.facebook.com/ads/library/?id=916520711118328), 286 days). Supports W-26 and L-25; condensed type goes against L-40. The copy says 3 gummies and the picture shows 4: count them (V-15).
+- 28 Dec 2026. Use the buyer's own word for the problem as the product's name: "Anti-lazy gummies", cream block type on a one-hue purple gradient ([Grüns Nütrops](https://www.facebook.com/ads/library/?id=1628525708786841), 137 days). Supports V-11 and L-29; the labelled ingredient circles go against Q-07 and V-23 unless the brief lists them.
+- 28 Dec 2026. Put the product where a known food goes: a grape gummy pressed into a spoon of peanut butter, "Creatine PB&J?" above, "Sure, why not." below ([Create Wellness](https://www.facebook.com/ads/library/?id=1054721253938458), 116 days). Supports V-33, V-06 and V-22; the small headline goes against L-42.
+- 28 Dec 2026. Old is not the same as winning: two Wild Gold Tallow ads logged last week (the three-column check table and the toddler meme) show only 100-999 impressions, so they are now visual reference only.
+
+Try next batch: the product inside a snack or ritual people already know, for the next gummy, powder or flavour ad, because the picture explains the taste and the use before a word is read.
+
 ## 28 Dec 2026 - Daily layout research
 
 Job A (own scan, Ads of the World print and outdoor, 7 finds). Visual references only; no sales results are known. Four are real client campaigns (Nécessaire, Nutella, Terre des Femmes, Expressway) and three are student work (After Eight, Shokz, Drain Doctor).
