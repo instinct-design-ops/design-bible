@@ -1,4 +1,4 @@
-# Shresht's own brand: rules B-01 to B-33
+# Shresht's own brand: rules B-01 to B-34
 
 For his own work only: Behance, LinkedIn, Instagram, his website, his videos and reels. Moved word for word from design-bible.md on 16 Dec 2026. The general rules there (copy, layout, QC) still apply. New own-brand rules go here and take the next free B number.
 
@@ -66,3 +66,9 @@ For his own work only: Behance, LinkedIn, Instagram, his website, his videos and
   - One person, not a company: "we should not show that we are a team." No "our team" and no agency voice (B-12).
   - The one who says it is doing well himself and mentions it in passing. Close on "DM" or "stay tuned". In Slow Month the slow launch decides when an offer appears (B-32).
   - A reel made from references runs about as long as they do: "We're not gonna create really short reels." His three for the hero sketches ran 25 to 49 seconds. Count the seconds in the script, before any clip is made.
+
+- **B-34** · 29 Dec 2026, from Shresht, on a script for a job video that said he writes the headlines ("I am a graphic designer"). **Say only what he does: he designs.** For everything that goes out in his name: resumes, forms, emails, DMs, videos, captions, his site and Behance.
+  - His part is layout, type, colour, images, art direction and brand identity. The words and the brief come from the client or a copywriter. Never write that he writes copy, headlines, sublines, hooks, briefs or scripts, or comes up with the ad's words. "Designed from the brief and copy" is fine.
+  - On concept ads for invented brands, credit him with the art direction, type and layout, never the words (V-40 lets us write them; it doesn't make him a copywriter).
+  - Search the text for copy, headline, hook, brief and script before it goes out. When a claim like this is corrected, fix the template it came from the same day, not only the one piece.
+  - A video where he introduces himself for a job is only him talking: 30 seconds to 1 minute, "it should sound natural", his experience and clients, no agency names, no ads shown or explained.
