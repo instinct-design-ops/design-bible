@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 29 Dec 2026, about 10:13am (Job A, daily layout study, Runneth and the Meta Ad Library). research-feed.md: 29 Dec daily layout research added, 7 finds (Monos x3, Caraway with Bearaby, Jones Road, Graza x2). No rule changes. Added by Claude on the Mac.
 - 29 Dec 2026, about 7:45am (Job T, trend intel, Tuesday: agencies; nothing new from Duet, own search). trend-intel.md: aftermath, not action promoted to in force (8, McDonald's Netherlands and Spotify); one object carries both meanings to 14, frame inside the frame to 11 (IKEA FRAKTA, Åkestam Holst NoA), the type made of the product's material to 9, the sign drawn in light or shadow to 5. 25 moves, 12 in force. research-feed.md: 29 Dec trend intel added, 7 finds. No rule changes. Added by Claude on the Mac.
 - 28 Dec 2026, about 10:30pm (nightly retro). From Shresht's notes on his sketch reels, just after midnight. New: B-33 (the message is "good ads", never "one ad would be enough"; one person, not a team; a reel runs about as long as its references). Added by Claude on the Mac.
 - 28 Dec 2026, about 7:10pm. From Shresht's direction for the Slow Month series. New: B-32 (the same office situation every time, "I have ADHD." left unexplained, the offer launched slowly at the end, the main man clearly the main man, a room that feels like a working office). Added by Claude on the Mac.
