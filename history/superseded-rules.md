@@ -4,6 +4,16 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## L-61 and B-30: two rules that each gained a limit (30 Dec 2026)
+
+**L-61**, now: splitting the copy into groups is for short copy; long copy stays in one block (L-70). The old wording had no such limit:
+
+> let the subject cross the frame so it splits the copy into two or three short groups: headline in one calm area, subline, button and logo in another. Don't stack them all in one block over a busy scene. No group runs past about four short lines (six at most), with clear air round each.
+
+**B-30**, now: one exception, an ad wall may drift by itself (his ask, 29 Dec 2026). The old wording had none:
+
+> **Website motion follows the visitor, never the clock.** For every web page.
+
 ## W-17: invented brands on his website (replaced 25 Dec 2026)
 
 Replaced by the current W-17 in design-bible.md and the last line of B-27 in own-brand/rules.md: his portfolio website now shows real client ads only.

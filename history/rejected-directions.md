@@ -103,3 +103,11 @@ What was made: a winter balm ad on the brand's own product photo, a two-colour h
 
 - His note: "I didn't like the ads ... it should do a redo and remake the ads according to the new files which are there, and the design should feel a bit better though. It's not looking really nice now."
 - Rule it left: no faults is not the same as good (W-26, point 5). The redo started from a new idea and a stronger photo of the brand's own, found by going through its whole site (G-14).
+
+### 8. Product on a studio set with a prop (two early showcase ads), 30 Dec 2026
+
+What was made on 25 Nov 2026: Selvane (mineral SPF, the product as the divider in a comparison) and Ferrow (cold brew, an hourglass on a colour block), both for his own Behance showcase.
+
+His call, in Figma: "These ads don't work." Then: "Drop both". He gave no reason. Claude's reading, not his words: a product on a set, small type, the name on top and nothing for the reader to work out, next to newer ads built on one idea (Sudley, Mendlow, Threlby, all approved).
+
+Rule it left: none new; the swap test and the line-up in W-26 cover it. Never put these two in a case study or sales piece (B-27).
