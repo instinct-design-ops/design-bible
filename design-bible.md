@@ -438,6 +438,12 @@ A frame that fails any rule in this section does not ship to Shresht.
   - **The quiet ones:** Figma's Glass effect and very round corners with corner smoothing at the maximum (the iOS setting), one radius across the set. Glass on a flat ground barely shows: put a soft glow of the ground's own hue behind the row first (V-11). That last part is what the build taught, not his words.
   - **An arrow that leads to it:** white and bold, and it stops just short of the shape, never on it (L-37, Q-20). He asked for small click marks at its tip, saw them and took them out. The outline and the brightness do that job, so add no burst or sparkle at the tip.
   - It doesn't open the door to tiles: on client ads they come only from the brief (V-23).
+- **L-70** · 30 Dec 2026, from Shresht (his live comments on three of our own sample ads). **One big real photo, one block of words.** "Too much crowded. This is not how an ad should look." He pointed at an ad he likes with one close-up photo and one short block of type: "try to do something similar, but in a better way".
+  - **Long copy is no reason to spread it out.** Put it in one block on one left edge: the big lines all one size, the numbers in one accent colour, a small gap before the offer, and the long small line apart on its own. Giving every line its own column, number and picture is what he called crowded.
+  - **One photo, big.** The client's own photo first, running off the edge when that helps. Not three small product shots, and not a scene glued together from cut-outs.
+  - **Count the separate things** (pictures, spots with words, badges, marks). About four is plenty; the turned-down ones had seven and more. Things in the brief that are only suggestions go first.
+  - **"Crowded" twice means fewer things, not a new place for the same things** (W-26, two strikes).
+  - **No outline round big letters.** "The stroke doesn't give it a nice touch", while the idea, letters that fill and empty, was good. Do it with two solid colours per letter, the full part and the empty part, and one thin lighter line where they meet. The coloured part still needs about 3:1 on its ground (Q-16).
 
 ## C · Copy
 
