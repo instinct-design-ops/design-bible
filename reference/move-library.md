@@ -85,6 +85,7 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | A letter to the culprit as the whole ad: a small polite greeting, short news lines twice its size, and the last line in the product's colour as the dare, with its writer sitting under it | 28 Dec 2026 | Holdsby (Golden Folder) | Awaiting review |
 | One photo with two shelves as before and after: the same things on both, and how they stand (fled into a corner, or close together) carries the joke; two words over each, the name on the drawer front | 29 Dec 2026 | Rindley (Golden Folder) | Awaiting review |
 | The product takes a person’s place in the picture (tucked in on the other pillow), and the line that says what it is sits in the very spot it talks about | 29 Dec 2026 | Snugden (Golden Folder) | Awaiting review |
+| The product stands inside the sentence: the big last word on one side of it, the question on the other, all on the same table, while the easier choices are named above the two people who took them | 30 Dec 2026 | Scorrel (Golden Folder) | Awaiting review |
 
 ## Untried
 
