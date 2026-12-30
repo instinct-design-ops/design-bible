@@ -48,6 +48,7 @@ Not faults: mood, taste, colour or font choice, "could be bigger", "I would try"
 - A light or dark highlight behind the copy that stops short of the frame's edge, is a round glow, or fades off at one side (L-50).
 - Copy on a photo with nothing done to lift it, where the photo behind it changes tone (L-38, Q-20).
 - A small line of text above a headline that isn't in the given copy (Q-07).
+- More than about four separate things on one ad: count the pictures, the spots with words, the badges and the drawn marks, and write the number down (L-70, 30 Dec 2026).
 
 ## The prompt
 
