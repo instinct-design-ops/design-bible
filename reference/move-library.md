@@ -86,7 +86,7 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | One photo with two shelves as before and after: the same things on both, and how they stand (fled into a corner, or close together) carries the joke; two words over each, the name on the drawer front | 29 Dec 2026 | Rindley (Golden Folder) | Awaiting review |
 | The product takes a person’s place in the picture (tucked in on the other pillow), and the line that says what it is sits in the very spot it talks about | 29 Dec 2026 | Snugden (Golden Folder) | Awaiting review |
 | The product stands inside the sentence: the big last word on one side of it, the question on the other, all on the same table, while the easier choices are named above the two people who took them | 30 Dec 2026 | Scorrel (Golden Folder) | Awaiting review |
-| A real scrap from the photo (corn skin off the cob) stuck in one gap of the headline, as if the letters were teeth; centred stack on a bare table shot from straight above, the plate running off the bottom | 30 Dec 2026 | Threlby (Behance showcase) | Awaiting review |
+| A real scrap from the photo (corn skin off the cob) stuck in one gap of the headline, as if the letters were teeth; centred stack on a bare table shot from straight above, the plate running off the bottom | 30 Dec 2026 | Threlby (Behance showcase) | Winner: "Approved" (30 Dec 2026) |
 
 ## Untried
 
