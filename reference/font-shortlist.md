@@ -4,7 +4,7 @@ Kept up to date by the daily type study. The best pairings so far, by mood. "Fig
 
 Fontshare families installed 14 Dec 2026 (Satoshi, General Sans, Clash Display, Cabinet Grotesk, Switzer; later the same day Clash Grotesk, Chillax, Zodiak, Boska, Gambetta, Sentient, Tanker, Bespoke Serif, Erode, Stardom, Pally, Supreme, Melodrama, Telma) are under ITF's Fontshare Free Font License, free for personal and commercial use. use_figma runs on Figma's servers and can't load them; set them through Figma in Chrome or the desktop app.
 
-Last updated 30 Dec 2026.
+Last updated 31 Dec 2026.
 
 | Mood | Headline | Text / subline | Numbers that worked | Where | Judged |
 |---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Last updated 30 Dec 2026.
 | Drinks / food / gifting | Gloock Regular (one weight) | Hanken Grotesk Regular, lead phrase SemiBold | 203 px for 2 lines on 900 px, leading 92%, tracking -3% (no touching); one ink from the product; flat or calm ground only (L-40) | Figma hosted | Tested 19 Dec: richest, most magazine-like serif so far |
 | Food / bakery / home | Young Serif Regular (one weight) | Onest Regular, lead phrase SemiBold | 159 px for 2 lines on 900 px, leading 95%, tracking -3% ("ll" close, no touch); one ink from the product; serif concepts only (L-40) | Figma hosted | Tested 18 Dec: warmest, most food-like face so far, reads at phone size |
 | Food / gifting, set-up then pay-off | Merriweather Black, line 2 in the product's colour | Instrument Sans Regular, lead phrase SemiBold | 169 px for 2 lines on 900 px, leading 92%, tracking -2% (no touching; word gaps are narrow, no tighter); same-hue gradient on each line; serif concepts only (L-40) | Figma hosted | Tested 28 Dec: dense, confident, a little cheeky, crisp at phone size |
-| Comfort food / pizza / diner | Caprasimo Regular (one weight) | Instrument Sans Regular, lead phrase SemiBold | 144 px for 2 lines on 902 px, leading 92%, tracking -3% (ll close, no touch); one ink from the product; set the line in the space the food leaves | Figma hosted | Tested 20 Dec: warm and hungry, reads at phone size; diner, not premium |
+| Breakfast / bakery / food, one word swapped in an old saying | Suez One Regular (one weight) | Instrument Sans Regular, lead phrase SemiBold | 228 px for 2 short lines on 900 px, leading 90%, tracking -1% (no touching); one deep same-hue gradient; serif concepts only (L-40) | Figma hosted | Tested 31 Dec: heavy, warm, hand-cut dots and full stop, instant at phone size; confident more than premium |
 | Health / skincare, product strikes the copy | Hanken Grotesk Bold | Hanken Grotesk Regular, lead phrase SemiBold | 197 px for 2 lines on 901 px, leading 90%, tracking -4%; one deep same-hue gradient; the real balm stroke across the word it cures | Figma hosted | Tested 20 Dec: clean and clinical; the struck word stays guessable at phone size |
 | Tech / home | Geist SemiBold, line 2 stepped to the right edge | Geist Regular, lead phrase SemiBold | 171 px, leading 92%, tracking -3.5% (-6% touched); two meaningful colours, horizontal gradients | Figma hosted | Tested 15 Dec: calm, premium, reads at phone size; plain, so it needs the step or a photo |
 | Home / cleaning / wry DTC, set-up then answer | Source Serif 4 Black | Instrument Sans Regular, lead phrase SemiBold | 228 px for 2 lines on 900 px, leading 97%, tracking -0.5% (-3% touched); the answer at the same size lower down in the product's colour, the photo in the gap; serif concepts only (L-40) | Figma hosted | Tested 23 Dec: solid, confident, sturdy thin strokes, the joke lands at phone size; needs the photo |
@@ -52,7 +52,7 @@ Shresht, 14 Dec 2026: "new, really trending, and cool fonts that can be used in 
 | High-contrast display | Stardom / Melodrama Bold | fashion, drama, launch | thin hairlines: never over busy photos (L-40) |
 | Playful bold | Pally Bold | snacks, pets, Gen Z | one ad a batch |
 | Sporty grotesk | Supreme Extrabold | fitness, sport, recovery | good with neon on dark green |
-| Retro chunky | Caprasimo (Figma hosted) | breakfast, diner, sweets | use_figma can set it |
+| Retro chunky | Caprasimo (Figma hosted) | breakfast, diner, pizza, sweets | use_figma can set it; 144 px for 2 lines on 902 px, leading 92%, tracking -3% (tested 20 Dec) |
 | Bubble | Bagel Fat One (Figma hosted) | snacks, kids, fun drinks | headline only, 2-4 words |
 
 Paid faces seen trending that we don't have (no licence, so stand-ins): Graf Rounded (stand-in Rubik Black or Bagel Fat One), CoFo Raffiné (Gloock or DM Serif Display, calm grounds only), Quadro (not for headlines, L-40), Limitype's Magnuvo / Decoma (stand-in Cabinet Grotesk Black or Bagel Fat One), Funkio (Caprasimo), Pangram Pangram's Neue Montreal / Editorial New (Satoshi / Gloock).
