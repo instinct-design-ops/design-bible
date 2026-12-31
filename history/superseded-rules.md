@@ -4,6 +4,12 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## W-22, "Keep the agency file clean": his personal file (31 Dec 2026)
+
+Now: his personal file keeps old rounds only while the work is being reviewed; once someone outside has the link, only the finished ads stay in it. The old wording had no such limit:
+
+> His personal file and the file's version history keep the old rounds. Applies to every client file and every round.
+
 ## L-61 and B-30: two rules that each gained a limit (30 Dec 2026)
 
 **L-61**, now: splitting the copy into groups is for short copy; long copy stays in one block (L-70). The old wording had no such limit:
