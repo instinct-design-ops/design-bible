@@ -88,6 +88,7 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | The product stands inside the sentence: the big last word on one side of it, the question on the other, all on the same table, while the easier choices are named above the two people who took them | 30 Dec 2026 | Scorrel (Golden Folder) | Awaiting review |
 | A real scrap from the photo (corn skin off the cob) stuck in one gap of the headline, as if the letters were teeth; centred stack on a bare table shot from straight above, the plate running off the bottom | 30 Dec 2026 | Threlby (Behance showcase) | Winner: "Approved" (30 Dec 2026) |
 | The letters of the last word step down in a curve, each one still upright, the way the thing in the photo slid; the full stop lands lowest | 31 Dec 2026 | Slidwell (Golden Folder) | Awaiting review |
+| The product's own path is the lettering: one word in single strokes as wide as the tool, shot from straight above, and the tail of the last letter leads the eye to the product still at work | 1 Jan 2027 | Munchley (Golden Folder) | Awaiting review |
 
 ## Untried
 
