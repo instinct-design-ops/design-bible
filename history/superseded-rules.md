@@ -4,6 +4,12 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## B-03, the LinkedIn banner before he picked the chat (2 Jan 2027, late)
+
+Now: the chat banner is his LinkedIn banner; Behance and X keep the dark one. The old wording:
+
+> For LinkedIn he also likes a banner that is a short chat on a plain white ground (2 Jan 2027, somebody else's banner: "I liked how creatively the banner she has put"); his own version is being worked on, so the dark one stays until he says yes. Which client logos stand on it is his call.
+
 ## B-18, the grade on his own videos (2 Jan 2027)
 
 Now: as bright as the film's thumbnail, checked side by side (his words: "we need to brighten the image more, like you did on the thumbnail on my website. It should match that"). The old wording named no brightness, and the film came out darker than its picture:

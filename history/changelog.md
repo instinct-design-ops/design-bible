@@ -2,6 +2,7 @@
 
 The running record of every Bible change. Newest on top. Moved from design-bible.md on 25 Nov 2026; entries before that date are unchanged.
 
+- 2 Jan 2027, about 11:40pm (nightly self-upgrade). From Shresht's words after the retro: B-03 (the chat on white is now his LinkedIn banner; light bubble, line about ads; old wording in superseded-rules.md) and B-34 (nothing public brings up video). No new rule codes. Added by Claude on the Mac.
 - 2 Jan 2027, about 10:08pm (nightly retro). Changed from Shresht's words tonight: B-18 and B-19 (his film is as bright as its thumbnail; old wording in superseded-rules.md), V-15 (a familiar screen works like the real one: own messages on the right), B-03 (a chat on white is a liked direction for his LinkedIn banner, not approved yet). No new rule codes. Added by Claude on the Mac.
 - 1 Jan 2027 (nightly retro, finished late on 2 Jan 2027, about 9:20pm, after an internet outage). No feedback from Shresht on 1 Jan, so no rule changes. Added by Claude on the Mac.
 - 2 Jan 2027, about 11:39am (Job A, daily layout study, Behance). research-feed.md: 2 Jan daily layout research added, 8 finds (WWF, Blomberg, U Supermarket, Amnesty, British Airways, Audi concept, McDelivery, Grand Optical), each with a count of the things on the frame. No rule changes. Added by Claude on the Mac.
