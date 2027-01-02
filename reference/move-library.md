@@ -89,6 +89,8 @@ Every layout move or signature device we use, with the ad it was used on and Shr
 | A real scrap from the photo (corn skin off the cob) stuck in one gap of the headline, as if the letters were teeth; centred stack on a bare table shot from straight above, the plate running off the bottom | 30 Dec 2026 | Threlby (Behance showcase) | Winner: "Approved" (30 Dec 2026) |
 | The letters of the last word step down in a curve, each one still upright, the way the thing in the photo slid; the full stop lands lowest | 31 Dec 2026 | Slidwell (Golden Folder) | Awaiting review |
 | The product's own path is the lettering: one word in single strokes as wide as the tool, shot from straight above, and the tail of the last letter leads the eye to the product still at work | 1 Jan 2027 | Munchley (Golden Folder) | Awaiting review |
+| Timetable as the headline: three rows of one size, the times in their own column, and only the last row in the product's colour, right above the person living it | 2 Jan 2027 | Hotchley (Golden Folder) | Awaiting review |
+| The product's own printed labels are the headline, each level with the real thing it names; the name block ends on the edge of that thing | 2 Jan 2027 | Namesby (Golden Folder) | Awaiting review |
 
 ## Untried
 
