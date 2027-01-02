@@ -4,6 +4,12 @@ Every rule that a newer dated rule replaced, kept word for word so the reasoning
 
 When a rule is replaced: move the old text here (newest first), say what replaced it and where the live version is, and add a changelog line.
 
+## B-18, the grade on his own videos (2 Jan 2027)
+
+Now: as bright as the film's thumbnail, checked side by side (his words: "we need to brighten the image more, like you did on the thumbnail on my website. It should match that"). The old wording named no brightness, and the film came out darker than its picture:
+
+> His footage is colour-graded to a warm, rich, contrasty professional look.
+
 ## W-22, "Keep the agency file clean": his personal file (31 Dec 2026)
 
 Now: his personal file keeps old rounds only while the work is being reviewed; once someone outside has the link, only the finished ads stay in it. The old wording had no such limit:
